@@ -3,17 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Commercial Case Studies by Prachi Singh — Research-Driven Growth Architect. In-depth breakdowns detailing Research, Strategy, Execution, and Measurable Commercial Results for Nykaa, LinkAssist, Shownex, Paramani Jewels, and DIVA.">
-  <title>Work &amp; Case Studies — Prachi Singh | AI Marketing Strategist</title>
-  
-  <!-- Preconnect to Google Fonts for Instant Rendering -->
+  <!-- 2026 Enterprise Privacy & Security Compliance Headers -->
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=()">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' 'unsafe-inline' data: https://fonts.googleapis.com https://fonts.gstatic.com https://wa.me https://*.linkedin.com https://drive.google.com; img-src 'self' data: https:; media-src 'self' data:; connect-src 'self';">
+  <title>Work &amp; Strategic Case Studies &mdash; Prachi Singh | Product Marketing &amp; Growth</title>
+  <meta name="description" content="Commercial marketing case studies across Nykaa, Shownex, BDA Technologies, Influencer Marketing, Medicurest Healthcare, and Dor Handcrafted Embroidery.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=20261207c">
   <style>
 /* ==========================================================================
-   Prachi Singh Portfolio — Executive Light Editorial Design System
+   Prachi Singh Portfolio  -  Executive Light Editorial Design System
    Aesthetic: Clean White Interface, Apple Pro Light Mode, Precision Typography, Crisp Vector Icons
    Performance: Zero Render-Blocking @import, High-Velocity Layout Engine
    ========================================================================== */
@@ -51,9 +54,9 @@
   --accent-purple-bg: #F5F3FF;
 
   /* Typography Colors (High-Contrast Slate) */
-  --text-primary: #0F172A;            /* Slate 900 — Pure Crisp Ink */
-  --text-secondary: #475569;          /* Slate 600 — Balanced Reading Tone */
-  --text-muted: #64748B;              /* Slate 500 — Captions & Tags */
+  --text-primary: #0F172A;            /* Slate 900  -  Pure Crisp Ink */
+  --text-secondary: #475569;          /* Slate 600  -  Balanced Reading Tone */
+  --text-muted: #64748B;              /* Slate 500  -  Captions & Tags */
   --text-inverse: #FFFFFF;
   
   /* Borders & Dividers */
@@ -657,7 +660,7 @@ ul, ol {
 }
 
 .brand-item::after {
-  content: '•';
+  content: '\2022 ';
   margin-left: 2.5rem;
   color: #CBD5E1;
   font-size: 1rem;
@@ -1393,1222 +1396,1792 @@ ul, ol {
   box-shadow: var(--shadow-sm);
 }
 
-/* ==========================================================================
-   Prachi Singh Portfolio — Case Study & Project Teardown Styles (Light Mode)
-   Aesthetic: Clean White Editorial, Precision Margins, Uncropped Ad Creative Frames
-   ========================================================================== */
 
-/* Filter Navigation Pills (Light Theme) */
-.cs-filters-wrapper {
-  position: relative;
-  display: inline-flex;
-  background: #F1F5F9;
-  padding: 5px;
-  border-radius: var(--radius-full);
-  border: 1px solid var(--border-subtle);
-  margin: 2rem 0 3.5rem 0;
-  box-shadow: var(--shadow-sm);
+.presentation-top-bar {
+  background: #0B1120;
+  color: #F8FAFC;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 0.55rem 0;
+  font-size: 0.8rem;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  backdrop-filter: blur(12px);
 }
 
-.cs-filters {
+.presentation-bar-inner {
   display: flex;
   align-items: center;
-  gap: 0.35rem;
+  justify-content: space-between;
+  gap: 1rem;
   flex-wrap: wrap;
-  justify-content: center;
-  position: relative;
-  z-index: 2;
 }
 
-.filter-btn {
-  background: transparent;
-  border: none;
+.slide-pill {
+  padding: 0.3rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #94A3B8;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.slide-pill:hover {
+  color: #FFFFFF;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.slide-pill.active {
+  background: #0F172A; color: #DBEAFE;
+  color: #FFFFFF;
+  border-color: #3B82F6;
+  box-shadow: 0 0 12px rgba(37, 99, 235, 0.4);
+}
+
+.brand-switcher-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+  margin: 1.5rem auto 2rem auto;
+  max-width: 980px;
+}
+
+.brand-tab-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.7rem 1.25rem;
+  border-radius: 9999px;
+  background: #FFFFFF;
+  border: 1px solid var(--border-subtle);
   color: var(--text-secondary);
-  padding: 0.55rem 1.25rem;
-  border-radius: var(--radius-full);
-  font-size: 0.85rem;
+  font-size: 0.88rem;
   font-weight: 600;
   cursor: pointer;
   transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
-  position: relative;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.04);
 }
 
-.filter-btn:hover {
-  color: var(--text-primary);
-}
-
-.filter-btn.active {
-  color: #FFFFFF;
-  background: #0F172A;
-  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.15);
-}
-
-/* Big Case Study Card (Light Editorial Teardown Format) */
-.cs-card-apple {
-  background: #FFFFFF;
-  border: 1px solid var(--border-subtle);
-  border-radius: var(--radius-xl);
-  padding: 3rem;
-  margin-bottom: 3.5rem;
-  position: relative;
-  overflow: hidden;
-  transition: var(--transition);
-  box-shadow: var(--shadow-card);
-}
-
-.cs-card-apple:hover {
-  border-color: var(--border-medium);
-  box-shadow: var(--shadow-lg);
-}
-
-.cs-card-apple::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 3px;
-  background: linear-gradient(90deg, #2563EB, #3B82F6, #60A5FA);
-}
-
-/* Header & Meta */
-.cs-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-start;
-  flex-wrap: wrap;
-  gap: 1.5rem;
-  margin-bottom: 2rem;
-}
-
-.cs-tags {
-  display: flex;
-  gap: 0.5rem;
-  flex-wrap: wrap;
-  margin-bottom: 0.75rem;
-}
-
-.cs-title {
-  font-family: var(--font-sans);
-  font-size: clamp(1.75rem, 3vw, 2.3rem);
-  font-weight: 800;
-  letter-spacing: -0.025em;
-  color: var(--text-primary);
-  line-height: 1.2;
-  margin-bottom: 0.75rem;
-}
-
-.cs-subtitle {
-  font-size: 1.05rem;
-  color: var(--text-secondary);
-  line-height: 1.6;
-  max-width: 820px;
-}
-
-/* The 4-Pillar Empirical Grid */
-.cs-quad-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 1.25rem;
-  margin: 2.5rem 0;
-}
-
-.cs-trio-col {
-  background: #F8FAFC;
-  border: 1px solid var(--border-subtle);
-  border-radius: var(--radius-md);
-  padding: 1.5rem;
-  display: flex;
-  flex-direction: column;
-  transition: var(--transition);
-}
-
-.cs-trio-col:hover {
-  background: #FFFFFF;
-  border-color: var(--border-medium);
-  box-shadow: var(--shadow-sm);
-  transform: translateY(-2px);
-}
-
-.cs-trio-header {
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  color: var(--accent-primary);
-  margin-bottom: 0.75rem;
-  display: flex;
-  align-items: center;
-  gap: 0.4rem;
-}
-
-.cs-trio-title {
-  font-size: 1.1rem;
-  font-weight: 700;
-  color: var(--text-primary);
-  margin-bottom: 0.5rem;
-  line-height: 1.3;
-}
-
-.cs-trio-desc {
-  font-size: 0.85rem;
-  color: var(--text-secondary);
-  line-height: 1.6;
-}
-
-/* Metric Callout Highlight inside Result Column */
-.cs-result-metric {
-  font-family: var(--font-sans);
-  font-size: 2.25rem;
-  font-weight: 800;
-  color: var(--accent-primary);
-  letter-spacing: -0.02em;
-  margin: 0.35rem 0;
-  line-height: 1;
-}
-
-/* Architecture Flow Box (Light Mode) */
-.cs-architecture-box {
-  background: #F8FAFC;
-  border: 1px solid var(--border-subtle);
-  border-radius: var(--radius-md);
-  padding: 2rem;
-  margin: 2rem 0;
-}
-
-.arch-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin-bottom: 1.5rem;
-  padding-bottom: 1rem;
-  border-bottom: 1px solid var(--border-subtle);
-}
-
-.arch-title {
-  display: flex;
-  align-items: center;
-  gap: 0.6rem;
-  font-weight: 700;
-  font-size: 1rem;
-  color: var(--text-primary);
-}
-
-.arch-steps {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 1.25rem;
-}
-
-.arch-step-node {
-  background: #FFFFFF;
-  border: 1px solid var(--border-subtle);
-  border-radius: var(--radius-sm);
-  padding: 1.25rem 1rem;
-  text-align: center;
-  position: relative;
-  transition: transform 0.2s, border-color 0.2s;
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
-}
-
-.arch-step-node:hover {
-  transform: translateY(-2px);
+.brand-tab-btn:hover {
   border-color: var(--accent-primary);
-  box-shadow: var(--shadow-md);
-}
-
-.arch-step-num {
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  color: var(--accent-primary);
-  font-weight: 700;
-  margin-bottom: 0.35rem;
-}
-
-.arch-step-name {
-  font-size: 0.9rem;
-  font-weight: 700;
   color: var(--text-primary);
-  margin-bottom: 0.25rem;
+  transform: translateY(-1px);
 }
 
-.arch-step-meta {
-  font-size: 0.75rem;
-  color: var(--text-muted);
+.brand-tab-btn.active {
+  background: #0F172A;
+  color: #FFFFFF;
+  border-color: #0F172A;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.15);
 }
 
-/* Uncropped Media Creative Grid (Fixes cropped/stretched graphics) */
-.cs-media-grid {
+.brand-panel {
+  display: none;
+  animation: brandFadeIn 0.3s ease;
+}
+
+.brand-panel.active {
+  display: block;
+}
+
+@keyframes brandFadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.expandable-breakdown-box {
+  background: #F8FAFC;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 1.75rem;
+  margin-top: 1.5rem;
+}
+
+.breakdown-3tier-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
   gap: 1.5rem;
-  margin-top: 1.75rem;
+  margin-top: 1.25rem;
 }
 
-.cs-media-thumb {
-  background: #F8FAFC;
+.tier-card {
+  background: #FFFFFF;
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-md);
-  overflow: hidden;
+  padding: 1.25rem;
+}
+
+/* ==========================================================================
+   JONNY CZAR 2024 INSPIRED 3D BLUE, WHITE & HIGH-CONTRAST DESIGN SYSTEM
+   Pure White (#FFFFFF) + Cool Mist Surface (#F4F6FB) + Onyx Black (#0A0A0A)
+   Vivid Cobalt Blue (#0D47FF / #2563EB) + High-Contrast Accents (#F97316 / #0F172A)
+   ========================================================================== */
+:root {
+  --bg-page: #FFFFFF;
+  --bg-surface: #F4F6FB;
+  --bg-surface-elevated: #FFFFFF;
+  --bg-card: #FFFFFF;
+  --bg-card-hover: #F8FAFF;
+  --bg-glass: rgba(255, 255, 255, 0.92);
+  --bg-glass-nav: rgba(255, 255, 255, 0.94);
+
+  --accent-primary: #0D47FF;
+  --accent-primary-hover: #0035D9;
+  --accent-sky: #2563EB;
+  --accent-contrast: #0A0A0A;
+  --accent-amber: #F97316;
+  --accent-primary-subtle: #EEF3FF;
+  --accent-primary-glow: rgba(13, 71, 255, 0.16);
+
+  --text-primary: #0A0A0A;
+  --text-secondary: #3F4756;
+  --text-muted: #64748B;
+  --text-inverse: #FFFFFF;
+
+  --border-subtle: #E4E8F0;
+  --border-medium: #CBD5E1;
+  --border-highlight: #0D47FF;
+  --border-focus: #0D47FF;
+
+  --font-display: 'Bricolage Grotesque', 'Plus Jakarta Sans', -apple-system, sans-serif;
+  --font-sans: 'DM Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  --shadow-card: 0 6px 24px rgba(10, 10, 10, 0.04), 0 1px 4px rgba(13, 71, 255, 0.05);
+  --shadow-elevated: 0 18px 42px rgba(13, 71, 255, 0.12), 0 4px 12px rgba(10, 10, 10, 0.05);
+}
+
+html, body {
+  background-color: #FFFFFF !important;
+  background-image:
+    radial-gradient(ellipse 80% 42% at 50% -4%, rgba(13, 71, 255, 0.07) 0%, transparent 65%),
+    radial-gradient(ellipse 50% 35% at 88% 20%, rgba(37, 99, 235, 0.04) 0%, transparent 60%) !important;
+  color: #0A0A0A !important;
+  font-family: var(--font-sans) !important;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, .section-title, .cs-header-title, .case-study-title,
+.brand-panel-card h2, .case-study-card h2, .subpage-card h2,
+.metric-card h2, .vision-box h2, #agentContent h3 {
+  font-family: var(--font-display) !important;
+  letter-spacing: -0.03em;
+  color: #0A0A0A !important;
+}
+
+.section-desc, p, li { line-height: 1.7; }
+
+/* Unified Floating Pill Navigation (Jonny Czar Aesthetic) */
+.slide-topbar, .deck-meta, .slide-deck-header { display: none !important; }
+
+.navbar {
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 950 !important;
+  background: rgba(255, 255, 255, 0.94) !important;
+  backdrop-filter: blur(14px) !important;
+  border-bottom: 1px solid #E4E8F0 !important;
+  box-shadow: 0 4px 20px rgba(10, 10, 10, 0.03) !important;
+  padding: 0.65rem 0 !important;
+}
+
+.nav-container {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 0.65rem !important;
+  flex-wrap: nowrap !important;
+  height: auto !important;
+  min-height: 0 !important;
+}
+
+.nav-brand {
+  display: flex !important;
+  align-items: center !important;
+  gap: 0.6rem !important;
+  flex-shrink: 0 !important;
+  text-decoration: none !important;
+}
+
+.nav-brand-avatar {
+  width: 38px !important;
+  height: 38px !important;
+  border-radius: 50% !important;
+  border: 2px solid #0D47FF !important;
+  overflow: hidden !important;
+  background: #EEF3FF !important;
+}
+
+.nav-brand-name {
+  font-family: var(--font-display) !important;
+  color: #0A0A0A !important;
+  font-weight: 800 !important;
+  font-size: 0.96rem !important;
+  line-height: 1.15 !important;
+}
+
+.nav-brand-sub {
+  color: #0D47FF !important;
+  font-family: var(--font-mono) !important;
+  font-size: 0.58rem !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.04em !important;
+  text-transform: uppercase !important;
+}
+
+.nav-menu-5, .nav-links {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 0.18rem !important;
+  background: #F4F6FB !important;
+  border: 1px solid #E4E8F0 !important;
+  padding: 0.24rem 0.3rem !important;
+  border-radius: 9999px !important;
+  box-shadow: 0 2px 10px rgba(10, 10, 10, 0.04) !important;
+  flex-wrap: nowrap !important;
+}
+
+.nav-menu-5 a, .nav-link {
+  white-space: nowrap !important;
+  font-size: 0.77rem !important;
+  padding: 0.38rem 0.72rem !important;
+  font-weight: 600 !important;
+  border-radius: 9999px !important;
+  color: #3F4756 !important;
+  text-decoration: none !important;
+  transition: all 0.16s ease !important;
+}
+
+.nav-menu-5 a:hover, .nav-link:hover {
+  background: #FFFFFF !important;
+  color: #0D47FF !important;
+}
+
+.nav-menu-5 a.active, .nav-link.active {
+  background: #0A0A0A !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 3px 10px rgba(10, 10, 10, 0.18) !important;
+}
+
+.nav-actions-compact, .nav-actions {
+  display: flex !important;
+  align-items: center !important;
+  gap: 0.45rem !important;
+  flex-shrink: 0 !important;
+  flex-wrap: nowrap !important;
+}
+
+.nav-actions-compact .btn, .nav-actions .btn {
+  padding: 0.42rem 0.9rem !important;
+  font-size: 0.76rem !important;
+  white-space: nowrap !important;
+  border-radius: 9999px !important;
+}
+
+@media (max-width: 1080px) {
+  .nav-brand-sub { display: none !important; }
+  .nav-menu-5 a, .nav-link { font-size: 0.73rem !important; padding: 0.34rem 0.5rem !important; }
+}
+@media (max-width: 820px) {
+  .nav-menu-5, .nav-links { display: none !important; }
+}
+
+/* ==========================================================================
+   CENTERED PREMIUM 3D HERO STAGE (Jonny Czar Vertical Spine + 3D Orbiting Chips)
+   ========================================================================== */
+.jc-3d-hero {
   position: relative;
-  cursor: pointer;
-  transition: var(--transition);
-  padding: 12px;
-  display: flex;
-  flex-direction: column;
+  background: linear-gradient(180deg, #FFFFFF 0%, #F4F7FF 68%, #EBF1FF 100%);
+  border: 1px solid #DCE5F7;
+  border-radius: 28px;
+  margin-top: 1.25rem;
+  margin-bottom: 2.15rem;
+  padding: 2.65rem 2.25rem 0 2.25rem;
+  text-align: center;
+  overflow: hidden;
+  box-shadow: 0 18px 48px rgba(13, 71, 255, 0.08), 0 2px 8px rgba(10, 10, 10, 0.03);
+  perspective: 1300px;
+}
+
+/* Subtle 3D Floating Blurred Depth Orbs Behind Centerpiece */
+.jc-3d-orb {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 1;
+  transition: transform 0.2s ease-out;
+}
+.jc-3d-orb.orb-blue {
+  width: 240px; height: 240px;
+  top: -40px; left: -55px;
+  background: radial-gradient(circle, rgba(13, 71, 255, 0.18) 0%, rgba(13, 71, 255, 0.02) 70%);
+  filter: blur(18px);
+}
+.jc-3d-orb.orb-contrast {
+  width: 220px; height: 220px;
+  bottom: 35px; right: -45px;
+  background: radial-gradient(circle, rgba(249, 115, 22, 0.14) 0%, rgba(13, 71, 255, 0.08) 55%, transparent 75%);
+  filter: blur(22px);
+}
+.jc-3d-orb.orb-ring {
+  width: 68px; height: 68px;
+  top: 22%; right: 8%;
+  border: 7px solid rgba(13, 71, 255, 0.22);
+  box-shadow: 0 12px 28px rgba(13, 71, 255, 0.15);
+  filter: blur(1px);
+}
+.jc-3d-orb.orb-dot {
+  width: 34px; height: 34px;
+  top: 32%; left: 9%;
+  background: linear-gradient(135deg, #0D47FF, #60A5FA);
+  box-shadow: 0 10px 24px rgba(13, 71, 255, 0.28);
+  filter: blur(1.5px);
+}
+
+.jc-hero-top {
+  position: relative;
+  z-index: 4;
+  max-width: 780px;
+  margin: 0 auto 1.65rem auto;
+}
+
+.jc-eyebrow-row {
+  display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-height: 260px;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
 }
 
-.cs-media-thumb:hover {
-  border-color: var(--accent-primary);
-  background: #FFFFFF;
-  transform: translateY(-3px);
-  box-shadow: var(--shadow-md);
-}
-
-.cs-media-img {
-  max-width: 100%;
-  max-height: 240px;
-  width: auto;
-  height: auto;
-  object-fit: contain;
-  border-radius: 6px;
-  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
-}
-
-.cs-media-thumb:hover .cs-media-img {
-  transform: scale(1.03);
-}
-
-.cs-media-badge {
-  position: absolute;
-  top: 12px;
-  right: 12px;
-  background: #FFFFFF;
-  border: 1px solid var(--border-subtle);
-  border-radius: 6px;
-  padding: 3px 8px;
+.jc-pill-dark {
+  background: #0A0A0A;
+  color: #FFFFFF;
   font-family: var(--font-mono);
-  font-size: 0.7rem;
-  font-weight: 600;
-  color: var(--accent-primary);
-  box-shadow: var(--shadow-sm);
-  z-index: 2;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0.34rem 0.88rem;
+  border-radius: 9999px;
 }
 
-/* Responsive adjustments */
-@media (max-width: 1024px) {
-  .cs-quad-grid {
-    grid-template-columns: repeat(2, 1fr);
+.jc-pill-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.42rem;
+  background: #FFFFFF;
+  color: #0A0A0A;
+  border: 1px solid #CBD5E1;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 0.32rem 0.85rem;
+  border-radius: 9999px;
+  box-shadow: 0 2px 8px rgba(10, 10, 10, 0.04);
+}
+
+.jc-hero-headline {
+  font-family: var(--font-display) !important;
+  font-size: clamp(2.2rem, 4.4vw, 3.55rem) !important;
+  font-weight: 800 !important;
+  line-height: 1.04 !important;
+  letter-spacing: -0.035em !important;
+  color: #0A0A0A !important;
+  margin: 0 0 0.85rem 0 !important;
+}
+
+.jc-hero-headline .jc-blue-accent {
+  color: #0D47FF;
+}
+
+.jc-hero-subline {
+  font-size: 1.02rem;
+  color: #3F4756;
+  max-width: 660px;
+  margin: 0 auto 1.3rem auto;
+  line-height: 1.62;
+}
+
+.jc-hero-ctas {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.jc-btn-onyx {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: #0A0A0A !important;
+  color: #FFFFFF !important;
+  border: 1px solid #0A0A0A !important;
+  border-radius: 9999px !important;
+  padding: 0.66rem 1.38rem !important;
+  font-weight: 700 !important;
+  font-size: 0.86rem !important;
+  text-decoration: none !important;
+  box-shadow: 0 8px 22px rgba(10, 10, 10, 0.18) !important;
+  transition: transform 0.16s ease, box-shadow 0.16s ease !important;
+}
+.jc-btn-onyx:hover {
+  transform: translateY(-2px) !important;
+  box-shadow: 0 12px 28px rgba(10, 10, 10, 0.26) !important;
+}
+
+.jc-btn-cobalt {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.48rem;
+  background: linear-gradient(135deg, #0D47FF 0%, #2563EB 100%) !important;
+  color: #FFFFFF !important;
+  border: 1px solid #0D47FF !important;
+  border-radius: 9999px !important;
+  padding: 0.66rem 1.32rem !important;
+  font-weight: 700 !important;
+  font-size: 0.86rem !important;
+  text-decoration: none !important;
+  box-shadow: 0 8px 22px rgba(13, 71, 255, 0.28) !important;
+  transition: transform 0.16s ease, box-shadow 0.16s ease !important;
+}
+.jc-btn-cobalt:hover {
+  transform: translateY(-2px) !important;
+  box-shadow: 0 12px 28px rgba(13, 71, 255, 0.36) !important;
+}
+
+.jc-btn-ghost-white {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: #FFFFFF !important;
+  color: #0A0A0A !important;
+  border: 1.5px solid #CBD5E1 !important;
+  border-radius: 9999px !important;
+  padding: 0.62rem 1.15rem !important;
+  font-weight: 600 !important;
+  font-size: 0.84rem !important;
+  text-decoration: none !important;
+  transition: border-color 0.16s ease, color 0.16s ease, transform 0.16s ease !important;
+}
+.jc-btn-ghost-white:hover {
+  border-color: #0D47FF !important;
+  color: #0D47FF !important;
+  transform: translateY(-1px) !important;
+}
+
+/* Centerpiece 3D Portrait Stage in the Exact Middle */
+.jc-centerpiece-stage {
+  position: relative;
+  max-width: 980px;
+  height: 355px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  transform-style: preserve-3d;
+}
+
+.jc-center-halo {
+  position: absolute;
+  bottom: 18px;
+  left: 50%;
+  transform: translateX(-50%) translateZ(-20px);
+  width: 340px;
+  height: 340px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(13, 71, 255, 0.24) 0%, rgba(37, 99, 235, 0.10) 50%, transparent 74%);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.jc-center-portrait-wrap {
+  position: relative;
+  z-index: 3;
+  width: 285px;
+  height: 325px;
+  border-radius: 145px 145px 0 0;
+  overflow: hidden;
+  background: linear-gradient(180deg, #0D47FF 0%, #1E3A8A 100%);
+  padding: 5px 5px 0 5px;
+  box-shadow:
+    0 22px 48px rgba(13, 71, 255, 0.24),
+    0 0 0 1px rgba(13, 71, 255, 0.18),
+    0 10px 26px rgba(10, 10, 10, 0.14);
+  transition: transform 0.22s ease-out;
+  will-change: transform;
+}
+
+.jc-center-portrait-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 18%; background: #FFFFFF;
+  transform: scale(1.03);
+  transform-origin: 50% 28%;
+  border-radius: 140px 140px 0 0;
+  display: block;
+  filter: contrast(1.04) saturate(1.04);
+}
+
+/* 4 Floating 3D Glassmorphic Proof Chips Orbiting Left & Right of Her Centered Picture */
+.jc-float-chip {
+  position: absolute;
+  z-index: 5;
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(12px);
+  border: 1px solid #D6E0F5;
+  border-radius: 16px;
+  padding: 0.78rem 1.05rem;
+  text-align: left;
+  width: 230px;
+  text-decoration: none;
+  color: #0A0A0A;
+  box-shadow: 0 14px 32px rgba(10, 10, 10, 0.08), 0 2px 8px rgba(13, 71, 255, 0.08);
+  transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+}
+.jc-float-chip:hover {
+  transform: translateY(-4px) scale(1.03) !important;
+  border-color: #0D47FF;
+  box-shadow: 0 20px 40px rgba(13, 71, 255, 0.16);
+}
+.jc-float-chip.chip-tl { top: 28px; left: 24px; border-left: 4px solid #0A0A0A; }
+.jc-float-chip.chip-bl { bottom: 26px; left: 52px; border-left: 4px solid #0D47FF; }
+.jc-float-chip.chip-tr { top: 28px; right: 24px; border-left: 4px solid #2563EB; }
+.jc-float-chip.chip-br { bottom: 26px; right: 52px; border-left: 4px solid #F97316; }
+
+.jc-chip-eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.63rem;
+  font-weight: 800;
+  color: #0D47FF;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.18rem;
+}
+.jc-float-chip.chip-br .jc-chip-eyebrow { color: #EA580C; }
+.jc-float-chip.chip-tl .jc-chip-eyebrow { color: #0A0A0A; }
+
+.jc-chip-title {
+  font-family: var(--font-display);
+  font-size: 0.94rem;
+  font-weight: 800;
+  color: #0A0A0A;
+  line-height: 1.25;
+}
+.jc-chip-sub {
+  font-size: 0.74rem;
+  color: #475569;
+  margin-top: 0.12rem;
+  line-height: 1.35;
+}
+
+@media (max-width: 960px) {
+  .jc-3d-hero { padding: 2rem 1.25rem 1.5rem 1.25rem; }
+  .jc-centerpiece-stage {
+    height: auto;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.85rem;
   }
-  .arch-steps {
-    grid-template-columns: repeat(2, 1fr);
+  .jc-center-portrait-wrap {
+    width: 240px;
+    height: 270px;
+    border-radius: 120px;
+    padding: 5px;
+    margin-bottom: 0.5rem;
+  }
+  .jc-center-portrait-img { border-radius: 115px; }
+  .jc-float-chip {
+    position: static;
+    width: 100%;
+    max-width: 340px;
   }
 }
 
-@media (max-width: 768px) {
-  .cs-quad-grid {
-    grid-template-columns: 1fr;
-  }
-  .arch-steps {
-    grid-template-columns: 1fr;
-  }
-  .cs-card-apple {
-    padding: 1.75rem;
-  }
+/* ==========================================================================
+   V9 BLUE & CONTRAST 3D SHOWCASE DECK (Module 3 Jonny Czar Vivid Cobalt Blue)
+   ========================================================================== */
+.p3d-showcase-section {
+  background: linear-gradient(135deg, #0D47FF 0%, #1D4ED8 55%, #072896 100%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.22) !important;
+  border-radius: 26px !important;
+  padding: 2.65rem 2.25rem !important;
+  margin-bottom: 2.5rem !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 24px 56px rgba(13, 71, 255, 0.24) !important;
+  overflow: hidden;
+  position: relative;
 }
 
+.p3d-showcase-section::before {
+  content: '';
+  position: absolute;
+  top: -50px; right: 7%;
+  width: 150px; height: 150px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.28), transparent 72%);
+  filter: blur(8px);
+  pointer-events: none;
+}
 
-/* Additional Media & Flow Styling (Light Theme) */
-.cs-media-item {
+.p3d-showcase-section::after {
+  content: '';
+  position: absolute;
+  bottom: -40px; left: 6%;
+  width: 160px; height: 160px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(249, 115, 22, 0.28), transparent 72%);
+  filter: blur(14px);
+  pointer-events: none;
+}
+
+.p3d-showcase-section h2,
+.p3d-showcase-section h3 {
+  color: #FFFFFF !important;
+}
+.p3d-showcase-section p {
+  color: #DBEAFE !important;
+}
+
+.p3d-deck-stage {
+  perspective: 1400px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 300px;
+  position: relative;
+  margin: 1.5rem auto 1.25rem auto;
+  max-width: 980px;
+}
+
+.p3d-deck-card {
+  position: relative;
+  width: 235px;
+  min-height: 262px;
+  background: #FFFFFF !important;
+  color: #0A0A0A !important;
+  border: 1px solid #E2E8F0 !important;
+  border-radius: 20px !important;
+  padding: 1.35rem 1.25rem;
+  box-shadow: 0 18px 40px rgba(7, 25, 82, 0.32) !important;
+  text-decoration: none;
   display: flex;
   flex-direction: column;
-  gap: 0.75rem;
-}
-
-.cs-media-caption {
-  font-size: 0.825rem;
-  color: var(--text-secondary);
-  line-height: 1.5;
-}
-
-.cs-media-caption strong {
-  display: block;
-  color: var(--text-primary);
-  font-size: 0.875rem;
-  margin-bottom: 0.2rem;
-}
-
-.arch-flow {
-  display: flex;
-  align-items: center;
   justify-content: space-between;
-  gap: 1rem;
-  flex-wrap: wrap;
+  transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.38s ease, z-index 0s;
+  margin: 0 -20px;
+  cursor: pointer;
+}
+.p3d-deck-card[data-slot="0"] { transform: rotateY(16deg) rotateZ(-4deg) translateZ(-20px) translateY(10px); z-index: 2; }
+.p3d-deck-card[data-slot="1"] { transform: rotateY(6deg) rotateZ(-1.5deg) translateZ(18px) translateY(-4px); z-index: 4; }
+.p3d-deck-card[data-slot="2"] { transform: rotateY(-6deg) rotateZ(1.5deg) translateZ(18px) translateY(-4px); z-index: 4; }
+.p3d-deck-card[data-slot="3"] { transform: rotateY(-16deg) rotateZ(4deg) translateZ(-20px) translateY(10px); z-index: 2; }
+
+.p3d-deck-card.is-featured,
+.p3d-deck-card:hover {
+  transform: rotateY(0deg) rotateZ(0deg) translateZ(56px) translateY(-14px) scale(1.05) !important;
+  z-index: 12 !important;
+  box-shadow: 0 28px 58px rgba(7, 25, 82, 0.45), 0 0 0 3px #0A0A0A !important;
 }
 
-.arch-step {
-  background: #FFFFFF;
-  border: 1px solid var(--border-subtle);
-  border-radius: var(--radius-sm);
-  padding: 1rem 1.25rem;
-  flex: 1;
-  min-width: 140px;
-  text-align: center;
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
-}
+.p3d-deck-tag { font-family: var(--font-mono); font-size: 0.64rem; font-weight: 800; color: #0D47FF !important; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 0.45rem; }
+.p3d-deck-metric { font-family: var(--font-display); font-size: 1.8rem; font-weight: 800; color: #0A0A0A !important; line-height: 1.05; margin-bottom: 0.45rem; }
+.p3d-deck-title { font-family: var(--font-display); font-size: 0.98rem; font-weight: 700; color: #0A0A0A !important; margin-bottom: 0.35rem; }
+.p3d-deck-desc { font-size: 0.78rem; color: #475569 !important; line-height: 1.48; }
+.p3d-deck-link { font-family: var(--font-mono); font-size: 0.7rem; font-weight: 800; color: #0A0A0A !important; border-top: 1px solid #E4E8F0; padding-top: 0.55rem; margin-top: 0.75rem; display: block; }
 
-.arch-step-num {
+.p3d-controls-row { display: flex; justify-content: center; align-items: center; gap: 0.65rem; margin-bottom: 0.25rem; }
+.p3d-ctrl-btn {
+  background: rgba(255, 255, 255, 0.16) !important;
+  color: #FFFFFF !important;
+  border: 1px solid rgba(255, 255, 255, 0.34) !important;
+  backdrop-filter: blur(8px);
+  border-radius: 9999px;
+  padding: 0.4rem 1.05rem;
   font-family: var(--font-mono);
-  font-size: 0.7rem;
+  font-size: 0.72rem;
   font-weight: 700;
-  color: var(--accent-primary);
-  margin-bottom: 0.25rem;
+  cursor: pointer;
+  transition: all 0.16s ease;
+}
+.p3d-ctrl-btn:hover { background: #FFFFFF !important; color: #0D47FF !important; }
+
+.p3d-cta-block { text-align: center; max-width: 720px; margin: 0 auto; }
+.p3d-cta-heading { font-family: var(--font-display); font-size: clamp(1.65rem, 3.2vw, 2.35rem); font-weight: 800; letter-spacing: -0.025em; text-transform: uppercase; color: #FFFFFF !important; margin-bottom: 0.55rem; }
+
+.p3d-contact-pill {
+  display: inline-flex; align-items: center; gap: 0.55rem;
+  margin-top: 1.15rem; padding: 0.78rem 1.9rem; border-radius: 9999px;
+  background: #0A0A0A !important; color: #FFFFFF !important;
+  font-family: var(--font-display); font-size: 0.92rem; font-weight: 800;
+  letter-spacing: 0.04em; text-transform: uppercase; text-decoration: none;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+  transition: transform 0.18s ease, background 0.18s ease;
+}
+.p3d-contact-pill:hover { transform: translateY(-3px) scale(1.03); background: #FFFFFF !important; color: #0D47FF !important; }
+
+@media (max-width: 900px) {
+  .p3d-deck-stage { flex-wrap: wrap; gap: 0.9rem; min-height: 0; }
+  .p3d-deck-card { margin: 0; width: calc(50% - 0.5rem); min-height: 220px; transform: none !important; }
+}
+@media (max-width: 560px) { .p3d-deck-card { width: 100%; } }
+
+/* ==========================================================================
+   SWISS NEO-MINIMALIST BENTO CARDS, BUTTONS & CONTRAST ACCENTS ACROSS ALL PAGES
+   ========================================================================== */
+.v4-marquee-wrap {
+  width: 100%; overflow: hidden;
+  background: #0A0A0A !important;
+  color: #FFFFFF !important;
+  border-radius: 14px; padding: 0.72rem 0; margin-bottom: 1.35rem;
+  box-shadow: 0 6px 20px rgba(10, 10, 10, 0.12); white-space: nowrap;
+}
+.v4-marquee-track { display: inline-flex; align-items: center; gap: 2rem; animation: v4Scroll 32s linear infinite; font-family: var(--font-mono); font-size: 0.76rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+.v4-marquee-wrap:hover .v4-marquee-track { animation-play-state: paused; }
+.v4-marquee-item { display: inline-flex; align-items: center; gap: 0.65rem; }
+.v4-marquee-star { color: #60A5FA !important; font-size: 0.9rem; }
+@keyframes v4Scroll { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+
+.v4-brand-ribbon {
+  display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 0.6rem 0.95rem;
+  background: #F4F6FB !important; border: 1px solid #E4E8F0 !important;
+  border-radius: 16px; padding: 0.9rem 1.4rem; margin-bottom: 1.75rem;
+}
+.v4-brand-ribbon-label { font-family: var(--font-mono); font-size: 0.72rem; font-weight: 800; color: #0D47FF !important; text-transform: uppercase; letter-spacing: 0.06em; margin-right: 0.35rem; }
+.v4-brand-pill {
+  font-family: var(--font-display); font-size: 0.84rem; font-weight: 700;
+  color: #0A0A0A !important; background: #FFFFFF !important; border: 1px solid #CBD5E1 !important;
+  border-radius: 9999px; padding: 0.32rem 0.88rem; text-decoration: none; transition: all 0.16s ease;
+}
+a.v4-brand-pill:hover { background: #0D47FF !important; color: #FFFFFF !important; border-color: #0D47FF !important; transform: translateY(-1px); }
+
+/* Elevated Contrast Bento Cards */
+.metric-card, .competitor-tool-shell, .case-study-card,
+.pillar-card, .vision-box, .subpage-card,
+.creative-item, .creative-card, .brand-panel-card,
+.competitor-item-card, .agent-workbench, .personal-teaser-card,
+.tier-card, .drawer-col, .expandable-breakdown-box, .expandable-case-study,
+.brand-hero-card, .personal-project-card, .simulator-card {
+  background: #FFFFFF !important;
+  border: 1px solid #E4E8F0 !important;
+  box-shadow: 0 6px 24px rgba(10, 10, 10, 0.04) !important;
+  border-radius: 20px !important;
+  color: #0A0A0A !important;
 }
 
-.arch-step-label {
-  font-weight: 700;
-  font-size: 0.875rem;
-  color: var(--text-primary);
-  margin-bottom: 0.15rem;
+.clickable-card:hover, .personal-teaser-card:hover {
+  transform: translateY(-3px) !important;
+  border-color: #0D47FF !important;
+  box-shadow: 0 14px 32px rgba(13, 71, 255, 0.11) !important;
 }
 
-.arch-step-sub {
-  font-size: 0.75rem;
-  color: var(--text-muted);
+.v4-kpi-dark-card {
+  background: #FFFFFF !important;
+  color: #0A0A0A !important;
+  border: 1px solid #DCE5F7 !important;
+  border-top: 4px solid #0D47FF !important;
+  box-shadow: 0 8px 26px rgba(13, 71, 255, 0.07) !important;
+}
+.v4-kpi-dark-card .metric-value { color: #0A0A0A !important; display: inline-flex; align-items: baseline; gap: 0.3rem; }
+.v4-kpi-arrow { color: #0D47FF !important; font-size: 1.15rem; font-weight: 800; }
+.v4-kpi-dark-card .metric-label { color: #0A0A0A !important; }
+.v4-kpi-dark-card .metric-caption { color: #475569 !important; }
+.v4-kpi-dark-card .card-click-cue { color: #0D47FF !important; border-top: 1px solid #E4E8F0 !important; font-weight: 700 !important; }
+
+/* Contrast Pill Badges & Section Number Markers */
+.badge-pill {
+  background: #EEF3FF !important;
+  color: #0D47FF !important;
+  border: 1px solid #C7D8FF !important;
+  font-family: var(--font-mono) !important;
+  font-size: 0.72rem !important;
+  font-weight: 700 !important;
+  padding: 0.32rem 0.85rem !important;
+  border-radius: 9999px !important;
+  display: inline-flex; align-items: center; gap: 0.45rem;
+}
+.badge-pill.live-green { background: #ECFDF5 !important; color: #047857 !important; border-color: #A7F3D0 !important; }
+.badge-pill.accent-blue { background: #EEF3FF !important; color: #0D47FF !important; border-color: #C7D8FF !important; }
+
+.v4-sec-num {
+  font-family: var(--font-mono); font-size: 0.72rem; font-weight: 800;
+  color: #FFFFFF; background: #0A0A0A; border-radius: 9999px;
+  padding: 0.18rem 0.58rem; letter-spacing: 0.06em;
+  display: inline-block; margin-right: 0.45rem; vertical-align: middle;
 }
 
-.arch-arrow {
-  color: var(--accent-primary);
-  font-size: 1.2rem;
-  font-weight: 700;
+/* Primary Buttons: High-Contrast Onyx Black Pills & Crisp White Secondary Pills */
+.btn { border-radius: 9999px !important; font-weight: 600 !important; transition: all 0.16s ease !important; }
+.btn-primary {
+  background: #0A0A0A !important;
+  color: #FFFFFF !important;
+  border: 1px solid #0A0A0A !important;
+  box-shadow: 0 6px 16px rgba(10, 10, 10, 0.14) !important;
+}
+.btn-primary:hover {
+  background: #0D47FF !important;
+  border-color: #0D47FF !important;
+  transform: translateY(-1px) !important;
+  box-shadow: 0 8px 22px rgba(13, 71, 255, 0.25) !important;
 }
 
-.cs-github-embed {
-  margin-top: 2rem;
-  background: #F8FAFC;
-  border: 1px solid var(--border-subtle);
-  border-radius: var(--radius-md);
-  padding: 1.25rem 1.75rem;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 1rem;
+.btn-secondary, .btn.btn-secondary, a.btn-secondary {
+  background: #FFFFFF !important;
+  color: #0A0A0A !important;
+  border: 1.5px solid #CBD5E1 !important;
+  box-shadow: 0 2px 6px rgba(10, 10, 10, 0.04) !important;
+}
+.btn-secondary:hover, .btn.btn-secondary:hover, a.btn-secondary:hover {
+  background: #EEF3FF !important;
+  border-color: #0D47FF !important;
+  color: #0D47FF !important;
+  transform: translateY(-1px) !important;
 }
 
-.github-embed-left {
-  display: flex;
-  align-items: center;
-  gap: 0.85rem;
+/* Multi-Card Section Grids */
+.v4-exp-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(225px, 1fr)); gap: 1.1rem; }
+.v4-exp-item {
+  background: #FFFFFF !important; border: 1px solid #E4E8F0 !important; border-top: 3px solid #0D47FF !important;
+  border-radius: 16px; padding: 1.2rem 1.3rem; box-shadow: 0 4px 14px rgba(10, 10, 10, 0.04);
+}
+.v4-exp-role { font-family: var(--font-mono); font-size: 0.7rem; font-weight: 800; color: #0D47FF; text-transform: uppercase; margin-bottom: 0.3rem; }
+.v4-exp-org { font-family: var(--font-display); font-size: 1.02rem; font-weight: 700; color: #0A0A0A; margin-bottom: 0.3rem; }
+.v4-exp-sub { font-size: 0.83rem; color: #475569; line-height: 1.52; }
+
+.v4-cap-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; }
+@media (max-width: 960px) { .v4-cap-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 640px) { .v4-cap-grid { grid-template-columns: 1fr; } }
+
+.v4-cap-card {
+  background: #FFFFFF !important; border: 1px solid #E4E8F0 !important; border-radius: 18px;
+  padding: 1.45rem 1.55rem; box-shadow: 0 4px 16px rgba(10, 10, 10, 0.04);
+}
+.v4-cap-card:hover { border-color: #0D47FF !important; }
+.v4-cap-num {
+  display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px;
+  border-radius: 8px; background: #0D47FF; color: #FFFFFF; font-family: var(--font-mono);
+  font-size: 0.76rem; font-weight: 800; margin-bottom: 0.75rem;
 }
 
-.github-icon-svg {
-  width: 28px;
-  height: 28px;
-  fill: #0F172A;
+.v4-tools-cat-stack { display: grid; gap: 0.9rem; }
+.v4-tool-cat-box { background: #F4F6FB !important; border: 1px solid #E4E8F0 !important; border-radius: 12px; padding: 0.95rem 1.15rem; }
+.v4-tool-cat-label { font-family: var(--font-mono); font-size: 0.69rem; font-weight: 800; color: #0D47FF !important; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 0.6rem; }
+.tool-chip { background: #FFFFFF !important; color: #0A0A0A !important; border: 1px solid #CBD5E1 !important; border-radius: 9999px !important; }
+
+/* Competitor Finder */
+.competitor-search-bar { background: #F4F6FB !important; border: 1.5px solid #CBD5E1 !important; border-radius: 12px !important; }
+.competitor-input { background: #FFFFFF !important; color: #0A0A0A !important; }
+.competitor-preset-btn { background: #FFFFFF !important; color: #3F4756 !important; border: 1px solid #CBD5E1 !important; border-radius: 9999px !important; font-weight: 600 !important; }
+.competitor-preset-btn:hover { background: #EEF3FF !important; color: #0D47FF !important; }
+.competitor-preset-btn.active { background: #0A0A0A !important; color: #FFFFFF !important; border-color: #0A0A0A !important; }
+.competitor-results-wrap { background: #F4F6FB !important; border: 1px solid #E4E8F0 !important; border-radius: 16px !important; padding: 1.45rem !important; }
+.competitor-rank-badge { background: #0D47FF !important; color: #FFFFFF !important; border: none !important; }
+.competitor-win-box { background: #EEF3FF !important; border: 1px solid #C7D8FF !important; border-left: 3px solid #0D47FF !important; color: #0A0A0A !important; }
+
+/* Automated Systems Playground: Crisp White Bento + Deep Onyx Code Window */
+.agent-playground-card {
+  background: #F4F6FB !important; color: #0A0A0A !important;
+  border: 1px solid #E4E8F0 !important; border-radius: 22px !important;
+  box-shadow: 0 12px 32px rgba(10, 10, 10, 0.05) !important;
+}
+.agent-playground-card h2, .agent-playground-card .section-title { color: #0A0A0A !important; }
+.agent-playground-card p, .agent-playground-card .section-desc { color: #3F4756 !important; }
+.agent-tab-strip { border-bottom: 1px solid #DCE5F7 !important; }
+.agent-tab-btn { background: #FFFFFF !important; color: #3F4756 !important; border: 1px solid #CBD5E1 !important; border-radius: 9999px !important; }
+.agent-tab-btn:hover { background: #EEF3FF !important; color: #0D47FF !important; }
+.agent-tab-btn.active { background: #0A0A0A !important; color: #FFFFFF !important; border-color: #0A0A0A !important; }
+.agent-pane-details { background: #FFFFFF !important; border: 1px solid #E4E8F0 !important; color: #0A0A0A !important; }
+.agent-pane-code { background: #0A0A0A !important; border: 1px solid #1E293B !important; border-radius: 12px !important; color: #F8FAFC !important; }
+
+/* FAQ Accordion */
+.v4-faq-stack { display: grid; gap: 0.8rem; max-width: 860px; margin: 0 auto; }
+.v4-faq-item { background: #FFFFFF !important; border: 1px solid #E4E8F0 !important; border-radius: 14px; overflow: hidden; }
+.v4-faq-item summary { list-style: none; cursor: pointer; padding: 1.15rem 1.4rem; font-family: var(--font-display); font-size: 1rem; font-weight: 700; color: #0A0A0A; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.v4-faq-item summary::-webkit-details-marker { display: none; }
+.v4-faq-plus { font-family: var(--font-mono); font-size: 1.1rem; color: #0D47FF; font-weight: 800; flex-shrink: 0; }
+.v4-faq-item[open] summary { background: #EEF3FF; border-bottom: 1px solid #DCE5F7; }
+.v4-faq-body { padding: 1.15rem 1.4rem; font-size: 0.92rem; line-height: 1.72; color: #3F4756; }
+
+/* Compact Creative Cards + Zoom Lightbox + Subpage Controls */
+.bda-gallery-grid, .drawer-media-grid {
+  display: grid !important; grid-template-columns: repeat(auto-fill, minmax(195px, 235px)) !important;
+  gap: 0.95rem !important; align-items: stretch !important;
+}
+@media (max-width: 640px) { .bda-gallery-grid, .drawer-media-grid { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)) !important; } }
+.bda-media-card, .drawer-media-card {
+  background: #FFFFFF !important; border: 1px solid #E4E8F0 !important; border-radius: 16px !important;
+  overflow: hidden !important; box-shadow: 0 4px 14px rgba(10, 10, 10, 0.04) !important;
+  display: flex !important; flex-direction: column !important;
+}
+.bda-media-thumb, .drawer-media-thumb {
+  position: relative !important; height: 155px !important; background: #F4F6FB !important; padding: 0.45rem !important;
+  display: flex !important; align-items: center !important; justify-content: center !important;
+  overflow: hidden !important; cursor: zoom-in !important; border-bottom: 1px solid #E4E8F0 !important;
+}
+.bda-media-thumb::after, .drawer-media-thumb::after {
+  content: 'Zoom'; position: absolute; bottom: 6px; right: 6px; background: #0A0A0A; color: #FFFFFF;
+  font-family: var(--font-mono); font-size: 0.6rem; font-weight: 700; padding: 0.14rem 0.44rem;
+  border-radius: 9999px; opacity: 0.88; pointer-events: none;
+}
+.bda-media-thumb img, .drawer-media-thumb img { max-width: 100% !important; max-height: 100% !important; width: auto !important; height: auto !important; object-fit: contain !important; border-radius: 8px !important; display: block !important; }
+.bda-media-card video, .drawer-media-card video { width: 100% !important; height: 165px !important; object-fit: cover !important; display: block !important; }
+.bda-media-caption, .drawer-media-caption { padding: 0.8rem 0.9rem 0.9rem 0.9rem !important; display: flex !important; flex-direction: column !important; gap: 0.3rem !important; flex: 1 !important; }
+.bda-media-caption-title, .drawer-media-caption-title { font-family: var(--font-display) !important; font-size: 0.84rem !important; font-weight: 700 !important; color: #0A0A0A !important; line-height: 1.3 !important; }
+.bda-media-caption-sub, .drawer-media-caption-sub { font-size: 0.75rem !important; color: #3F4756 !important; line-height: 1.5 !important; }
+.creative-why-tag { font-family: var(--font-mono); font-size: 0.62rem; font-weight: 800; color: #0D47FF !important; text-transform: uppercase; letter-spacing: 0.04em; margin-right: 0.2rem; }
+
+.work-lightbox-modal, .lightbox-modal {
+  display: none !important; position: fixed !important; inset: 0 !important; z-index: 9999 !important;
+  background: rgba(10, 10, 10, 0.82) !important; backdrop-filter: blur(8px) !important;
+  align-items: center !important; justify-content: center !important; padding: 1.5rem !important;
+}
+.work-lightbox-modal.open, .lightbox-modal.open { display: flex !important; }
+.work-lightbox-inner, .lightbox-content {
+  background: #FFFFFF !important; border: 1px solid #E4E8F0 !important; border-radius: 20px !important;
+  padding: 1.35rem !important; max-width: 780px !important; width: 100% !important; max-height: 90vh !important;
+  display: flex !important; flex-direction: column !important; align-items: center !important; text-align: center !important;
+}
+.work-lightbox-inner img, .lightbox-img-box img { max-width: 100% !important; max-height: 68vh !important; width: auto !important; height: auto !important; object-fit: contain !important; border-radius: 10px !important; }
+
+/* Subpage Tabs, Arrows, Creator Workflow, Case Headers & CV */
+.page-header-banner { background: linear-gradient(135deg, #FFFFFF 0%, #F4F7FF 100%) !important; border-bottom: 1px solid #E4E8F0 !important; padding: 2.5rem 0 2.25rem 0 !important; }
+.brand-tab-btn { background: #FFFFFF !important; color: #3F4756 !important; border: 1.5px solid #CBD5E1 !important; border-radius: 9999px !important; }
+.brand-tab-btn.active { background: #0D47FF !important; color: #FFFFFF !important; border-color: #0D47FF !important; box-shadow: 0 4px 14px rgba(13, 71, 255, 0.24) !important; }
+.brand-nav-arrows button, button[onclick="prevBrand()"], button[onclick="nextBrand()"] {
+  background: #FFFFFF !important; color: #0A0A0A !important; border: 1.5px solid #CBD5E1 !important;
+  border-radius: 9999px !important; padding: 0.42rem 1.05rem !important; font-size: 0.82rem !important; font-weight: 700 !important; cursor: pointer !important;
+}
+button[onclick="prevBrand()"]:hover, button[onclick="nextBrand()"]:hover { background: #0A0A0A !important; color: #FFFFFF !important; border-color: #0A0A0A !important; }
+
+.case-brand-icon { background: #EEF3FF !important; color: #0D47FF !important; border: 1px solid #C7D8FF !important; }
+.case-brand-tag { color: #0D47FF !important; }
+.case-metric-pill { background: #F4F6FB !important; color: #0A0A0A !important; border: 1px solid #CBD5E1 !important; }
+.case-expand-btn { background: #0A0A0A !important; color: #FFFFFF !important; border-radius: 9999px !important; padding: 0.42rem 0.95rem !important; }
+.v4-creator-flow { display: grid; grid-template-columns: repeat(auto-fit, minmax(195px, 1fr)); gap: 0.9rem; margin-top: 1.4rem; }
+.v4-flow-step { background: #F4F6FB !important; border: 1px solid #E4E8F0 !important; border-top: 3px solid #0D47FF !important; border-radius: 14px; padding: 1rem 1.1rem; }
+.v4-flow-num { font-family: var(--font-mono); font-size: 0.68rem; font-weight: 800; color: #0D47FF !important; margin-bottom: 0.3rem; }
+
+/* CV Page Styling */
+.cv-toolbar { background: #F4F6FB !important; border: 1px solid #DCE5F7 !important; border-radius: 18px !important; padding: 1.4rem 1.75rem !important; display: flex !important; justify-content: space-between !important; align-items: center !important; flex-wrap: wrap !important; gap: 1rem !important; margin-bottom: 1.5rem !important; }
+.cv-view-tabs { display: inline-flex !important; background: #FFFFFF !important; border: 1px solid #CBD5E1 !important; border-radius: 9999px !important; padding: 0.25rem !important; gap: 0.25rem !important; }
+.cv-tab-btn { border: none !important; background: transparent !important; color: #3F4756 !important; font-size: 0.84rem !important; font-weight: 700 !important; padding: 0.45rem 1.05rem !important; border-radius: 9999px !important; cursor: pointer !important; }
+.cv-tab-btn.active { background: #0D47FF !important; color: #FFFFFF !important; }
+.cv-sheet, .cv-pdf-frame-box { background: #FFFFFF !important; border: 1px solid #E4E8F0 !important; border-radius: 20px !important; padding: 2.75rem 3rem !important; max-width: 920px !important; margin: 0 auto !important; box-shadow: 0 10px 30px rgba(10, 10, 10, 0.05) !important; }
+.cv-sec-title { color: #0D47FF !important; border-bottom: 1.5px solid #DCE5F7 !important; }
+.cv-role-title { color: #0A0A0A !important; }
+.cv-role-meta { color: #0D47FF !important; }
+
+/* Interactive 3D Card Tilt Class */
+.tilt-3d-card { position: relative; transform-style: preserve-3d; transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.22s ease, border-color 0.22s ease !important; will-change: transform; }
+.tilt-3d-card::before { content: ''; position: absolute; inset: 0; border-radius: inherit; background: radial-gradient(360px circle at var(--mx, 50%) var(--my, 50%), rgba(13, 71, 255, 0.14), transparent 62%); opacity: 0; transition: opacity 0.22s ease; pointer-events: none; z-index: 2; }
+.tilt-3d-card:hover::before { opacity: 1; }
+
+/* Jonny Czar Architectural Light Footer (#F4F6FB with Onyx Contrast) */
+.footer {
+  background: #F4F6FB !important;
+  color: #0A0A0A !important;
+  border-top: 1px solid #E4E8F0 !important;
+  padding: 2.75rem 0 2.15rem 0 !important;
+  margin-top: 3.5rem !important;
+}
+.footer-content { display: flex !important; justify-content: space-between !important; align-items: center !important; flex-wrap: wrap !important; gap: 1.5rem 2.5rem !important; }
+.footer-title { color: #0A0A0A !important; font-size: 1.2rem !important; font-weight: 800 !important; display: block; margin-bottom: 0.35rem; }
+.footer-desc { color: #475569 !important; font-size: 0.88rem !important; line-height: 1.6 !important; margin: 0 !important; }
+.footer-links { display: flex !important; flex-wrap: wrap !important; gap: 0.75rem 1.45rem !important; align-items: center !important; }
+.footer-links a { color: #0D47FF !important; font-weight: 700 !important; font-size: 0.88rem !important; text-decoration: none !important; }
+.footer-links a:hover { color: #0A0A0A !important; text-decoration: underline !important; }
+
+@media (prefers-reduced-motion: reduce) {
+  .tilt-3d-card, .p3d-deck-card, .jc-center-portrait-wrap, .jc-3d-orb { transition: none !important; transform: none !important; }
+}
+  
+/* Polish V10: Exact 3D Hero Chip Positioning, High-Contrast Deck Text & Card Padding */
+.jc-centerpiece-stage {
+  max-width: 1020px !important;
+  height: 360px !important;
+}
+.jc-center-portrait-wrap {
+  width: 275px !important;
+  height: 325px !important;
+}
+.jc-float-chip,
+.jc-float-chip.tilt-3d-card {
+  position: absolute !important;
+  width: 228px !important;
+  z-index: 5 !important;
+}
+.jc-float-chip.chip-tl { top: 26px !important; left: 28px !important; }
+.jc-float-chip.chip-bl { bottom: 34px !important; left: 56px !important; }
+.jc-float-chip.chip-tr { top: 26px !important; right: 28px !important; }
+.jc-float-chip.chip-br { bottom: 34px !important; right: 56px !important; }
+
+@media (max-width: 960px) {
+  .jc-centerpiece-stage { height: auto !important; }
+  .jc-float-chip,
+  .jc-float-chip.tilt-3d-card { position: static !important; width: 100% !important; max-width: 340px !important; }
 }
 
-.github-embed-info h4 {
-  font-family: var(--font-mono);
-  font-size: 0.9rem;
-  font-weight: 700;
-  color: var(--text-primary);
-  margin-bottom: 0.2rem;
+/* Crisp High-Contrast Copy Inside Cobalt Blue 3D Showcase White Cards */
+.p3d-showcase-section .p3d-deck-card p.p3d-deck-desc,
+.p3d-deck-card .p3d-deck-desc {
+  color: #3F4756 !important;
 }
 
-.github-embed-info p {
-  font-size: 0.8rem;
-  color: var(--text-secondary);
+/* Restore Editorial Card Padding Across All Pages */
+.brand-hero-card,
+.personal-project-card,
+.simulator-card,
+.competitor-tool-shell {
+  padding: 2.15rem 2.35rem !important;
 }
-
-.github-embed-badges {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
+.expandable-breakdown-box {
+  padding: 1.5rem 1.75rem !important;
+  margin-top: 1.35rem !important;
+  background: #F4F6FB !important;
 }
-
-</style>
+.pillar-card, .vision-box, .creative-card {
+  padding: 1.65rem 1.85rem !important;
+}
+.tier-card, .drawer-col {
+  padding: 1.35rem 1.5rem !important;
+}
+@media (max-width: 640px) {
+  .brand-hero-card,
+  .personal-project-card,
+  .simulator-card,
+  .competitor-tool-shell {
+    padding: 1.35rem 1.25rem !important;
+  }
+}
+  
+/* Polish V12: Crisp 6-tab nav spacing */
+.nav-menu-5 a, .nav-link { font-size: 0.74rem !important; padding: 0.36rem 0.62rem !important; }
+  </style>
 </head>
 <body>
 
-  <!-- Navigation Bar (Apple Frosted Glass) -->
-  <header class="navbar">
+    <header class="navbar">
     <div class="container nav-container">
       <a href="index.html" class="nav-brand">
-        <div class="nav-brand-avatar">PS</div>
+        <div class="nav-brand-avatar">
+          <img src="profile_studio.jpg?v=20261207" onerror="this.onerror=null; this.src='profile_big.jpg';" alt="Prachi Singh" style="width: 100%; height: 100%; object-fit: cover; object-position: center 20%; display: block;">
+        </div>
         <div>
-          <div>Prachi Singh</div>
-          <span class="nav-brand-tagline">AI Marketing &amp; Growth</span>
+          <div class="nav-brand-name">Prachi Singh</div>
+          <div class="nav-brand-sub">Marketing &amp; Growth Portfolio</div>
         </div>
       </a>
 
-      <nav class="nav-menu">
-        <a href="index.html" class="nav-link">Home</a>
-        <a href="work.html" class="nav-link active">Work</a>
-        <a href="about.html" class="nav-link">About</a>
-        <a href="contact.html" class="nav-link">Contact</a>
+      <nav class="nav-menu-5" aria-label="Primary Navigation">
+        <a href="index.html" class="">1. About &amp; Tools</a>
+        <a href="strategy.html" class="">2. Strategy</a>
+        <a href="work.html" class="active">3. Brand Work</a>
+        <a href="personal.html" class="">4. Personal Work</a>
+        <a href="contact.html" class="">5. Contact</a>
+        <a href="game.html" class="">6. Games &amp; App</a>
       </nav>
 
-      <div class="nav-actions">
-        <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn btn-github">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
-            <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
-          </svg>
-          <span>GitHub</span>
+      <div class="nav-actions-compact">
+        <a href="cv.html" class="btn btn-secondary">
+          <span>CV (PDF)</span>
         </a>
-        <a href="contact.html" class="btn btn-primary">Get in Touch</a>
-        <button class="hamburger" aria-label="Toggle Navigation">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <line x1="3" y1="12" x2="21" y2="12"></line>
-            <line x1="3" y1="6" x2="21" y2="6"></line>
-            <line x1="3" y1="18" x2="21" y2="18"></line>
-          </svg>
-        </button>
+        <a href="https://wa.me/919864800901?text=Hi%20Prachi%2C%20saw%20your%20portfolio..." target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+          <span class="live-dot" style="background:#4ADE80; box-shadow:0 0 8px #4ADE80;"></span>
+          <span>WhatsApp</span>
+        </a>
       </div>
     </div>
   </header>
 
-  <!-- Mobile Drawer -->
-  <div class="drawer-backdrop"></div>
-  <aside class="mobile-drawer">
-    <a href="index.html">Home</a>
-    <a href="work.html" class="active">Work &amp; Case Studies</a>
-    <a href="about.html">About &amp; AI Stack</a>
-    <a href="contact.html">Contact &amp; Inquiries</a>
-    <hr style="border: 0; border-top: 1px solid var(--border-subtle); margin: 1rem 0;">
-    <a href="https://github.com" target="_blank" rel="noopener noreferrer" style="color: var(--accent-primary);">View GitHub Repos &rarr;</a>
-    <a href="assets/cv/Prachi_Singh_CV.pdf" target="_blank" style="color: var(--text-muted);">Download CV (PDF)</a>
-  </aside>
-
-  <main style="padding-top: calc(72px + var(--spacing-xl)); padding-bottom: var(--spacing-2xl);">
+  <main>
     <div class="container">
       
-      <!-- Page Header -->
-      <div style="text-align: center; max-width: 860px; margin: 0 auto;">
-        <span class="sticker-tag">CASE STUDY ARCHIVE</span>
-        <h1 class="display-title" style="margin-top: 1rem;">
-          Research. Strategy. Creative. <br>
-          <span class="marker-highlight">Measurable Commercial Results.</span>
+      <!-- Top Title & Instructions -->
+      <div style="text-align: center; max-width: 860px; margin: 1rem auto 1.5rem auto;">
+        <span class="badge-pill accent-blue" style="margin-bottom: 0.75rem;">CLIENTS, WORKFLOWS &amp; COMMERCIAL RESULTS</span>
+        <h1 class="display-title" style="font-size: clamp(1.75rem, 3.5vw, 2.5rem);">
+          Commercial Work &amp; Strategic Case Studies
         </h1>
-        <p class="section-subtitle" style="margin-left: auto; margin-right: auto; margin-bottom: 2rem;">
-          Top marketing leaders do not rely on assumptions. Every commercial outcome begins with deep consumer insights and behavioral research, translated into precision strategy, tested through modern tools, and validated by hard revenue data.
+        <p class="section-subtitle" style="margin-left: auto; margin-right: auto; margin-bottom: 1.25rem;">
+          Select any brand or platform below. Each case study features dedicated brand creatives, GA4 conversion telemetry, and our multi-layered Business, Marketing, and Performance strategy.
         </p>
 
-        <!-- Category Filters with Sliding Wrapper -->
-        <div class="cs-filters-wrapper">
-          <div class="cs-filters">
-            <button class="filter-btn active" data-filter="all">All Growth Systems</button>
-            <button class="filter-btn" data-filter="automation">B2B &amp; Funnel Automation</button>
-            <button class="filter-btn" data-filter="retail">Retail &amp; Omnichannel</button>
-            <button class="filter-btn" data-filter="content">Viral Video &amp; Reels</button>
-            <button class="filter-btn" data-filter="luxury">Luxury &amp; Hospitality</button>
+        <!-- Brand Switcher Tabs (Under Cursor) -->
+        <div class="brand-switcher-wrapper">
+          <button class="brand-tab-btn active" onclick="switchBrand('nykaa')">
+            <span>1. Nykaa (&#8377;88L+)</span>
+          </button>
+          <button class="brand-tab-btn" onclick="switchBrand('shownex')">
+            <span>2. Shownex App (1.1L+ &amp; 80K+)</span>
+          </button>
+          <button class="brand-tab-btn" onclick="switchBrand('bda')">
+            <span>3. BDA Tech &amp; Pictures</span>
+          </button>
+          <button class="brand-tab-btn" onclick="switchBrand('influencer')">
+            <span>4. Influencer Marketing</span>
+          </button>
+          <button class="brand-tab-btn" onclick="switchBrand('diva')">
+            <span>5. DIVA Restaurant</span>
+          </button>
+        </div>
+
+        <div style="display: flex; align-items: center; justify-content: center; gap: 1rem; margin-bottom: 2rem;">
+          <button onclick="prevBrand()" class="cursor-nav-btn" style="cursor: pointer;">&larr; Previous Brand</button>
+          <button onclick="nextBrand()" class="cursor-nav-btn" style="cursor: pointer;">Next Brand &rarr;</button>
+        </div>
+      </div>
+
+      <!-- ================= BRAND PANEL 1: NYKAA ================= -->
+      <div id="panel-nykaa" class="brand-panel active">
+        <div class="brand-hero-card">
+          <div class="brand-logo-badge">
+            <span>NYKAA &bull; IN-STORE ACTIVATIONS &amp; RETAIL STRATEGY</span>
+          </div>
+
+          <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 1.5rem; flex-wrap: wrap; margin-bottom: 1.25rem;">
+            <div>
+              <h2 style="font-size: 1.65rem; font-weight: 800; color: var(--text-primary); margin-bottom: 0.4rem;">Pink Friday Festive Sales, Store Activations &amp; Bundling</h2>
+              <p style="font-size: 0.95rem; color: var(--text-secondary);">Role: Offline Marketing, Counter Consultation Flow, Store Activations &amp; Bundling at Nykaa.</p>
+            </div>
+            <div style="text-align: right;">
+              <div style="font-size: 2.25rem; font-weight: 800; color: #14532D; font-family: var(--font-sans); line-height: 1;">&#8377;88,00,000</div>
+              <span style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--text-muted); text-transform: uppercase;">Verified Festive Revenue</span>
+            </div>
+          </div>
+
+          <div class="expandable-breakdown-box">
+            <span style="font-family: var(--font-mono); font-size: 0.78rem; font-weight: 700; color: var(--accent-primary); letter-spacing: 0.05em; text-transform: uppercase;">STRATEGIC 3-LAYER TEARDOWN</span>
+            <div class="breakdown-3tier-grid">
+              <div class="tier-card">
+                <span class="badge-pill accent-blue" style="margin-bottom: 0.5rem;">BUSINESS LEVEL</span>
+                <h4 style="font-size: 0.95rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.4rem;">Footfall &amp; Gross Margin Protection</h4>
+                <p style="font-size: 0.85rem; line-height: 1.6; color: var(--text-secondary);">
+                  Faced heavy online e-commerce discounting. Engineered in-store footfall campaigns across 3 flagship Nykaa stores alongside high-margin beauty bundle tiers (Skincare prep + Foundation + Lip finish), growing Average Basket Value by 34%.
+                </p>
+              </div>
+              <div class="tier-card">
+                <span class="badge-pill live-green" style="margin-bottom: 0.5rem;">MARKETING LEVEL</span>
+                <h4 style="font-size: 0.95rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.4rem;">Live Makeover Shade Consultation</h4>
+                <p style="font-size: 0.85rem; line-height: 1.6; color: var(--text-secondary);">
+                  Eliminated luxury buyer shade hesitation via free 15-minute express party makeovers. Once shoppers saw live shade matches on their own skin, counter conversion rose 3.4x over walk-in averages.
+                </p>
+              </div>
+              <div class="tier-card">
+                <span class="badge-pill" style="background:#FEF3C7; color:#B45309; margin-bottom: 0.5rem;">PERFORMANCE &amp; OPERATIONS</span>
+                <h4 style="font-size: 0.95rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.4rem;">&#8377;88L Sales &amp; Structured Slot Booking</h4>
+                <p style="font-size: 0.85rem; line-height: 1.6; color: var(--text-secondary);">
+                  Delivered &#8377;88 Lakhs in retail sales during the festive period. Structured slot scheduling and SMS reminders eliminated counter congestion, saving 25+ staff hours every week.
+                </p>
+              </div>
+            </div>
+
+            <!-- Verified Nykaa Store Photos -->
+            <div style="margin-top: 1.5rem;">
+              <div style="font-family:var(--font-mono); font-size:0.78rem; font-weight:800; color:#0D47FF; letter-spacing:0.05em; text-transform:uppercase; margin-bottom:0.75rem;">NYKAA ON-GROUND STORE ACTIVATION PHOTOS (CLICK TO ZOOM)</div>
+              <div class="bda-gallery-grid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
+                <div class="bda-media-card">
+                  <div class="bda-media-thumb" style="aspect-ratio: 4 / 3; height: auto;" onclick="openWorkLightbox('assets/images/nykaa-store-team.jpg', 'Nykaa Flagship Store Counter Team &amp; Beauty Advisor Floor Activation')">
+                    <img src="assets/images/nykaa-store-team.jpg" alt="Prachi Singh with Nykaa store beauty advisor team" loading="lazy" style="object-position: center 20%;">
+                  </div>
+                  <div class="bda-media-caption">
+                    <div class="bda-media-caption-title">Nykaa Store Floor &amp; Counter Activation</div>
+                    <div class="bda-media-caption-sub"><span class="creative-why-tag">Why I made this:</span> Coordinated counter advisors across L&rsquo;Or&eacute;al, Maybelline &amp; CeraVe so undecided walk-ins got fast live shade matching instead of leaving empty-handed.</div>
+                  </div>
+                </div>
+                <div class="bda-media-card">
+                  <div class="bda-media-thumb" style="aspect-ratio: 4 / 3; height: auto;" onclick="openWorkLightbox('assets/images/nykaa-festive-activation.jpg', 'Nykaa Festive In-Store Retail Drive &amp; Team Briefing')">
+                    <img src="assets/images/nykaa-festive-activation.jpg" alt="Prachi Singh leading Nykaa festive in-store team activation" loading="lazy" style="object-position: center 20%;">
+                  </div>
+                  <div class="bda-media-caption">
+                    <div class="bda-media-caption-title">Nykaa Festive Season Drive &amp; Briefing</div>
+                    <div class="bda-media-caption-sub"><span class="creative-why-tag">Why I made this:</span> Structured festive team briefings and 15-minute makeover slots before Pink Friday traffic so multi-item bundles sold naturally (+34% ABV).</div>
+                  </div>
+                </div>
+              </div>
+              
+            </div>
+            
+            <div style="display:flex; gap:0.75rem; margin-top:1.25rem; flex-wrap:wrap;">
+              <a href="https://www.nykaa.com" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="font-size:0.82rem; padding:0.45rem 1rem;">Visit Nykaa &rarr;</a>
+              <a href="assets/cv/Prachi_Singh_Portfolio_Deck.pdf" target="_blank" class="btn btn-secondary" style="font-size:0.82rem; padding:0.45rem 1rem;">View Strategy Deck (PDF) &rarr;</a>
+            </div>
           </div>
         </div>
       </div>
 
-      <!-- Case Study 1: LinkAssist B2B SaaS (AI & Automation) -->
-      <article id="linkassist" class="cs-card-apple" data-category="automation">
-        <div class="cs-header">
-          <div>
-            <div class="cs-tags">
-              <span class="badge-pill electric-cyan">B2B SaaS</span>
-              <span class="badge-pill live-green">Automation Pipeline</span>
-              <span class="badge-pill">BDA Technologies</span>
-            </div>
-            <h2 class="cs-title">LinkAssist — B2B Automated Inbound Qualification Engine</h2>
-            <p class="cs-subtitle">
-              How behavioral research into B2B scheduling friction led to a zero-decay WhatsApp qualification engine that generated 50+ booked demos with a 25%+ conversion rate.
-            </p>
-          </div>
-          <span class="badge-pill" style="font-family: var(--font-mono); font-size: 0.8rem;">Q3–Q4 2024</span>
-        </div>
-
-        <!-- 4-Pillar Empirical Grid -->
-        <div class="cs-quad-grid">
-          <!-- Column 1: Research -->
-          <div class="cs-trio-col">
-            <div class="cs-trio-header">01 // Research &amp; Insights</div>
-            <div class="cs-trio-title">72% Scheduling Friction</div>
-            <p class="cs-trio-desc">
-              Audit of 200+ inbound ad leads revealed that prospects abandoned traditional calendar links due to too many form fields. Lead intent decayed exponentially if not contacted within 10 minutes.
-            </p>
+      <!-- ================= BRAND PANEL 2: SHOWNEX APP (1L+ & 80K+ STRATEGY) ================= -->
+      <div id="panel-shownex" class="brand-panel">
+        <div class="brand-hero-card">
+          <div class="brand-logo-badge">
+            <span>SHOWNEX APP &bull; VIRAL REELS (1.1L+ &amp; 80K+)</span>
           </div>
 
-          <!-- Column 2: Strategy -->
-          <div class="cs-trio-col">
-            <div class="cs-trio-header">02 // Strategy &amp; Plan</div>
-            <div class="cs-trio-title">Zero-Decay Conversational Flow</div>
-            <p class="cs-trio-desc">
-              Eliminate email scheduling entirely. Route ad form submissions directly into a high-trust WhatsApp qualification flow with an interactive 60-second video demo and 1-tap slot booking.
-            </p>
-          </div>
-
-          <!-- Column 3: Execution & Tools -->
-          <div class="cs-trio-col">
-            <div class="cs-trio-header">03 // Execution &amp; Creatives</div>
-            <div class="cs-trio-title">LinkedIn Marketing &amp; Statics</div>
-            <p class="cs-trio-desc">
-              Designed high-converting static creatives, comparison frameworks, and conversation hooks. Targeted B2B decision-makers on LinkedIn with automated WhatsApp lead qualification funnels.
-            </p>
-          </div>
-
-          <!-- Column 4: Analysis & Results -->
-          <div class="cs-trio-col">
-            <div class="cs-trio-header">04 // Analysis &amp; Results</div>
-            <div class="cs-result-metric">50+ Demos</div>
-            <div class="cs-trio-title">25%+ Lead-to-Demo Rate</div>
-            <p class="cs-trio-desc">
-              Direct client interactions via WhatsApp reduced lead decay; response latency dropped from 24 hours to &lt;90 seconds with a 42% reduction in CAC.
-            </p>
-          </div>
-        </div>
-
-        <!-- Workflow Architecture Box -->
-        <div class="cs-architecture-box">
-          <div class="arch-header">
-            <div class="arch-title">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
-              </svg>
-              <span>Client Interaction &amp; WhatsApp Lead Funnel</span>
+          <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 1.5rem; flex-wrap: wrap; margin-bottom: 1.25rem;">
+            <div>
+              <h2 style="font-size: 1.65rem; font-weight: 800; color: var(--text-primary); margin-bottom: 0.4rem;">Gen-Z Content Strategy &amp; Video-by-Video Retention Architecture</h2>
+              <p style="font-size: 0.95rem; color: var(--text-secondary);">Role: Content Calendars, Viral Reel Hook Systems, Video Editing (Premiere Pro) &amp; Zero-CAC App Growth.</p>
             </div>
-            <span style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--accent-primary);">Latency: &lt; 90 seconds</span>
-          </div>
-
-          <div class="arch-flow">
-            <div class="arch-step">
-              <div class="arch-step-num">STAGE 01</div>
-              <div class="arch-step-label">LinkedIn Ad Creative</div>
-              <div class="arch-step-sub">Statics &amp; Comparison Hook</div>
-            </div>
-            <div class="arch-arrow">&rarr;</div>
-            <div class="arch-step">
-              <div class="arch-step-num">STAGE 02</div>
-              <div class="arch-step-label">Lead Capture</div>
-              <div class="arch-step-sub">Instant Webhook Trigger</div>
-            </div>
-            <div class="arch-arrow">&rarr;</div>
-            <div class="arch-step">
-              <div class="arch-step-num">STAGE 03</div>
-              <div class="arch-step-label">WhatsApp Client Interaction</div>
-              <div class="arch-step-sub">ManyChat Qualification</div>
-            </div>
-            <div class="arch-arrow">&rarr;</div>
-            <div class="arch-step">
-              <div class="arch-step-num">STAGE 04</div>
-              <div class="arch-step-label">Booked Demo</div>
-              <div class="arch-step-sub">Calendar Auto-Sync</div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Campaign Creatives Grid for LinkAssist (Fast Optimized JPGs) -->
-        <div class="cs-media-grid">
-          <div class="cs-media-item">
-            <div class="cs-media-thumb" data-lightbox data-lightbox-src="assets/images/conversational.jpg" data-lightbox-title="Conversational Ad Creative — WhatsApp Flow Hook" data-lightbox-desc="Simulated 1-on-1 dialogue demonstrating immediate qualification and reducing user hesitation.">
-              <img src="assets/images/conversational.jpg" alt="Conversational Ad Creative" class="cs-media-img" loading="lazy" decoding="async">
-              <div class="cs-media-overlay">
-                <span class="cs-media-zoom-btn">🔍 View High-Res</span>
-              </div>
-              <span class="cs-media-pill">1254 × 1254 • Social Ad</span>
-            </div>
-            <div class="cs-media-caption">
-              <strong>Interactive Dialogue Hook (Conversational)</strong>
-              Simulated 1-on-1 WhatsApp consultation creative converting passive scrollers into qualified inbound leads.
+            <div style="text-align: right;">
+              <div style="font-size: 2.25rem; font-weight: 800; color: #0D47FF; font-family: var(--font-sans); line-height: 1;">1.1L+ &amp; 80K+</div>
+              <span style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--text-muted); text-transform: uppercase;">Top Reel View Tiers</span>
             </div>
           </div>
 
-          <div class="cs-media-item">
-            <div class="cs-media-thumb" data-lightbox data-lightbox-src="assets/images/comparison.jpg" data-lightbox-title="B2B Comparison Framework" data-lightbox-desc="Direct contrast graphic dismantling traditional agency hiring friction and highlighting speed advantages.">
-              <img src="assets/images/comparison.jpg" alt="B2B Comparison Graphic" class="cs-media-img" loading="lazy" decoding="async">
-              <div class="cs-media-overlay">
-                <span class="cs-media-zoom-btn">🔍 View High-Res</span>
-              </div>
-              <span class="cs-media-pill">1122 × 1402 • 4:5 Meta Ad</span>
-            </div>
-            <div class="cs-media-caption">
-              <strong>B2B Comparison Framework</strong>
-              Direct contrast graphic highlighting 90-second response latency versus standard 24-48 hour sales email loops.
-            </div>
-          </div>
-
-          <div class="cs-media-item">
-            <div class="cs-media-thumb" data-lightbox data-lightbox-src="assets/images/direct-feature.jpg" data-lightbox-title="Direct Feature Breakdown" data-lightbox-desc="Clear architectural feature matrix demonstrating automation capabilities and integration speed.">
-              <img src="assets/images/direct-feature.jpg" alt="Direct Feature Ad" class="cs-media-img" loading="lazy" decoding="async">
-              <div class="cs-media-overlay">
-                <span class="cs-media-zoom-btn">🔍 View High-Res</span>
-              </div>
-              <span class="cs-media-pill">1254 × 1254 • Feature Matrix</span>
-            </div>
-            <div class="cs-media-caption">
-              <strong>Direct Feature Architecture</strong>
-              Structured feature matrix detailing instant calendar booking, CRM sync, and CRM lead scoring.
-            </div>
-          </div>
-        </div>
-      </article>
-
-      <!-- Case Study 2: Nykaa Beauty (Pink Friday Offline Activations & Discount Management) -->
-      <article id="nykaa" class="cs-card-apple" data-category="retail">
-        <div class="cs-header">
-          <div>
-            <div class="cs-tags">
-              <span class="badge-pill" style="background:#FDF2F8; color:#DB2777; border-color:#FCE7F3;">Pink Friday Sale</span>
-              <span class="badge-pill">Offline Marketing Activations</span>
-              <span class="badge-pill">Discount Offer Management</span>
-            </div>
-            <h2 class="cs-title">Nykaa Beauty — Pink Friday Sale: Offline Activations &amp; Discount Management</h2>
-            <p class="cs-subtitle">
-              How consumer footfall research, experiential in-store makeover activations, and structured discount offers generated ₹88 Lakh across 3 flagship retail stores during Nykaa's marquee Pink Friday Sale.
-            </p>
-          </div>
-          <span class="badge-pill" style="font-family: var(--font-mono); font-size: 0.8rem;">Pink Friday</span>
-        </div>
-
-        <!-- 4-Pillar Empirical Grid -->
-        <div class="cs-quad-grid">
-          <!-- Column 1: Research -->
-          <div class="cs-trio-col">
-            <div class="cs-trio-header">01 // Research &amp; Insights</div>
-            <div class="cs-trio-title">Footfall Drivers &amp; Shade Validation</div>
-            <p class="cs-trio-desc">
-              Festive CPMs surge online, while beauty consumers hesitate to buy high-ticket cosmetic bundles without physical skin-tone matching and texture validation.
-            </p>
-          </div>
-
-          <!-- Column 2: Strategy -->
-          <div class="cs-trio-col">
-            <div class="cs-trio-header">02 // Strategy &amp; Plan</div>
-            <div class="cs-trio-title">Offline Experiential Activations</div>
-            <p class="cs-trio-desc">
-              Drive high-intent digital traffic to physical flagship stores via pre-booked VIP makeover consultations, live shade-matching counters, and festive gift bundles.
-            </p>
-          </div>
-
-          <!-- Column 3: Execution & Tools -->
-          <div class="cs-trio-col">
-            <div class="cs-trio-header">03 // Execution &amp; Offers</div>
-            <div class="cs-trio-title">Discount Offer Management</div>
-            <p class="cs-trio-desc">
-              Structured tiered promotional pricing (Buy 2 Get 1, festive bundles, VIP makeover hampers) and coordinated on-ground store marketing activations across Delhi NCR.
-            </p>
-          </div>
-
-          <!-- Column 4: Analysis & Results -->
-          <div class="cs-trio-col">
-            <div class="cs-trio-header">04 // Analysis &amp; Results</div>
-            <div class="cs-result-metric">₹88 Lakh</div>
-            <div class="cs-trio-title">Pink Friday Offline Revenue</div>
-            <p class="cs-trio-desc">
-              Achieved across 3 flagship stores. Makeover appointment attendees generated a 38% higher average order value (AOV) than regular walk-ins.
-            </p>
-          </div>
-        </div>
-
-        <!-- Curated Campaign Creatives for Nykaa Beauty (Fast Optimized JPGs) -->
-        <div class="cs-media-grid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
-          <div class="cs-media-item">
-            <div class="cs-media-thumb" data-lightbox data-lightbox-src="assets/images/whatsapp-ad.jpg" data-lightbox-title="Nykaa Direct Conversational Ad Hook" data-lightbox-desc="Direct chat UI creative routing digital viewers to VIP in-store makeover appointments and shade consultation.">
-              <img src="assets/images/whatsapp-ad.jpg" alt="Nykaa Direct Conversational Ad" class="cs-media-img" loading="lazy" decoding="async">
-              <div class="cs-media-overlay">
-                <span class="cs-media-zoom-btn">🔍 View High-Res</span>
-              </div>
-              <span class="cs-media-pill">1122 × 1402 • Meta Ad Creative</span>
-            </div>
-            <div class="cs-media-caption">
-              <strong>VIP Makeover Booking Hook (Conversational UI)</strong>
-              Interactive ad creative routing digital beauty shoppers directly into in-store consultation appointments.
-            </div>
-          </div>
-
-          <div class="cs-media-item">
-            <div class="cs-media-thumb" data-lightbox data-lightbox-src="assets/images/skincare-creative-1.jpg" data-lightbox-title="Nykaa Skincare Formulation Showcase" data-lightbox-desc="Macro texture and ingredient breakdown answering consumer validation questions before in-store trials.">
-              <img src="assets/images/skincare-creative-1.jpg" alt="Nykaa Skincare Creative" class="cs-media-img" loading="lazy" decoding="async">
-              <div class="cs-media-overlay">
-                <span class="cs-media-zoom-btn">🔍 View High-Res</span>
-              </div>
-              <span class="cs-media-pill">1254 × 1254 • Product Creative</span>
-            </div>
-            <div class="cs-media-caption">
-              <strong>Formulation &amp; Texture Validation Static</strong>
-              Ingredient breakdown answering skincare concerns and driving shoppers to flagship stores for trials.
-            </div>
-            <div class="cs-media-caption">
-              <strong>Formulation &amp; Texture Validation Static</strong>
-              Ingredient breakdown answering skincare concerns and driving shoppers to flagship stores for trials.
-            </div>
-          </div>
-        </div>
-      </article>
-
-      <!-- Case Study 3: Shownex (Marketing Executive: Content Calendars, Preparation & Research) -->
-      <article id="shownex" class="cs-card-apple" data-category="content">
-        <div class="cs-header">
-          <div>
-            <div class="cs-tags">
-              <span class="badge-pill electric-cyan">Marketing Executive</span>
-              <span class="badge-pill">Content Calendars</span>
-              <span class="badge-pill live-green">Audience Research</span>
-            </div>
-            <h2 class="cs-title">Shownex — Marketing Executive: Content Calendars &amp; Audience Research</h2>
-            <p class="cs-subtitle">
-              How audience sentiment research, structured monthly content calendars, and multi-format content preparation across 4 Instagram channels (including <em>Shownex Frames</em>) generated 100K+ organic views.
-            </p>
-          </div>
-          <span class="badge-pill" style="font-family: var(--font-mono); font-size: 0.8rem;">Shownex Frames</span>
-        </div>
-
-        <!-- 4-Pillar Empirical Grid -->
-        <div class="cs-quad-grid">
-          <!-- Column 1: Research -->
-          <div class="cs-trio-col">
-            <div class="cs-trio-header">01 // Research &amp; Insights</div>
-            <div class="cs-trio-title">Audience Sentiment &amp; Trends</div>
-            <p class="cs-trio-desc">
-              Researched movie discovery habits and fan discussions. Identified that promotional trailers face high fatigue, whereas psychological cinema trivia and curiosity hooks drive 80%+ 5-second retention.
-            </p>
-          </div>
-
-          <!-- Column 2: Strategy -->
-          <div class="cs-trio-col">
-            <div class="cs-trio-header">02 // Strategy &amp; Plan</div>
-            <div class="cs-trio-title">Content Calendar Architecture</div>
-            <p class="cs-trio-desc">
-              Designed structured 30-day content calendars across 4 channels (including <em>Shownex Frames</em>). Balanced high-velocity vertical reels for reach with educational carousels for follower retention.
-            </p>
-          </div>
-
-          <!-- Column 3: Execution & Tools -->
-          <div class="cs-trio-col">
-            <div class="cs-trio-header">03 // Execution &amp; Creatives</div>
-            <div class="cs-trio-title">Content Preparation (Reels &amp; Carousels)</div>
-            <p class="cs-trio-desc">
-              Prepared multi-format creative assets: wrote narrative hooks, storyboarded and edited short-form reels, and crafted informative static carousels.
-            </p>
-          </div>
-
-          <!-- Column 4: Analysis & Results -->
-          <div class="cs-trio-col">
-            <div class="cs-trio-header">04 // Analysis &amp; Results</div>
-            <div class="cs-result-metric">100K+ Views</div>
-            <div class="cs-trio-title">200+ App Installs via DM Automation</div>
-            <p class="cs-trio-desc">
-              92% average completion rate across top-performing assets; generated 200+ direct app downloads with $0 CAC and zero paid advertising spend.
-            </p>
-          </div>
-        </div>
-
-        <!-- Apple iPhone Mockup for Video Reel (Fast Lazy Video) -->
-        <div style="display: flex; justify-content: center; margin: 3rem 0;">
-          <div class="device-iphone">
-            <div class="iphone-island"></div>
-            <div class="iphone-screen">
-              <video src="assets/videos/sequence-02.mp4" class="iphone-video-element" controls playsinline loop preload="none" poster="assets/images/brand-minimal.jpg">
-                <source src="assets/videos/sequence-02.mp4" type="video/mp4">
-              </video>
-              <div class="iphone-content-overlay">
-                <div style="font-size: 0.75rem; color: var(--accent-primary); font-family: var(--font-mono); margin-bottom: 0.25rem;">
-                  @shownex.app // VIRAL HOOK REEL
-                </div>
-                <div style="font-size: 0.95rem; font-weight: 800; color: #FFFFFF; line-height: 1.3;">
-                  Sequence 02: "Psychological Curiosity Hook"
-                </div>
-                <div style="font-size: 0.75rem; color: #34D399; margin-top: 0.35rem; font-family: var(--font-mono);">
-                  ▲ 104,200+ Plays • 92% Completion
-                </div>
-                <div style="background: rgba(255, 255, 255, 0.1); border-radius: 8px; padding: 0.4rem 0.6rem; font-size: 0.7rem; color: var(--text-secondary); margin-top: 0.5rem; backdrop-filter: blur(8px);">
-                  CTA: "Find where to stream on Shownex" &rarr; 200+ App Installs
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Shownex Video Edits Reel Gallery (Fast Lazy Videos) -->
-        <div class="cs-media-grid">
-          <div class="cs-media-item">
-            <div class="cs-video-card-thumb">
-              <video src="assets/videos/robert-pattinson.mp4" controls playsinline preload="none" poster="assets/images/brand-minimal.jpg">
-                <source src="assets/videos/robert-pattinson.mp4" type="video/mp4">
-              </video>
-              <span class="cs-media-pill">47.9 MB • 1080p</span>
-            </div>
-            <div class="cs-media-caption">
-              <strong>Robert Pattinson Entertainment Deep-Dive</strong>
-              Pop culture algorithmic hook script testing actor career evolution pacing and audience retention.
-            </div>
-          </div>
-
-          <div class="cs-media-item">
-            <div class="cs-video-card-thumb">
-              <video src="assets/videos/sequence-02.mp4" controls playsinline preload="none" poster="assets/images/brand-minimal.jpg">
-                <source src="assets/videos/sequence-02.mp4" type="video/mp4">
-              </video>
-              <span class="cs-media-pill">56.1 MB • 9:16 Reel</span>
-            </div>
-            <div class="cs-media-caption">
-              <strong>Viral Reel Sequence 02 — Curiosity Loop</strong>
-              Multi-clip visual pacing structured around open story loops to maximize video replay probability.
-            </div>
-          </div>
-
-          <div class="cs-media-item">
-            <div class="cs-video-card-thumb">
-              <iframe src="https://drive.google.com/file/d/19BVRB4Y9asVoA-H4wo0w5PDQjoOJmAoU/preview" allow="fullscreen" loading="lazy"></iframe>
-              <span class="cs-media-pill">51.4 MB • Sequence 05</span>
-            </div>
-            <div class="cs-media-caption">
-              <strong>Viral Reel Sequence 05 — Rapid Cut Hook</strong>
-              High-cadence 3-second opening hook with dynamic sound design to minimize scroll-past bounce rate.
-            </div>
-          </div>
-        </div>
-
-        <!-- Drive Assets Link Bar for Shownex -->
-        <div class="cs-github-embed">
-          <div class="github-embed-left">
-            <div style="font-size: 2rem;">📱</div>
-            <div class="github-embed-info">
-              <h4>Public Drive Vault: Shownex &amp; Viral Video Edits</h4>
-              <p>Robert Pattinson Series (47.9 MB), Robert Through The Years, Viral Sequences 02/05/11/15</p>
-            </div>
-          </div>
-          <div class="github-embed-badges">
-            <span class="badge-pill" style="color: #F59E0B; border-color: rgba(245, 158, 11, 0.3);">6 Video Files</span>
-            <a href="https://drive.google.com/drive/folders/1kDGdcUSrh8Z-3eD9KlfYOhVVbQybp5uM" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="font-size: 0.8rem; padding: 0.4rem 1rem;">
-              View All 6 in Drive &rarr;
-            </a>
-          </div>
-        </div>
-      </article>
-
-      <!-- Case Study: AI Video Generation Engine (AI & Automation) -->
-      <article id="ai-video-engine" class="cs-card-apple" data-category="automation">
-        <div class="cs-header">
-          <div>
-            <div class="cs-tags">
-              <span class="badge-pill electric-cyan">AI Video Marketing</span>
-              <span class="badge-pill live-green">GenAI Production</span>
-              <span class="badge-pill">Rapid Prototyping</span>
-            </div>
-            <h2 class="cs-title">AI Video Generation Engine — Multi-Variant Commercial Prototyping</h2>
-            <p class="cs-subtitle">
-              Engineered a modular generative AI video workflow to prototype, script, and render 4 commercial video angles in 48 hours for plant protein, coffee, and festive campaigns.
-            </p>
-          </div>
-          <span class="badge-pill" style="font-family: var(--font-mono); font-size: 0.8rem;">GenAI Stack</span>
-        </div>
-
-        <!-- 4-Pillar Empirical Grid -->
-        <div class="cs-quad-grid">
-          <!-- Column 1: Research -->
-          <div class="cs-trio-col">
-            <div class="cs-trio-header">01 // Research &amp; Insights</div>
-            <div class="cs-trio-title">Creative Fatigue &amp; Production Costs</div>
-            <p class="cs-trio-desc">
-              Traditional commercial production takes 3–4 weeks and high studio budgets, limiting creative testing velocity. Video ads fatigue within 14 days on Meta and YouTube.
-            </p>
-          </div>
-
-          <!-- Column 2: Strategy -->
-          <div class="cs-trio-col">
-            <div class="cs-trio-header">02 // Strategy &amp; Plan</div>
-            <div class="cs-trio-title">AI-Accelerated Hook Testing</div>
-            <p class="cs-trio-desc">
-              Develop a repeatable prompt-to-video workflow: LLM script generation &rarr; AI video rendering &rarr; Voice synthesis &rarr; Dynamic captions, testing 4 diverse product narratives simultaneously.
-            </p>
-          </div>
-
-          <!-- Column 3: Execution & Tools -->
-          <div class="cs-trio-col">
-            <div class="cs-trio-header">03 // Execution &amp; Tools</div>
-            <div class="cs-trio-title">GenAI Video Stack + Premiere Pro</div>
-            <p class="cs-trio-desc">
-              Executed using modern GenAI video tools, Runway/Midjourney prompt frameworks, Adobe Premiere Pro post-production, and multi-ratio exports (9:16 vertical &amp; 16:9 widescreen).
-            </p>
-          </div>
-
-          <!-- Column 4: Analysis & Results -->
-          <div class="cs-trio-col">
-            <div class="cs-trio-header">04 // Analysis &amp; Results</div>
-            <div class="cs-result-metric">48 Hours</div>
-            <div class="cs-trio-title">4 Production Videos</div>
-            <p class="cs-trio-desc">
-              Delivered 4 distinct brand commercials (Plant Protein, Coffee Commercial, Rakhi Festive, Personal Story) at 85% lower production cost, accelerating testing velocity from monthly to weekly cycles.
-            </p>
-          </div>
-        </div>
-
-        <!-- Interactive 4-Variant AI Video Showcase Player -->
-        <div class="ai-video-player-container">
-          <div class="ai-video-tabs">
-            <button class="ai-video-tab-btn active" data-ai-video="plant">
-              <span>🌱 Plant Protein (57.8 MB)</span>
-            </button>
-            <button class="ai-video-tab-btn" data-ai-video="coffee">
-              <span>☕ Coffee Assignment (60.4 MB)</span>
-            </button>
-            <button class="ai-video-tab-btn" data-ai-video="rakhi">
-              <span>✨ Rakhi Festive Ad (27.5 MB)</span>
-            </button>
-            <button class="ai-video-tab-btn" data-ai-video="personal">
-              <span>👤 Personal Story (62.7 MB)</span>
-            </button>
-          </div>
-
-          <div class="ai-video-stage">
-            <div class="ai-video-screen">
-              <video id="ai-video-player" src="assets/videos/plant-protein.mp4" controls playsinline preload="none" poster="assets/images/brand-minimal.jpg">
-                <source src="assets/videos/plant-protein.mp4" type="video/mp4">
-              </video>
-            </div>
-
-            <div class="ai-video-details">
-              <div>
-                <div class="ai-video-meta-badge">GENAI COMMERCIAL VARIANT 01</div>
-                <h3 class="ai-video-title">Plant Protein Commercial — High-Conversion Ad</h3>
-                <p class="ai-video-desc">
-                  Generative AI commercial testing organic ingredients, smooth shaker pour dynamics, and clean lifestyle aesthetic.
+          <div class="expandable-breakdown-box">
+            <span style="font-family: var(--font-mono); font-size: 0.78rem; font-weight: 700; color: var(--accent-primary); letter-spacing: 0.05em; text-transform: uppercase;">STRATEGIC VIDEO TIER BREAKDOWN</span>
+            <div class="breakdown-3tier-grid">
+              <div class="tier-card">
+                <span class="badge-pill" style="background:#EEF3FF; color:#0A0A0A; margin-bottom: 0.5rem;">1.1L+ (1,10,000+) REEL STRATEGY</span>
+                <h4 style="font-size: 0.95rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.4rem;">1.8s Pattern-Interrupt &amp; Curiosity Loop</h4>
+                <p style="font-size: 0.85rem; line-height: 1.6; color: var(--text-secondary);">
+                  Opened with an immediate visual contrast + bold pop-culture question in the first 1.8 seconds, cut dead air completely, and used high-contrast kinetic subtitles to drive saves, shares, and algorithmic push past 1,00,000+ views.
                 </p>
               </div>
+              <div class="tier-card">
+                <span class="badge-pill accent-blue" style="margin-bottom: 0.5rem;">80K+ REEL STRATEGY</span>
+                <h4 style="font-size: 0.95rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.4rem;">Mid-Reel Reset &amp; Loopable Outro</h4>
+                <p style="font-size: 0.85rem; line-height: 1.6; color: var(--text-secondary);">
+                  Structured 3-act sequence pacing with a 7-second audio/visual pattern reset and seamless end-to-start loop framing, lifting 3-second hold from 22% to 64% and holding 48% past 15s across 80,000+ view reels.
+                </p>
+              </div>
+              <div class="tier-card">
+                <span class="badge-pill" style="background:#FEF3C7; color:#B45309; margin-bottom: 0.5rem;">DELIVERABLES BUILT</span>
+                <h4 style="font-size: 0.95rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.4rem;">Full Content Pipeline &amp; -75% Prep Time</h4>
+                <p style="font-size: 0.85rem; line-height: 1.6; color: var(--text-secondary);">
+                  Delivered monthly content calendars, hook script sheets, 6+ Premiere Pro video edits (`Robert Pattinson`, `Robert Through the Years`, `Sequence 02/05/11/15`), carousels, and batch workflows cutting weekly effort from 16 hrs to 4 hrs.
+                </p>
+              </div>
+            </div>
 
-              <div class="ai-video-specs">
-                <div class="ai-video-spec-row">
-                  <span>Stack / Pipeline:</span>
-                  <span id="ai-spec-tool">Runway Gen-2 + Premiere Pro</span>
+            <div class="bda-gallery-grid" style="margin-top:1.35rem;">
+              <div class="bda-media-card">
+                <div style="height:165px; background:#0A0A0A;">
+                  <video src="assets/videos/robert-pattinson.mp4#t=0.5" controls playsinline preload="metadata"></video>
                 </div>
-                <div class="ai-video-spec-row">
-                  <span>Render Format:</span>
-                  <span id="ai-spec-format">16:9 Landscape (1080p)</span>
-                </div>
-                <div class="ai-video-spec-row">
-                  <span>File Size:</span>
-                  <span id="ai-spec-size">57.8 MB</span>
-                </div>
-                <div class="ai-video-spec-row">
-                  <span>Runtime:</span>
-                  <span id="ai-spec-runtime">0:32</span>
+                <div class="bda-media-caption">
+                  <div class="bda-media-caption-title">1.1L+ Tier Strategy &bull; Robert Pattinson Reel</div>
+                  <div class="bda-media-caption-sub"><span class="creative-why-tag">Why I made this:</span> Built a 1.8s curiosity-gap opening with kinetic subtitles to test whether pop-culture nostalgia could hold Gen-Z viewers past 3s organically (1.1L+ views).</div>
                 </div>
               </div>
-
-              <div style="margin-top: 1.25rem;">
-                <a href="https://drive.google.com/drive/folders/1bndG2img03GycdToujs4DktQFrV2OI2E" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="width: 100%; font-size: 0.8rem; text-align: center; justify-content: center;">
-                  Open Public AI Videos Drive &rarr;
-                </a>
+              <div class="bda-media-card">
+                <div style="height:165px; background:#0A0A0A;">
+                  <video src="assets/videos/sequence-02.mp4#t=0.5" controls playsinline preload="metadata"></video>
+                </div>
+                <div class="bda-media-caption">
+                  <div class="bda-media-caption-title">80K+ Tier Strategy &bull; Sequence 02 Reel</div>
+                  <div class="bda-media-caption-sub"><span class="creative-why-tag">Why I made this:</span> Engineered a 7s visual reset and beat-synced transitions in Premiere Pro to prevent mid-reel drop-off and lift loopable replays (80K+ views).</div>
+                </div>
               </div>
             </div>
-          </div>
-        </div>
-      </article>
-
-      <!-- Case Study 4: Paramani Jewels (Luxury & Hospitality) -->
-      <article id="paramani" class="cs-card-apple" data-category="luxury">
-        <div class="cs-header">
-          <div>
-            <div class="cs-tags">
-              <span class="badge-pill electric-cyan">Luxury Jewelry</span>
-              <span class="badge-pill">Brand Positioning</span>
-              <span class="badge-pill">Editorial Strategy</span>
+            
+            <div style="display:flex; gap:0.75rem; margin-top:1.25rem; flex-wrap:wrap;">
+              <a href="https://drive.google.com/drive/folders/1kDGdcUSrh8Z-3eD9KlfYOhVVbQybp5uM" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="font-size:0.82rem; padding:0.45rem 1rem;">Open Video Folder in Drive &rarr;</a>
             </div>
-            <h2 class="cs-title">Paramani Jewels — "Where Details Bloom" Campaign</h2>
-            <p class="cs-subtitle">
-              How high-net-worth client research avoided destructive discounting and maintained luxury price integrity during the monsoon slump.
-            </p>
-          </div>
-          <span class="badge-pill" style="font-family: var(--font-mono); font-size: 0.8rem;">Luxury Retail</span>
-        </div>
-
-        <!-- 4-Pillar Empirical Grid -->
-        <div class="cs-quad-grid">
-          <!-- Column 1: Research -->
-          <div class="cs-trio-col">
-            <div class="cs-trio-header">01 // Research &amp; Insights</div>
-            <div class="cs-trio-title">The Discounting Trap</div>
-            <p class="cs-trio-desc">
-              Competitor audit revealed jewelers slashed prices during monsoon, destroying luxury brand cachet. Interviews with HNW buyers showed they buy for emotional symbolism, not minor discounts.
-            </p>
-          </div>
-
-          <!-- Column 2: Strategy -->
-          <div class="cs-trio-col">
-            <div class="cs-trio-header">02 // Strategy &amp; Plan</div>
-            <div class="cs-trio-title">"Surya Chandra" Nature Synergy</div>
-            <p class="cs-trio-desc">
-              Position diamond craftsmanship around the poetic symbolism of monsoon blooming. Frame jewelry as heirloom art rather than commercial merchandise.
-            </p>
-          </div>
-
-          <!-- Column 3: Execution & Tools -->
-          <div class="cs-trio-col">
-            <div class="cs-trio-header">03 // Execution &amp; Tools</div>
-            <div class="cs-trio-title">Macro Visuals &amp; VIP Concierge</div>
-            <p class="cs-trio-desc">
-              Macro product photography, high-touch WhatsApp digital lookbooks for private client lists, and exclusive invitations to private salon viewings.
-            </p>
-          </div>
-
-          <!-- Column 4: Analysis & Results -->
-          <div class="cs-trio-col">
-            <div class="cs-trio-header">04 // Analysis &amp; Results</div>
-            <div class="cs-result-metric">Zero Discount</div>
-            <div class="cs-trio-title">100% Salon Attendance</div>
-            <p class="cs-trio-desc">
-              Maintained 100% full margin pricing without a single markdown; established a strong pipeline of pre-festive bridal commissions.
-            </p>
           </div>
         </div>
+      </div>
 
-        <!-- Campaign Creatives Grid for Paramani Jewels (Fast Optimized JPGs) -->
-        <div class="cs-media-grid">
-          <div class="cs-media-item">
-            <div class="cs-media-thumb" data-lightbox data-lightbox-src="assets/images/skincare-creative-2.jpg" data-lightbox-title="Paramani Jewels Luxury Macro Presentation" data-lightbox-desc="Sensory craftsmanship and material reflection highlighting heirloom diamond finish without markdown language.">
-              <img src="assets/images/skincare-creative-2.jpg" alt="Paramani Luxury Craftsmanship" class="cs-media-img" loading="lazy" decoding="async">
-              <div class="cs-media-overlay">
-                <span class="cs-media-zoom-btn">🔍 View High-Res</span>
+      <!-- ================= BRAND PANEL 3: BDA TECH (LINKASSIST ONLY) ================= -->
+      <div id="panel-bda" class="brand-panel">
+        <div class="brand-hero-card">
+          <div class="brand-logo-badge">
+            <span>BDA TECHNOLOGIES &bull; LINKASSIST B2B PRODUCT CREATIVES</span>
+          </div>
+
+          <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 1.5rem; flex-wrap: wrap; margin-bottom: 1.25rem;">
+            <div>
+              <h2 style="font-size: 1.65rem; font-weight: 800; color: var(--text-primary); margin-bottom: 0.4rem;">Conversational WhatsApp Lead Inbound &amp; LinkAssist Creatives</h2>
+              <p style="font-size: 0.95rem; color: var(--text-secondary);">Role: Inbound Funnel Design, Form Friction Audit, Static Creative Direction (Canva Pro) &amp; Lead Qualification for LinkAssist.</p>
+            </div>
+            <div style="text-align: right;">
+              <div style="font-size: 2.25rem; font-weight: 800; color: #14532D; font-family: var(--font-sans); line-height: 1;">25%+ Conv</div>
+              <span style="font-family:var(--font-mono); font-size:0.75rem; color:var(--text-muted); text-transform:uppercase;">50+ Demos Booked</span>
+            </div>
+          </div>
+
+          <div class="expandable-breakdown-box">
+            <span style="font-family: var(--font-mono); font-size: 0.78rem; font-weight: 700; color: var(--accent-primary); letter-spacing: 0.05em; text-transform: uppercase;">STRATEGIC 3-LAYER BREAKDOWN</span>
+            <div class="breakdown-3tier-grid">
+              <div class="tier-card">
+                <span class="badge-pill accent-blue" style="margin-bottom: 0.5rem;">BUSINESS LEVEL</span>
+                <h4 style="font-size: 0.95rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.4rem;">Stopping Form Abandonment for LinkAssist</h4>
+                <p style="font-size: 0.85rem; line-height: 1.6; color: var(--text-secondary);">
+                  B2B SaaS inquiries stall when prospects have to fill out 7-field web forms and wait 24&ndash;48 hours for an email reply.
+                </p>
               </div>
-              <span class="cs-media-pill">1122 × 1402 • Luxury Lookbook</span>
-            </div>
-            <div class="cs-media-caption">
-              <strong>Luxury Product Macro Presentation</strong>
-              Sensory craftsmanship lighting highlighting heirloom diamond finish without markdown language.
-            </div>
-          </div>
-
-          <div class="cs-media-item">
-            <div class="cs-media-thumb" data-lightbox data-lightbox-src="assets/images/brand-minimal.jpg" data-lightbox-title="Minimalist Luxury Brand Identity" data-lightbox-desc="Clean typography-led aesthetic: 'Everything you need, nothing you don’t' reinforcing understated elegance.">
-              <img src="assets/images/brand-minimal.jpg" alt="Luxury Minimalist Identity" class="cs-media-img" loading="lazy" decoding="async">
-              <div class="cs-media-overlay">
-                <span class="cs-media-zoom-btn">🔍 View High-Res</span>
+              <div class="tier-card">
+                <span class="badge-pill live-green" style="margin-bottom: 0.5rem;">MARKETING LEVEL</span>
+                <h4 style="font-size: 0.95rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.4rem;">Direct WhatsApp Demo Journey</h4>
+                <p style="font-size: 0.85rem; line-height: 1.6; color: var(--text-secondary);">
+                  Replaced long forms with a fast "Instant WhatsApp Demo" CTA paired with clean LinkAssist LinkedIn statics, booking 50+ qualified demos at 25%+ conversion.
+                </p>
               </div>
-              <span class="cs-media-pill">1080 × 1080 • Brand Identity</span>
-            </div>
-            <div class="cs-media-caption">
-              <strong>Understated Luxury Positioning</strong>
-              Minimalist visual identity reinforcing heirloom heritage and high-net-worth brand alignment.
-            </div>
-          </div>
-
-          <div class="cs-media-item">
-            <div class="cs-media-thumb" data-lightbox data-lightbox-src="assets/images/quote-linkedin.jpg" data-lightbox-title="Artsy Quote Thought Leadership Post" data-lightbox-desc="High-engagement social graphic exploring the philosophy of design, materials, and consumer appreciation.">
-              <img src="assets/images/quote-linkedin.jpg" alt="Artsy Quote Post" class="cs-media-img" loading="lazy" decoding="async">
-              <div class="cs-media-overlay">
-                <span class="cs-media-zoom-btn">🔍 View High-Res</span>
+              <div class="tier-card">
+                <span class="badge-pill" style="background:#FEF3C7; color:#B45309; margin-bottom: 0.5rem;">LINKASSIST CREATIVES</span>
+                <h4 style="font-size: 0.95rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.4rem;">4 Product &amp; ICP Statics</h4>
+                <p style="font-size: 0.85rem; line-height: 1.6; color: var(--text-secondary);">
+                  Created founder-hook statics and 4-step feature infographics for LinkAssist to improve feed clarity and qualify warm inbound leads faster.
+                </p>
               </div>
-              <span class="cs-media-pill">1200 × 1200 • Editorial Social</span>
             </div>
-            <div class="cs-media-caption">
-              <strong>Editorial Social Thought Leadership</strong>
-              Curated artsy quote creative bridging luxury aesthetics with organic social virality.
+
+            <!-- Verified LinkAssist Statics Only -->
+            <div style="margin-top: 1.5rem;">
+              <div style="font-family:var(--font-mono); font-size:0.78rem; font-weight:800; color:#0D47FF; letter-spacing:0.05em; text-transform:uppercase; margin-bottom:0.75rem;">LINKASSIST CAMPAIGN PICTURES (CLICK ANY IMAGE TO ZOOM)</div>
+              <div class="bda-gallery-grid">
+                <div class="bda-media-card">
+                  <div class="bda-media-thumb" onclick="openWorkLightbox('skincare-creative-1.jpg', 'LinkAssist: Your ICP is scrolling right now')">
+                    <img src="skincare-creative-1.jpg" alt="LinkAssist ICP Static" loading="lazy">
+                  </div>
+                  <div class="bda-media-caption">
+                    <div class="bda-media-caption-title">LinkAssist &bull; Clarity Over Noise</div>
+                    <div class="bda-media-caption-sub"><span class="creative-why-tag">Why I made this:</span> Called out the exact moment a founder scrolls past noisy feeds&mdash;framing LinkAssist&rsquo;s sharp positioning as the faster route to inbound conversations.</div>
+                  </div>
+                </div>
+                <div class="bda-media-card">
+                  <div class="bda-media-thumb" onclick="openWorkLightbox('quote-linkedin.jpg', 'LinkAssist: 3 Things Founders Do Differently')">
+                    <img src="quote-linkedin.jpg" alt="LinkAssist Growth Graph Static" loading="lazy">
+                  </div>
+                  <div class="bda-media-caption">
+                    <div class="bda-media-caption-title">LinkAssist &bull; Growth Hook Static</div>
+                    <div class="bda-media-caption-sub"><span class="creative-why-tag">Why I made this:</span> Designed to visually contrast random posting burnout against a repeatable system so frustrated SaaS founders recognized the fix immediately.</div>
+                  </div>
+                </div>
+                <div class="bda-media-card">
+                  <div class="bda-media-thumb" onclick="openWorkLightbox('slide4-consistency.jpg', 'LinkAssist: One post, three months of silence')">
+                    <img src="slide4-consistency.jpg" alt="LinkAssist Consistency Static" loading="lazy">
+                  </div>
+                  <div class="bda-media-caption">
+                    <div class="bda-media-caption-title">LinkAssist &bull; Consistency Problem</div>
+                    <div class="bda-media-caption-sub"><span class="creative-why-tag">Why I made this:</span> Created as a pattern-interrupt showing how going silent for 3 months breaks buyer trust before prospects ever click a demo CTA.</div>
+                  </div>
+                </div>
+                <div class="bda-media-card">
+                  <div class="bda-media-thumb" onclick="openWorkLightbox('brand-minimal.jpg', 'LinkAssist: 4-Step Feature Infographic')">
+                    <img src="brand-minimal.jpg" alt="LinkAssist Feature Breakdown" loading="lazy">
+                  </div>
+                  <div class="bda-media-caption">
+                    <div class="bda-media-caption-title">LinkAssist &bull; 4-Step Product Breakdown</div>
+                    <div class="bda-media-caption-sub"><span class="creative-why-tag">Why I made this:</span> Simplified LinkAssist&rsquo;s workflow into 4 visual steps so non-technical decision-makers grasped product value in 4 seconds and messaged on WhatsApp.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <div style="display:flex; gap:0.75rem; margin-top:1.25rem; flex-wrap:wrap;">
+              <a href="https://drive.google.com/drive/folders/1glnqb3OMwR2G5MP02wgiTfH9UaXHJiV3" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="font-size:0.82rem; padding:0.45rem 1rem;">Open Carousels / Statics Drive &rarr;</a>
+              <a href="https://wa.me/919864800901" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="font-size:0.82rem; padding:0.45rem 1rem;">Test WhatsApp Inbound Demo &rarr;</a>
             </div>
           </div>
         </div>
-      </article>
+      </div>
 
-      <!-- Case Study 5: DIVA Italian Restaurant (Luxury & Hospitality) -->
-      <article id="diva" class="cs-card-apple" data-category="luxury">
-        <div class="cs-header">
-          <div>
-            <div class="cs-tags">
-              <span class="badge-pill electric-cyan">Fine Dining</span>
-              <span class="badge-pill">Experiential Branding</span>
-              <span class="badge-pill">Delhi NCR</span>
+      <!-- ================= BRAND PANEL 4: INFLUENCERS ================= -->
+      <div id="panel-influencer" class="brand-panel">
+        <div class="brand-hero-card">
+          <div class="brand-logo-badge">
+            <span>INFLUENCER MARKETING &bull; ASTROTALK &amp; LENSKART</span>
+          </div>
+
+          <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 1.5rem; flex-wrap: wrap; margin-bottom: 1.25rem;">
+            <div>
+              <h2 style="font-size: 1.65rem; font-weight: 800; color: var(--text-primary); margin-bottom: 0.4rem;">Creator Scouting, Relationship Building &amp; Campaign Management</h2>
+              <p style="font-size: 0.95rem; color: var(--text-secondary);">Role: Creator Discovery, Relationship Management, Brief Alignment &amp; Onboarding Across Astrotalk &amp; Lenskart.</p>
             </div>
-            <h2 class="cs-title">DIVA Italian Restaurant — Experiential Culinary Narrative</h2>
-            <p class="cs-subtitle">
-              How diner sentiment research elevated an authentic Italian heritage brand above generic hospitality competitors in Delhi NCR.
-            </p>
+            <div style="text-align: right;">
+              <div style="font-size: 2.25rem; font-weight: 800; color: #0D47FF; font-family: var(--font-sans); line-height: 1;">50+ Creators</div>
+              <span style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--text-muted); text-transform: uppercase;">Astrotalk &amp; Lenskart</span>
+            </div>
           </div>
-          <span class="badge-pill" style="font-family: var(--font-mono); font-size: 0.8rem;">Hospitality</span>
+
+          <div class="expandable-breakdown-box">
+            <span style="font-family: var(--font-mono); font-size: 0.78rem; font-weight: 700; color: var(--accent-primary); letter-spacing: 0.05em; text-transform: uppercase;">CREATOR OPERATIONS BREAKDOWN</span>
+            <div class="breakdown-3tier-grid">
+              <div class="tier-card">
+                <span class="badge-pill accent-blue" style="margin-bottom: 0.5rem;">1. CREATOR DISCOVERY</span>
+                <h4 style="font-size: 0.95rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.4rem;">Sourcing Right-Fit Creators</h4>
+                <p style="font-size: 0.85rem; line-height: 1.6; color: var(--text-secondary);">
+                  Helped identify and shortlist authentic creators for Astrotalk and Lenskart by reviewing comment trust, content consistency, and genuine audience fit.
+                </p>
+              </div>
+              <div class="tier-card">
+                <span class="badge-pill live-green" style="margin-bottom: 0.5rem;">2. RELATIONSHIP &amp; ONBOARDING</span>
+                <h4 style="font-size: 0.95rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.4rem;">50+ Creators Onboarded Smoothly</h4>
+                <p style="font-size: 0.85rem; line-height: 1.6; color: var(--text-secondary);">
+                  Built strong 1-on-1 relationships with creators, handled outreach and coordination, and onboarded 50+ creators across Astrotalk and Lenskart campaigns.
+                </p>
+              </div>
+              <div class="tier-card">
+                <span class="badge-pill" style="background:#FEF3C7; color:#B45309; margin-bottom: 0.5rem;">3. CAMPAIGN EXECUTION</span>
+                <h4 style="font-size: 0.95rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.4rem;">End-to-End Briefs &amp; Tracking</h4>
+                <p style="font-size: 0.85rem; line-height: 1.6; color: var(--text-secondary);">
+                  Managed campaign briefs in MS Word and roster tracking in MS Excel so every creator deliverable went live smoothly&mdash;without designing statics or editing creators&rsquo; own videos.
+                </p>
+              </div>
+            </div>
+            
+            <!-- Visual 4-Step Creator Onboarding Workflow (Zero Fake Statics/Videos) -->
+            <div class="v4-creator-flow">
+              <div class="v4-flow-step">
+                <div class="v4-flow-num">STEP 01 &bull; DISCOVERY</div>
+                <strong style="font-size:0.86rem; color:#0A0A0A;">Niche &amp; Audience Match</strong>
+                <p style="font-size:0.78rem; color:#3F4756; margin:0.25rem 0 0 0;">Audited comment intent and real engagement for Astrotalk &amp; Lenskart niches.</p>
+              </div>
+              <div class="v4-flow-step">
+                <div class="v4-flow-num">STEP 02 &bull; OUTREACH</div>
+                <strong style="font-size:0.86rem; color:#0A0A0A;">1-on-1 Relationship Building</strong>
+                <p style="font-size:0.78rem; color:#3F4756; margin:0.25rem 0 0 0;">Built genuine creator trust so turnarounds and collaborations ran smoothly.</p>
+              </div>
+              <div class="v4-flow-step">
+                <div class="v4-flow-num">STEP 03 &bull; ONBOARDING</div>
+                <strong style="font-size:0.86rem; color:#0A0A0A;">50+ Creators Onboarded</strong>
+                <p style="font-size:0.78rem; color:#3F4756; margin:0.25rem 0 0 0;">Standardized MS Word talking-point briefs and aligned campaign expectations.</p>
+              </div>
+              <div class="v4-flow-step">
+                <div class="v4-flow-num">STEP 04 &bull; DELIVERY</div>
+                <strong style="font-size:0.86rem; color:#0A0A0A;">Live Tracking in MS Excel</strong>
+                <p style="font-size:0.78rem; color:#3F4756; margin:0.25rem 0 0 0;">Tracked post go-live dates and deliverables across every creator roster cleanly.</p>
+              </div>
+            </div>
+
+            <div style="display:flex; gap:0.75rem; margin-top:1.25rem; flex-wrap:wrap;">
+              <a href="contact.html" class="btn btn-secondary" style="font-size:0.82rem; padding:0.45rem 1rem;">Discuss Creator Partnerships &rarr;</a>
+            </div>
+          </div>
         </div>
+      </div>
 
-        <!-- 4-Pillar Empirical Grid -->
-        <div class="cs-quad-grid">
-          <!-- Column 1: Research -->
-          <div class="cs-trio-col">
-            <div class="cs-trio-header">01 // Research &amp; Insights</div>
-            <div class="cs-trio-title">Food Photography Fatigue</div>
-            <p class="cs-trio-desc">
-              Consumer review mining showed that diners viewed generic pasta and pizza imagery as indistinguishable. What drove premium reservations was the artisan craft and human story of the kitchen.
-            </p>
+      <!-- ================= BRAND PANEL 5: DIVA — THE ITALIAN RESTAURANT ================= -->
+      <div id="panel-diva" class="brand-panel">
+        <div class="brand-hero-card">
+          <div class="brand-logo-badge">
+            <span>DIVA &bull; THE ITALIAN RESTAURANT &bull; LUXURY HOSPITALITY &amp; BRAND PERCEPTION</span>
           </div>
 
-          <!-- Column 2: Strategy -->
-          <div class="cs-trio-col">
-            <div class="cs-trio-header">02 // Strategy &amp; Plan</div>
-            <div class="cs-trio-title">Food &times; Experience &times; People</div>
-            <p class="cs-trio-desc">
-              Shift focus from dishes to heritage. Feature Chef Ritu Dalmia's authentic Italian ingredient sourcing, handmade pasta traditions, and wine-pairing experiences.
-            </p>
+          <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 1.5rem; flex-wrap: wrap; margin-bottom: 1.25rem;">
+            <div>
+              <h2 style="font-size: 1.65rem; font-weight: 800; color: var(--text-primary); margin-bottom: 0.4rem;">DIVA: Food &times; Experience &times; People &mdash; Keeping Every Guest Touchpoint Premium</h2>
+              <p style="font-size: 0.95rem; color: var(--text-secondary);">Role: Brand Creative Direction, Hospitality Visual Storytelling, Menu &amp; Print Aesthetics (Canva Pro) &amp; Experience Positioning.</p>
+            </div>
+            <div style="text-align: right;">
+              <div style="font-size: 2.25rem; font-weight: 800; color: #0D47FF; font-family: var(--font-sans); line-height: 1;">9 Assets</div>
+              <span style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--text-muted); text-transform: uppercase;">Luxury Positioning Suite</span>
+            </div>
           </div>
 
-          <!-- Column 3: Execution & Tools -->
-          <div class="cs-trio-col">
-            <div class="cs-trio-header">03 // Execution &amp; Tools</div>
-            <div class="cs-trio-title">Cinematic Kitchen Series</div>
-            <p class="cs-trio-desc">
-              Executed an authentic behind-the-scenes Instagram series, curated weekend tasting menu announcements, and targeted food connoisseur community hubs.
-            </p>
-          </div>
+          <div class="expandable-breakdown-box">
+            <span style="font-family: var(--font-mono); font-size: 0.78rem; font-weight: 700; color: var(--accent-primary); letter-spacing: 0.05em; text-transform: uppercase;">BRAND PERCEPTION ARCHITECTURE</span>
+            <div class="breakdown-3tier-grid">
+              <div class="tier-card">
+                <span class="badge-pill accent-blue" style="margin-bottom: 0.5rem;">CUSTOMER MINDSET</span>
+                <h4 style="font-size: 0.95rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.4rem;">Selling the Whole Evening, Not Just a Plate</h4>
+                <p style="font-size: 0.85rem; line-height: 1.6; color: var(--text-secondary);">
+                  Guests choose luxury Italian dining for mood, ritual, and memory. Every creative shifts focus from plain food photos to candlelit table moments, wine pours, and unhurried conversation.
+                </p>
+              </div>
+              <div class="tier-card">
+                <span class="badge-pill live-green" style="margin-bottom: 0.5rem;">VISUAL RESTRAINT</span>
+                <h4 style="font-size: 0.95rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.4rem;">Why Minimal Typography Keeps DIVA Premium</h4>
+                <p style="font-size: 0.85rem; line-height: 1.6; color: var(--text-secondary);">
+                  Replaced loud discount bursts with airy ivory-marble surfaces, classical editorial serifs, gold accents, and embossed linen cues&mdash;protecting heritage restaurant prestige across Instagram &amp; tableside print.
+                </p>
+              </div>
+              <div class="tier-card">
+                <span class="badge-pill" style="background:#FEF3C7; color:#B45309; margin-bottom: 0.5rem;">FULL TOUCHPOINT SUITE</span>
+                <h4 style="font-size: 0.95rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.4rem;">Print, Carousels, Catering &amp; Seasonal Video</h4>
+                <p style="font-size: 0.85rem; line-height: 1.6; color: var(--text-secondary);">
+                  Unified 4-course tasting menus, QR table tents, mirrored catering showcases, chef-led hospitality portraits, interactive polls, and seasonal launch reels under one coherent luxury identity.
+                </p>
+              </div>
+            </div>
 
-          <!-- Column 4: Analysis & Results -->
-          <div class="cs-trio-col">
-            <div class="cs-trio-header">04 // Analysis &amp; Results</div>
-            <div class="cs-result-metric">Full Tables</div>
-            <div class="cs-trio-title">95%+ Weekend Occupancy</div>
-            <p class="cs-trio-desc">
-              Consistent sell-outs for weekend dinner services and a measurable increase in high-margin chef tasting table bookings.
-            </p>
+            <!-- DIVA Brand Creatives & Seasonal Video Reel -->
+            <div style="margin-top: 1.5rem;">
+              <div style="font-family:var(--font-mono); font-size:0.78rem; font-weight:800; color:#0D47FF; letter-spacing:0.05em; text-transform:uppercase; margin-bottom:0.75rem;">DIVA HOSPITALITY CREATIVES &amp; SEASONAL VIDEO (CLICK ANY IMAGE TO ZOOM)</div>
+              <div class="bda-gallery-grid">
+                <div class="bda-media-card">
+                  <div class="bda-media-thumb" onclick="openWorkLightbox('assets/diva/diva-menu-journey.jpg', 'DIVA 4-Course Set Menu Spread — A Menu, A Journey')">
+                    <img src="assets/diva/diva-menu-journey.jpg" alt="DIVA A Menu A Journey 4-Course Set Menu" loading="lazy">
+                  </div>
+                  <div class="bda-media-caption">
+                    <div class="bda-media-caption-title">&ldquo;A Menu, A Journey&rdquo; &bull; 4-Course Set Menu</div>
+                    <div class="bda-media-caption-sub"><span class="creative-why-tag">Why I made this:</span> Used warm marble flatlays and classic Italian editorial typography (<em>Chef&rsquo;s Choice &rarr; Dolce</em>) so guests perceive a curated tasting ritual before ordering.</div>
+                  </div>
+                </div>
+
+                <div class="bda-media-card">
+                  <div class="bda-media-thumb" onclick="openWorkLightbox('assets/diva/diva-table-tent-qr.jpg', 'DIVA Embossed Linen Table Tent &amp; Discovery QR')">
+                    <img src="assets/diva/diva-table-tent-qr.jpg" alt="DIVA A New Chapter Awaits QR Table Tent" loading="lazy">
+                  </div>
+                  <div class="bda-media-caption">
+                    <div class="bda-media-caption-title">&ldquo;A New Chapter Awaits&rdquo; &bull; Table Tent QR</div>
+                    <div class="bda-media-caption-sub"><span class="creative-why-tag">Why I made this:</span> Framed an Amalfi arch on tactile ivory cardstock beside a brass table lamp, turning a tableside QR scan (<em>Delhi | Mumbai | Milan | Dubai</em>) into a VIP invitation.</div>
+                  </div>
+                </div>
+
+                <div class="bda-media-card">
+                  <div class="bda-media-thumb" onclick="openWorkLightbox('assets/diva/diva-where-experience-matters.jpg', 'DIVA Candlelit Dining — Where Experience Matters')">
+                    <img src="assets/diva/diva-where-experience-matters.jpg" alt="DIVA Where Experience Matters Candlelit Table" loading="lazy">
+                  </div>
+                  <div class="bda-media-caption">
+                    <div class="bda-media-caption-title">&ldquo;Where Experience Matters.&rdquo; &bull; Fine Dining</div>
+                    <div class="bda-media-caption-sub"><span class="creative-why-tag">Why I made this:</span> Spotlighted red wine pours, warm ambient glow, handmade pasta, and the monogrammed DIVA napkin to make customers mentally feel the dinner atmosphere.</div>
+                  </div>
+                </div>
+
+                <div class="bda-media-card">
+                  <div class="bda-media-thumb" onclick="openWorkLightbox('assets/diva/diva-great-dining-poll.jpg', 'DIVA Interactive Story Poll — What Makes a Great Dining Experience?')">
+                    <img src="assets/diva/diva-great-dining-poll.jpg" alt="DIVA What Makes a Great Dining Experience Poll" loading="lazy">
+                  </div>
+                  <div class="bda-media-caption">
+                    <div class="bda-media-caption-title">Dining Experience Poll &bull; Story Interactive</div>
+                    <div class="bda-media-caption-sub"><span class="creative-why-tag">Why I made this:</span> Paired truffle pasta &amp; chilled wine with a two-choice engagement prompt (<em>Good Food</em> vs <em>The Whole Experience</em>), reinforcing that DIVA delivers both.</div>
+                  </div>
+                </div>
+
+                <div class="bda-media-card">
+                  <div class="bda-media-thumb" onclick="openWorkLightbox('assets/diva/diva-chef-crafted-table.jpg', 'DIVA The Chef Crafted Table — Luxury Catering Display')">
+                    <img src="assets/diva/diva-chef-crafted-table.jpg" alt="DIVA The Chef Crafted Table Display" loading="lazy">
+                  </div>
+                  <div class="bda-media-caption">
+                    <div class="bda-media-caption-title">&ldquo;The Chef Crafted Table&rdquo; &bull; Event Styling</div>
+                    <div class="bda-media-caption-sub"><span class="creative-why-tag">Why I made this:</span> Positioned mirrored risers, citrus foliage, and plated canap&eacute;s cleanly so private events &amp; catering look bespoke and architectural rather than standard buffet lines.</div>
+                  </div>
+                </div>
+
+                <div class="bda-media-card">
+                  <div class="bda-media-thumb" onclick="openWorkLightbox('assets/diva/diva-menu-worth-talking-about.jpg', 'DIVA Artisanal Ingredient &amp; Plating Showcase')">
+                    <img src="assets/diva/diva-menu-worth-talking-about.jpg" alt="DIVA A Menu Worth Talking About Tomato Display" loading="lazy">
+                  </div>
+                  <div class="bda-media-caption">
+                    <div class="bda-media-caption-title">&ldquo;A Menu Worth Talking About&rdquo; &bull; Craft</div>
+                    <div class="bda-media-caption-sub"><span class="creative-why-tag">Why I made this:</span> Styled vine tomatoes &amp; fresh basil right beneath elevated ceramic bowls, visually proving fresh provenance and chef-grade detail to discerning diners.</div>
+                  </div>
+                </div>
+
+                <div class="bda-media-card">
+                  <div class="bda-media-thumb" onclick="openWorkLightbox('assets/diva/diva-kitchen-special-moments.jpg', 'DIVA Hospitality Warmth — From Our Kitchen to Your Special Moments')">
+                    <img src="assets/diva/diva-kitchen-special-moments.jpg" alt="DIVA From Our Kitchen to Your Special Moments" loading="lazy">
+                  </div>
+                  <div class="bda-media-caption">
+                    <div class="bda-media-caption-title">&ldquo;From Our Kitchen to Your Special Moments&rdquo;</div>
+                    <div class="bda-media-caption-sub"><span class="creative-why-tag">Why I made this:</span> Put genuine chef energy beside vibrant Le Creuset pots outdoors, showing that DIVA luxury hospitality feels personal, joyful, and warm rather than distant.</div>
+                  </div>
+                </div>
+
+                <div class="bda-media-card">
+                  <div class="bda-media-thumb" onclick="openWorkLightbox('assets/diva/diva-when-it-comes-together.jpg', 'DIVA 3-Panel Carousel Story — When It All Comes Together')">
+                    <img src="assets/diva/diva-when-it-comes-together.jpg" alt="DIVA When It All Comes Together 3-Panel Banner" loading="lazy">
+                  </div>
+                  <div class="bda-media-caption">
+                    <div class="bda-media-caption-title">&ldquo;When It All Comes Together.&rdquo; &bull; Carousel</div>
+                    <div class="bda-media-caption-sub"><span class="creative-why-tag">Why I made this:</span> Connected raw market produce, wine pairing, and aproned plating across three seamless frames to build appreciation for the kitchen craft behind each table.</div>
+                  </div>
+                </div>
+
+                <div class="bda-media-card">
+                  <div style="height:165px; background:#0A0A0A;">
+                    <video src="assets/diva/diva-seasonal-menu-reel.mp4#t=0.5" controls playsinline preload="metadata"></video>
+                  </div>
+                  <div class="bda-media-caption">
+                    <div class="bda-media-caption-title">Seasonal Menu Unveiling Video Reel</div>
+                    <div class="bda-media-caption-sub"><span class="creative-why-tag">Why I made this:</span> Framed seasonal additions around warmth &amp; gathering (&ldquo;Every season brings something worth gathering around&rdquo;) to trigger high-intent table reservations.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div style="display:flex; gap:0.75rem; margin-top:1.25rem; flex-wrap:wrap;">
+              <a href="contact.html" class="btn btn-secondary" style="font-size:0.82rem; padding:0.45rem 1rem;">Discuss Brand &amp; Hospitality Campaigns &rarr;</a>
+            </div>
           </div>
         </div>
-      </article>
+      </div>
+
+            <!-- Bottom Direct Navigation to Personal Work -->
+      <section style="text-align:center; padding:2rem 0 3.75rem 0;">
+        <div style="background:#FFFFFF; border:1px solid #DCE5F7; box-shadow:0 6px 20px rgba(35,23,16,0.06); border-radius:16px; padding:1.5rem; max-width:680px; margin:0 auto;">
+          <div style="font-family:var(--font-mono); font-size:0.72rem; font-weight:800; color:#0D47FF; text-transform:uppercase; margin-bottom:0.35rem;">LOOKING FOR INDEPENDENT PROJECTS?</div>
+          <p style="font-size:0.88rem; color:#3F4756; margin-bottom:1rem;">See my personal websites and spec campaigns (Medicurest, Dor Instagram, Stock Bazaar, Paramani Jewels &amp; Spec Reels) on the dedicated Personal Work page.</p>
+          <a href="personal.html" class="btn btn-primary" style="font-size:0.92rem; padding:0.65rem 1.5rem;">
+            <span>Next: 4. Personal Work &amp; Projects</span>
+            <span class="btn-arrow">&rarr;</span>
+          </a>
+        </div>
+      </section>
 
     </div>
   </main>
 
-  <!-- Apple Sleek Footer -->
   <footer class="footer">
-    <div class="container">
-      <div class="footer-top">
-        <div class="footer-brand">
-          <h4>Prachi Singh</h4>
-          <p style="color: var(--text-muted); max-width: 320px; line-height: 1.5;">
-            AI Marketing Strategist &amp; Consumer Insights Specialist. Delhi NCR, India.
-          </p>
-        </div>
-
-        <div class="footer-links">
-          <div class="footer-col">
-            <h5>Navigation</h5>
-            <a href="index.html">Home</a>
-            <a href="work.html">Work &amp; Case Studies</a>
-            <a href="about.html">About &amp; AI Stack</a>
-            <a href="contact.html">Contact &amp; Inquiries</a>
-          </div>
-
-          <div class="footer-col">
-            <h5>Connect</h5>
-            <a href="mailto:prachi.m.singh06@gmail.com">prachi.m.singh06@gmail.com</a>
-            <a href="https://wa.me/919864800901" target="_blank" rel="noopener noreferrer">WhatsApp Direct</a>
-            <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
-          </div>
-        </div>
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <span class="footer-title">Prachi Singh</span>
+        <p class="footer-desc">Product Marketing &amp; Brand Strategy &mdash; Retail Activations, Content Growth &amp; Creator Partnerships.</p>
       </div>
-
-      <div class="footer-bottom">
-        <div>&copy; 2026 Prachi Singh. All rights reserved. Deployed via Vercel.</div>
-        <div style="display: flex; gap: 1rem;">
-          <a href="assets/cv/Prachi_Singh_CV.pdf" target="_blank" style="color: var(--text-muted);">Resume (PDF)</a>
-          <a href="assets/cv/Prachi_Singh_Portfolio_Deck.pdf" target="_blank" style="color: var(--text-muted);">Deck (PDF)</a>
-        </div>
+            <div class="footer-links">
+        <a href="index.html">1. About &amp; Tools</a>
+        <a href="strategy.html">2. Strategy</a>
+        <a href="work.html">3. Brand Work</a>
+        <a href="personal.html">4. Personal Work</a>
+        <a href="contact.html">5. Contact</a>
+        <a href="game.html">6. Games &amp; App</a>
+        <a href="cv.html">CV (PDF)</a>
+        <a href="https://www.linkedin.com/in/prachi-singh-036136208/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
       </div>
+    </div>
+      <div class="container" style="margin-top:1.5rem; padding-top:1.5rem; border-top:1px solid rgba(223,190,151,0.22); font-size:0.75rem; color:#DCE5F7; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem;">
+      <span>&copy; 2026 Prachi Singh. All rights reserved.</span>
+      <span style="display:inline-flex; align-items:center; gap:0.4rem;">
+        <span style="width:6px; height:6px; border-radius:50%; background:#4ADE80;"></span>
+        <span>2026 Privacy Certified &bull; Zero-Telemetry Client-Side Architecture &bull; No Trackers</span>
+      </span>
     </div>
   </footer>
 
+  <!-- Lightbox Modal for Work Page Pictures -->
+  <div id="workLightbox" class="work-lightbox-modal" onclick="closeWorkLightbox()">
+    <div class="work-lightbox-inner" onclick="event.stopPropagation()">
+      <img id="workLightboxImg" src="" alt="Preview">
+      <div id="workLightboxCap" style="font-size:0.9rem; font-weight:700; color:#0A0A0A; margin:0.75rem 0;"></div>
+      <button onclick="closeWorkLightbox()" class="btn btn-primary" style="font-size:0.82rem; padding:0.45rem 1.25rem; cursor:pointer;">Close Preview &times;</button>
+    </div>
+  </div>
 
-  <script src="assets/js/main.js" defer></script>
+  <script>
+    const brands = ['nykaa', 'shownex', 'bda', 'influencer', 'diva'];
+    const personalAliases = [];
+    let currentBrandIndex = 0;
+
+    function openWorkLightbox(src, caption) {
+      document.getElementById('workLightboxImg').src = src;
+      document.getElementById('workLightboxCap').textContent = caption;
+      document.getElementById('workLightbox').classList.add('open');
+    }
+
+    function closeWorkLightbox() {
+      document.getElementById('workLightbox').classList.remove('open');
+    }
+
+    function switchBrand(brandId) {
+      if (['personal', 'medicurest', 'medicraft', 'dor', 'dhaga', 'stockbazaar', 'paramani'].indexOf(brandId) !== -1) { window.location.href = 'personal.html'; return; }
+      const pathLower = (window.location.pathname || '').toLowerCase();
+      if (/work-(nykaa|shownex|bda|influencer|diva)\.html$/i.test(pathLower) && brands.indexOf(brandId) !== -1 && pathLower.indexOf('work-' + brandId + '.html') === -1) {
+        window.location.href = 'work-' + brandId + '.html';
+        return;
+      }
+      const targetTab = brandId;
+      currentBrandIndex = brands.indexOf(targetTab);
+      if (currentBrandIndex === -1) currentBrandIndex = 0;
+
+      // Update tabs
+      const tabs = document.querySelectorAll('.brand-tab-btn');
+      tabs.forEach((tab, index) => {
+        if (index === currentBrandIndex) {
+          tab.classList.add('active');
+        } else {
+          tab.classList.remove('active');
+        }
+      });
+
+      // Update panels
+      const panels = document.querySelectorAll('.brand-panel');
+      panels.forEach(panel => panel.classList.remove('active'));
+
+      const activePanel = document.getElementById('panel-' + brands[currentBrandIndex]);
+      if (activePanel) {
+        activePanel.classList.add('active');
+      }
+    }
+
+    function nextBrand() {
+      currentBrandIndex = (currentBrandIndex + 1) % brands.length;
+      switchBrand(brands[currentBrandIndex]);
+    }
+
+    function prevBrand() {
+      currentBrandIndex = (currentBrandIndex - 1 + brands.length) % brands.length;
+      switchBrand(brands[currentBrandIndex]);
+    }
+
+    window.addEventListener('DOMContentLoaded', function() {
+      const params = new URLSearchParams(window.location.search);
+      const brandParam = params.get('brand') || (window.location.hash ? window.location.hash.replace('#', '') : '');
+      if (brandParam) {
+        switchBrand(brandParam);
+      }
+    });
+  </script>
+
+  <script>
+    (function init3DPortfolioEngine() {
+      if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+      // 1. Apply 3D Tilt & Specular Light across interactive cards
+      var tiltSelectors = [
+        '.v4-kpi-dark-card', '.v4-exp-item', '.v4-cap-card',
+        '.bda-media-card', '.drawer-media-card', '.havenly-dock-card',
+        '.tier-card', '.pillar-card', '.v4-flow-step', '.personal-teaser-card'
+      ];
+      document.querySelectorAll(tiltSelectors.join(',')).forEach(function(card) {
+        card.classList.add('tilt-3d-card');
+        card.addEventListener('mousemove', function(e) {
+          var rect = card.getBoundingClientRect();
+          if (!rect.width || !rect.height) return;
+          var x = (e.clientX - rect.left) / rect.width;
+          var y = (e.clientY - rect.top) / rect.height;
+          var rx = (0.5 - y) * 8;
+          var ry = (x - 0.5) * 9;
+          card.style.setProperty('--mx', (x * 100).toFixed(1) + '%');
+          card.style.setProperty('--my', (y * 100).toFixed(1) + '%');
+          card.style.transform = 'perspective(900px) rotateX(' + rx.toFixed(2) + 'deg) rotateY(' + ry.toFixed(2) + 'deg) translateY(-4px) translateZ(8px)';
+        });
+        card.addEventListener('mouseleave', function() {
+          card.style.transform = '';
+        });
+      });
+
+      // 2. Subtle Unboxed Hero Parallax
+      var hero = document.querySelector('.havenly-hero');
+      if (hero) {
+        var stage = hero.querySelector('.havenly-portrait-stage');
+        var mark = hero.querySelector('.hero-3d-watermark');
+        hero.addEventListener('mousemove', function(e) {
+          var r = hero.getBoundingClientRect();
+          var dx = (e.clientX - r.left) / r.width - 0.5;
+          var dy = (e.clientY - r.top) / r.height - 0.5;
+          if (stage) stage.style.transform = 'translate3d(' + (-dx * 12).toFixed(1) + 'px, ' + (-dy * 8).toFixed(1) + 'px, 0)';
+          if (mark) {
+            mark.style.setProperty('--px', (dx * 18).toFixed(1) + 'px');
+            mark.style.setProperty('--py', (dy * 12).toFixed(1) + 'px');
+          }
+        });
+        hero.addEventListener('mouseleave', function() {
+          if (stage) stage.style.transform = '';
+          if (mark) { mark.style.setProperty('--px', '0px'); mark.style.setProperty('--py', '0px'); }
+        });
+      }
+
+      // 3. Interactive 3D Fan Deck Selector
+      var featuredIdx = 1;
+      var deckCards = document.querySelectorAll('.p3d-deck-card');
+      window.focus3DCard = function(idx) {
+        if (!deckCards.length) return;
+        featuredIdx = ((idx % deckCards.length) + deckCards.length) % deckCards.length;
+        deckCards.forEach(function(c, i) {
+          c.classList.toggle('is-featured', i === featuredIdx);
+        });
+      };
+      window.step3DDeck = function(delta) {
+        window.focus3DCard(featuredIdx + delta);
+      };
+    })();
+  </script>
 </body>
 </html>

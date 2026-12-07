@@ -1,0 +1,1607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=()">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' 'unsafe-inline' data: https://fonts.googleapis.com https://fonts.gstatic.com https://wa.me https://*.linkedin.com https://drive.google.com; img-src 'self' data: https:; media-src 'self' data:; connect-src 'self';">
+
+  <title>CineQuest Movie Game &amp; Brand Detective | Prachi Singh</title>
+  <meta name="description" content="Play CineQuest: Guess the Movie Game, Mood-Based Movie Recommender, Multi-Industry &amp; Era Explorer (2010, 2011, Old Classics &amp; Favorite Actors), plus Brand Detective Find the Object Game built by Prachi Singh.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700;800&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=20261207c">
+  <style>
+    body {
+      background: #F4F6FB;
+      color: #0A0A0A;
+      font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    .game-page-wrap {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 4rem 1.25rem;
+    }
+
+    .game-hero-header {
+      text-align: center;
+      max-width: 820px;
+      margin: 0 auto 1.4rem auto;
+    }
+
+    .game-title {
+      font-family: 'Bricolage Grotesque', sans-serif;
+      font-size: clamp(1.9rem, 3.8vw, 2.75rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      color: #0A0A0A !important;
+      -webkit-text-fill-color: #0A0A0A !important;
+      margin: 0.45rem 0 0.55rem 0;
+      line-height: 1.08;
+    }
+
+    .game-title .accent { color: #0D47FF !important; -webkit-text-fill-color: #0D47FF !important; }
+
+    .game-subtitle {
+      font-size: 0.95rem;
+      color: #3F4756;
+      line-height: 1.6;
+      margin: 0 auto 1.15rem auto;
+    }
+
+    /* Master App / Game Switcher */
+    .master-app-switcher {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      background: #FFFFFF;
+      border: 1.5px solid #DCE4F5;
+      padding: 0.35rem;
+      border-radius: 9999px;
+      box-shadow: 0 8px 24px rgba(13, 71, 255, 0.08);
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .master-switch-btn {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 700;
+      padding: 0.55rem 1.15rem;
+      border-radius: 9999px;
+      border: none;
+      background: transparent;
+      color: #3F4756;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+    .master-switch-btn:hover { color: #0D47FF; }
+    .master-switch-btn.active {
+      background: #0A0A0A;
+      color: #FFFFFF;
+      box-shadow: 0 6px 16px rgba(10, 10, 10, 0.22);
+    }
+    .master-switch-btn.active-blue {
+      background: linear-gradient(135deg, #0D47FF 0%, #2563EB 100%);
+      color: #FFFFFF;
+      box-shadow: 0 6px 18px rgba(13, 71, 255, 0.28);
+    }
+
+    .app-mode-panel { display: none; }
+    .app-mode-panel.active { display: block; }
+
+    /* Shared White Shell Card */
+    .game-shell-card {
+      background: #FFFFFF;
+      border: 1px solid #DCE4F5;
+      border-radius: 24px;
+      padding: 1.45rem 1.6rem 1.75rem 1.6rem;
+      box-shadow: 0 20px 50px rgba(13, 71, 255, 0.08), 0 4px 16px rgba(10, 10, 10, 0.04);
+      margin-bottom: 1.5rem;
+    }
+
+    /* CineQuest Sub-Mode Pills */
+    .cine-subtabs {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid #E4E8F0;
+      margin-bottom: 1.25rem;
+    }
+
+    .cine-mode-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+
+    .cine-pill-btn {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 0.48rem 1rem;
+      border-radius: 9999px;
+      border: 1.5px solid #D6E0F5;
+      background: #F4F6FB;
+      color: #3F4756;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+    .cine-pill-btn:hover {
+      border-color: #0D47FF;
+      color: #0D47FF;
+      background: #FFFFFF;
+    }
+    .cine-pill-btn.active {
+      background: #0D47FF;
+      border-color: #0D47FF;
+      color: #FFFFFF;
+      box-shadow: 0 6px 18px rgba(13, 71, 255, 0.24);
+    }
+
+    .game-stats-strip {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+    }
+
+    .hud-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      background: #F4F6FB;
+      border: 1px solid #DCE4F5;
+      border-radius: 9999px;
+      padding: 0.36rem 0.82rem;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: #0A0A0A;
+    }
+    .hud-pill.dark { background: #0A0A0A; border-color: #0A0A0A; color: #FFFFFF; }
+    .hud-pill.streak { background: #EEF3FF; border-color: #0D47FF; color: #0D47FF; }
+    .hud-pill.timer-urgent { background: #FEF2F2; border-color: #EF4444; color: #DC2626; }
+
+    /* CineQuest Inner Tabs */
+    .cine-view { display: none; }
+    .cine-view.active { display: block; }
+
+    /* ================= 1. GUESS THE MOVIE GAME ARENA ================= */
+    .guess-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(280px, 1fr);
+      gap: 1.25rem;
+      align-items: start;
+    }
+    @media (max-width: 900px) { .guess-grid { grid-template-columns: 1fr; } }
+
+    .guess-stage-card {
+      background: linear-gradient(145deg, #0D47FF 0%, #072896 100%);
+      border-radius: 22px;
+      padding: 1.65rem;
+      color: #FFFFFF;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 18px 42px rgba(13, 71, 255, 0.28);
+    }
+
+    .guess-meta-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin-bottom: 1rem;
+    }
+    .guess-badge {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.68rem;
+      font-weight: 700;
+      padding: 0.25rem 0.65rem;
+      border-radius: 9999px;
+      background: rgba(255, 255, 255, 0.16);
+      color: #FFFFFF;
+      border: 1px solid rgba(255, 255, 255, 0.24);
+    }
+
+    .emoji-storyboard-box {
+      background: rgba(10, 10, 10, 0.34);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 16px;
+      padding: 1.25rem 1rem;
+      text-align: center;
+      margin-bottom: 1rem;
+    }
+    .emoji-storyboard {
+      font-size: clamp(2.1rem, 4vw, 2.85rem);
+      letter-spacing: 0.35rem;
+      line-height: 1.2;
+    }
+    .emoji-caption {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.68rem;
+      color: #DBEAFE;
+      text-transform: uppercase;
+      margin-top: 0.45rem;
+      letter-spacing: 0.06em;
+    }
+
+    .clue-reveal-box {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 14px;
+      padding: 0.85rem 1rem;
+      margin-bottom: 0.75rem;
+      font-size: 0.88rem;
+      color: #FFFFFF;
+      line-height: 1.5;
+    }
+    .clue-reveal-box strong { color: #FDE047; }
+
+    .guess-options-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.65rem;
+      margin-top: 1rem;
+    }
+    @media (max-width: 560px) { .guess-options-grid { grid-template-columns: 1fr; } }
+
+    .guess-option-btn {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.88rem;
+      font-weight: 700;
+      text-align: left;
+      padding: 0.78rem 1rem;
+      border-radius: 14px;
+      border: 1.5px solid rgba(255, 255, 255, 0.3);
+      background: rgba(255, 255, 255, 0.96);
+      color: #0A0A0A;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+    .guess-option-btn:hover:not(:disabled) {
+      transform: translateY(-2px);
+      border-color: #FDE047;
+      box-shadow: 0 10px 22px rgba(0, 0, 0, 0.2);
+    }
+    .guess-option-btn.is-correct {
+      background: #10B981;
+      border-color: #059669;
+      color: #FFFFFF;
+    }
+    .guess-option-btn.is-wrong {
+      background: #EF4444;
+      border-color: #DC2626;
+      color: #FFFFFF;
+    }
+
+    .guess-side-panel {
+      background: #F8FAFC;
+      border: 1px solid #E2E8F0;
+      border-radius: 20px;
+      padding: 1.15rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+
+    .quiz-filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+    .quiz-scope-btn {
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 0.35rem 0.75rem;
+      border-radius: 9999px;
+      border: 1px solid #CBD5E1;
+      background: #FFFFFF;
+      color: #3F4756;
+      cursor: pointer;
+    }
+    .quiz-scope-btn.active {
+      background: #0A0A0A;
+      border-color: #0A0A0A;
+      color: #FFFFFF;
+    }
+
+    .guess-feedback-banner {
+      border-radius: 14px;
+      padding: 0.85rem 1rem;
+      font-size: 0.86rem;
+      line-height: 1.5;
+      display: none;
+    }
+    .guess-feedback-banner.win {
+      display: block;
+      background: #ECFDF5;
+      border: 1px solid #10B981;
+      color: #065F46;
+    }
+    .guess-feedback-banner.lose {
+      display: block;
+      background: #FEF2F2;
+      border: 1px solid #EF4444;
+      color: #991B1B;
+    }
+
+    /* ================= 2. MOOD-BASED MOVIE RECOMMENDER ================= */
+    .mood-cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 0.75rem;
+      margin-bottom: 1.15rem;
+    }
+
+    .mood-pick-card {
+      background: #F8FAFC;
+      border: 1.5px solid #DCE4F5;
+      border-radius: 16px;
+      padding: 0.9rem 1rem;
+      text-align: left;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+    .mood-pick-card:hover {
+      border-color: #0D47FF;
+      transform: translateY(-2px);
+      background: #FFFFFF;
+    }
+    .mood-pick-card.active {
+      background: #EEF3FF;
+      border-color: #0D47FF;
+      box-shadow: 0 8px 20px rgba(13, 71, 255, 0.14);
+    }
+    .mood-emoji { font-size: 1.45rem; margin-bottom: 0.35rem; display: block; }
+    .mood-title { font-size: 0.88rem; font-weight: 800; color: #0A0A0A; margin-bottom: 0.15rem; }
+    .mood-sub { font-size: 0.74rem; color: #475569; }
+
+    .mood-match-result-box {
+      background: linear-gradient(135deg, #0A0A0A 0%, #1E293B 100%);
+      color: #FFFFFF;
+      border-radius: 20px;
+      padding: 1.45rem;
+      display: grid;
+      grid-template-columns: minmax(0, 1.4fr) minmax(240px, 1fr);
+      gap: 1.25rem;
+      align-items: center;
+      margin-top: 1rem;
+    }
+    .mood-match-result-box h3 { color: #FFFFFF !important; -webkit-text-fill-color: #FFFFFF !important; }
+    .mood-match-result-box .btn-primary {
+      background: #0D47FF !important;
+      border-color: #0D47FF !important;
+      color: #FFFFFF !important;
+      box-shadow: 0 8px 20px rgba(13, 71, 255, 0.35) !important;
+    }
+    @media (max-width: 820px) { .mood-match-result-box { grid-template-columns: 1fr; } }
+
+    /* ================= 3. DISCOVER BY GENRE, ACTOR, INDUSTRY & YEAR ================= */
+    .discover-controls-shell {
+      background: #F8FAFC;
+      border: 1px solid #E2E8F0;
+      border-radius: 18px;
+      padding: 1rem 1.15rem;
+      margin-bottom: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+
+    .discover-search-row {
+      display: flex;
+      gap: 0.65rem;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .discover-input {
+      flex: 1;
+      min-width: 220px;
+      padding: 0.62rem 1rem;
+      border-radius: 9999px;
+      border: 1.5px solid #CBD5E1;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.86rem;
+      color: #0A0A0A;
+      background: #FFFFFF;
+    }
+    .discover-input:focus {
+      outline: none;
+      border-color: #0D47FF;
+      box-shadow: 0 0 0 3px rgba(13, 71, 255, 0.12);
+    }
+
+    .discover-select {
+      padding: 0.58rem 0.95rem;
+      border-radius: 9999px;
+      border: 1.5px solid #CBD5E1;
+      background: #FFFFFF;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: #0A0A0A;
+      cursor: pointer;
+    }
+
+    .filter-label-row {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.42rem;
+    }
+    .filter-row-tag {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.66rem;
+      font-weight: 800;
+      color: #0D47FF;
+      text-transform: uppercase;
+      min-width: 82px;
+    }
+
+    .chip-filter-btn {
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 0.34rem 0.78rem;
+      border-radius: 9999px;
+      border: 1px solid #CBD5E1;
+      background: #FFFFFF;
+      color: #3F4756;
+      cursor: pointer;
+      transition: all 0.14s ease;
+    }
+    .chip-filter-btn:hover { border-color: #0D47FF; color: #0D47FF; }
+    .chip-filter-btn.active {
+      background: #0D47FF;
+      border-color: #0D47FF;
+      color: #FFFFFF;
+    }
+
+    .movies-explorer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(265px, 1fr));
+      gap: 0.95rem;
+    }
+
+    .movie-card {
+      background: #FFFFFF;
+      border: 1px solid #DCE4F5;
+      border-radius: 18px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+      box-shadow: 0 6px 18px rgba(10, 10, 10, 0.04);
+    }
+    .movie-card:hover {
+      transform: translateY(-3px);
+      border-color: #0D47FF;
+      box-shadow: 0 14px 30px rgba(13, 71, 255, 0.12);
+    }
+
+    .movie-poster-banner {
+      padding: 0.95rem 1rem;
+      color: #FFFFFF;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 0.5rem;
+      min-height: 92px;
+    }
+
+    .movie-year-pill {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.68rem;
+      font-weight: 800;
+      background: rgba(10, 10, 10, 0.45);
+      color: #FFFFFF;
+      padding: 0.22rem 0.55rem;
+      border-radius: 9999px;
+      flex-shrink: 0;
+    }
+
+    .movie-card-body {
+      padding: 0.95rem 1rem 1rem 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+      flex: 1;
+    }
+
+    .movie-badges-inline {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.3rem;
+    }
+    .mini-tag {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.62rem;
+      font-weight: 700;
+      padding: 0.16rem 0.48rem;
+      border-radius: 9999px;
+      background: #F4F6FB;
+      color: #3F4756;
+      border: 1px solid #E2E8F0;
+    }
+    .mini-tag.mood {
+      background: #EEF3FF;
+      color: #0D47FF;
+      border-color: #C7D7FE;
+    }
+
+    .movie-card-footer {
+      margin-top: auto;
+      padding-top: 0.65rem;
+      border-top: 1px solid #F1F5F9;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    /* ================= BRAND DETECTIVE (FIND OBJECT) CSS ================= */
+    .level-tabs-group { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+    .level-tab-btn {
+      font-family: 'DM Sans', sans-serif; font-size: 0.82rem; font-weight: 700;
+      padding: 0.48rem 0.95rem; border-radius: 9999px; border: 1.5px solid #D6E0F5;
+      background: #F4F6FB; color: #3F4756; cursor: pointer; transition: all 0.16s ease;
+    }
+    .level-tab-btn.active { background: #0D47FF; border-color: #0D47FF; color: #FFFFFF; }
+    .level-tab-btn.completed::after { content: ' \2713'; color: #4ADE80; font-weight: 800; }
+    .game-controls-row { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 1rem; }
+    .game-btn-group { display: flex; align-items: center; flex-wrap: wrap; gap: 0.5rem; }
+    .ctrl-pill-btn {
+      font-family: 'DM Sans', sans-serif; font-size: 0.8rem; font-weight: 700;
+      padding: 0.44rem 0.92rem; border-radius: 9999px; border: 1.5px solid #CBD5E1;
+      background: #FFFFFF; color: #0A0A0A; cursor: pointer; display: inline-flex; align-items: center; gap: 0.35rem;
+    }
+    .ctrl-pill-btn.radar-btn { background: #EEF3FF; border-color: #0D47FF; color: #0D47FF; }
+    .ctrl-pill-btn.mode-active { background: #0A0A0A; border-color: #0A0A0A; color: #FFFFFF; }
+    .game-arena-grid { display: grid; grid-template-columns: minmax(0, 1.85fr) minmax(260px, 1fr); gap: 1.15rem; align-items: stretch; }
+    @media (max-width: 960px) { .game-arena-grid { grid-template-columns: 1fr; } }
+    .scene-stage-box { position: relative; border-radius: 18px; overflow: hidden; border: 2px solid #0D47FF; background: #0F172A; cursor: crosshair; user-select: none; }
+    .scene-stage-box svg { width: 100%; height: auto; display: block; transition: transform 0.25s ease; }
+    .scene-stage-box.is-zoomed { overflow: auto; cursor: zoom-out; }
+    .scene-stage-box.is-zoomed svg { transform: scale(1.38); transform-origin: top left; }
+    .hidden-obj-group { cursor: pointer; transition: opacity 0.25s ease; }
+    .hidden-obj-group:hover .obj-art { filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.65)); }
+    .hidden-obj-group.is-found { pointer-events: none; opacity: 0.22; }
+    .radar-pulse-overlay {
+      position: absolute; width: 84px; height: 84px; margin-left: -42px; margin-top: -42px;
+      border-radius: 50%; border: 3px solid #0D47FF; background: rgba(13, 71, 255, 0.14);
+      box-shadow: 0 0 0 6px rgba(255, 255, 255, 0.65); pointer-events: none;
+      animation: radarPing 1.1s ease-out infinite; z-index: 15;
+    }
+    @keyframes radarPing { 0% { transform: scale(0.55); opacity: 1; } 100% { transform: scale(1.45); opacity: 0; } }
+    .float-feedback {
+      position: absolute; font-family: 'JetBrains Mono', monospace; font-size: 0.82rem; font-weight: 800;
+      padding: 0.25rem 0.65rem; border-radius: 9999px; pointer-events: none; z-index: 20;
+      transform: translate(-50%, -50%); animation: floatUpFade 0.95s ease-out forwards; white-space: nowrap;
+    }
+    .float-feedback.hit { background: #0D47FF; color: #FFFFFF; }
+    .float-feedback.miss { background: #0A0A0A; color: #FDBA74; }
+    @keyframes floatUpFade { 0% { opacity: 1; transform: translate(-50%, -50%); } 100% { opacity: 0; transform: translate(-50%, -160%); } }
+    .clue-tray-panel { background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 18px; padding: 1rem; display: flex; flex-direction: column; gap: 0.6rem; }
+    .clue-tray-header { display: flex; justify-content: space-between; align-items: center; padding-bottom: 0.5rem; border-bottom: 1px solid #E2E8F0; }
+    .clue-tray-title { font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; font-weight: 800; color: #0D47FF; text-transform: uppercase; }
+    .clue-card { background: #FFFFFF; border: 1.5px solid #DCE4F5; border-radius: 14px; padding: 0.62rem 0.78rem; display: flex; align-items: flex-start; gap: 0.65rem; }
+    .clue-card.found { background: #EEF3FF; border-color: #0D47FF; }
+    .clue-icon-box { width: 34px; height: 34px; border-radius: 10px; background: #F4F6FB; display: flex; align-items: center; justify-content: center; font-size: 1.05rem; flex-shrink: 0; }
+    .clue-card.found .clue-icon-box { background: #0D47FF; color: #FFFFFF; }
+    .clue-name { font-size: 0.82rem; font-weight: 800; color: #0A0A0A; margin-bottom: 0.15rem; }
+    .clue-hint-text { font-size: 0.73rem; color: #475569; line-height: 1.35; }
+    .clue-card.found .clue-hint-text { color: #0D47FF; font-weight: 600; }
+    .level-progress-track { height: 8px; background: #E2E8F0; border-radius: 9999px; overflow: hidden; }
+    .level-progress-fill { height: 100%; width: 0%; background: linear-gradient(90deg, #0D47FF 0%, #10B981 100%); transition: width 0.3s ease; }
+
+    .game-story-strip {
+      background: #FFFFFF; border: 1px solid #DCE4F5; border-radius: 20px; padding: 1.35rem 1.65rem;
+      display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem;
+    }
+
+    .game-modal-backdrop {
+      display: none; position: fixed; inset: 0; z-index: 9999; background: rgba(10, 10, 10, 0.76);
+      backdrop-filter: blur(8px); align-items: center; justify-content: center; padding: 1.25rem;
+    }
+    .game-modal-backdrop.open { display: flex; }
+    .game-modal-card {
+      background: #FFFFFF; border-radius: 24px; border: 2px solid #0D47FF; max-width: 540px; width: 100%; padding: 2rem; text-align: center;
+    }
+    .rank-badge {
+      display: inline-block; background: linear-gradient(135deg, #0D47FF 0%, #1E3A8A 100%); color: #FFFFFF;
+      font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; font-weight: 800; padding: 0.35rem 0.95rem; border-radius: 9999px; margin-bottom: 0.75rem;
+    }
+    .modal-score-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.65rem; margin: 1.15rem 0 1.45rem 0; }
+    .modal-stat-box { background: #F4F6FB; border: 1px solid #DCE4F5; border-radius: 14px; padding: 0.75rem 0.5rem; }
+    .modal-stat-val { font-family: 'Bricolage Grotesque', sans-serif; font-size: 1.35rem; font-weight: 800; color: #0D47FF; }
+    .modal-stat-lbl { font-family: 'JetBrains Mono', monospace; font-size: 0.65rem; color: #475569; text-transform: uppercase; margin-top: 0.15rem; }
+  </style>
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="nav-brand">
+        <div class="nav-brand-avatar">
+          <img src="profile_studio.jpg?v=20261207" onerror="this.onerror=null; this.src='profile_big.jpg';" alt="Prachi Singh" style="width: 100%; height: 100%; object-fit: cover; object-position: center 20%; display: block;">
+        </div>
+        <div>
+          <div class="nav-brand-name">Prachi Singh</div>
+          <div class="nav-brand-sub">Marketing &amp; Growth Portfolio</div>
+        </div>
+      </a>
+
+      <nav class="nav-menu-5" aria-label="Primary Navigation">
+        <a href="index.html" class="">1. About &amp; Tools</a>
+        <a href="strategy.html" class="">2. Strategy</a>
+        <a href="work.html" class="">3. Brand Work</a>
+        <a href="personal.html" class="">4. Personal Work</a>
+        <a href="contact.html" class="">5. Contact</a>
+        <a href="game.html" class="active">6. Games &amp; App</a>
+      </nav>
+
+      <div class="nav-actions-compact">
+        <a href="cv.html" class="btn btn-secondary">
+          <span>CV (PDF)</span>
+        </a>
+        <a href="https://wa.me/919864800901?text=Hi%20Prachi%2C%20loved%20your%20CineQuest%20Movie%20Game%20and%20Discovery%20App!" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+          <span class="live-dot" style="background:#4ADE80; box-shadow:0 0 8px #4ADE80;"></span>
+          <span>WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="game-page-wrap">
+
+      <!-- Page Header + Master Game App Switcher -->
+      <div class="game-hero-header">
+        <span class="badge-pill accent-blue">BUILT BY PRACHI SINGH &bull; INSPIRED BY SHOWNEX PRODUCT WORK</span>
+        <h1 class="game-title">CineQuest: <span class="accent">Movie Game &amp; Mood Discovery</span></h1>
+        <p class="game-subtitle">
+          A gamified twist on the movie discovery experience I worked on&mdash;play <strong>Guess the Movie</strong>, match films to your <strong>current mood</strong>, explore by <strong>favorite actors, 2010/2011 &amp; old classics</strong> across industries, or play <strong>Find the Object</strong>.
+        </p>
+
+        <div class="master-app-switcher" role="tablist" aria-label="Portfolio Games">
+          <button type="button" class="master-switch-btn active-blue" id="masterBtnMovie" onclick="switchMasterApp('movie')">
+            &#127916; CineQuest: Movie Game &amp; Explorer
+          </button>
+          <button type="button" class="master-switch-btn" id="masterBtnObject" onclick="switchMasterApp('object')">
+            &#128269; Brand Detective: Find the Object
+          </button>
+        </div>
+      </div>
+
+      <!-- =================================================================== -->
+      <!-- APP 1: CINEQUEST MOVIE GAME + MOOD RECOMMENDER + ACTOR/ERA EXPLORER -->
+      <!-- =================================================================== -->
+      <section id="panelMovieApp" class="app-mode-panel active">
+        <div class="game-shell-card">
+
+          <div class="cine-subtabs">
+            <div class="cine-mode-pills">
+              <button type="button" class="cine-pill-btn active" id="cineTabGuess" onclick="switchCineTab('guess')">1. Guess the Movie Game</button>
+              <button type="button" class="cine-pill-btn" id="cineTabMood" onclick="switchCineTab('mood')">2. Mood Recommender</button>
+              <button type="button" class="cine-pill-btn" id="cineTabExplore" onclick="switchCineTab('explore')">3. Explore Actors, Genres &amp; Years</button>
+            </div>
+
+            <div class="game-stats-strip">
+              <span class="hud-pill dark">Movie Score: <span id="mqScore">0</span></span>
+              <span class="hud-pill streak" id="mqStreak">Streak &times;1</span>
+              <span class="hud-pill">Solved: <span id="mqSolved">0</span></span>
+              <span class="hud-pill">Saved: <span id="mqWatchCount">0</span> &#9829;</span>
+            </div>
+          </div>
+
+          <!-- SUB-VIEW 1: GUESS THE MOVIE GAME -->
+          <div id="cineViewGuess" class="cine-view active">
+            <div class="guess-grid">
+              <div class="guess-stage-card">
+                <div class="guess-meta-badges">
+                  <span class="guess-badge" id="qIndustryBadge">HOLLYWOOD</span>
+                  <span class="guess-badge" id="qYearBadge">YEAR 2010</span>
+                  <span class="guess-badge" id="qGenreBadge">SCI-FI THRILLER</span>
+                  <span class="guess-badge" id="qPointsBadge" style="background:#FDE047; color:#0A0A0A; border-color:#FDE047;">WIN +300 PTS</span>
+                </div>
+
+                <div class="emoji-storyboard-box">
+                  <div class="emoji-storyboard" id="qEmojiBoard">&#127744; &#128564; &#127961;&#65039; &#129695;</div>
+                  <div class="emoji-caption">CLUE 1 &bull; EMOJI SCENE STORYBOARD</div>
+                </div>
+
+                <div class="clue-reveal-box" id="qClue2Box">
+                  <strong>Clue 2 (Plot Hook):</strong> <span id="qPlotHookText">...</span>
+                </div>
+
+                <div class="clue-reveal-box" id="qClue3Box" style="display:none; background:rgba(253,224,71,0.16); border-color:rgba(253,224,71,0.45);">
+                  <strong>Extra Hint (Lead Actor &amp; Vibe):</strong> <span id="qActorHintText">...</span>
+                </div>
+
+                <div style="display:flex; gap:0.5rem; flex-wrap:wrap; margin-top:0.5rem;">
+                  <button type="button" class="ctrl-pill-btn" id="btnRevealActorHint" onclick="revealActorClue()">&#128161; Reveal Lead Actor (-100 pts reward)</button>
+                  <button type="button" class="ctrl-pill-btn" onclick="nextMovieQuestion()">&#10145; Skip / Next Mystery</button>
+                </div>
+
+                <div class="guess-options-grid" id="qOptionsGrid"></div>
+              </div>
+
+              <div class="guess-side-panel">
+                <div>
+                  <div class="clue-tray-title" style="margin-bottom:0.45rem;">CHOOSE QUIZ INDUSTRY / ERA THEME</div>
+                  <div class="quiz-filter-pills" id="quizScopePills">
+                    <button type="button" class="quiz-scope-btn active" onclick="setQuizScope('all', this)">All Cinema</button>
+                    <button type="button" class="quiz-scope-btn" onclick="setQuizScope('2010-2011', this)">2010 &amp; 2011 Hits</button>
+                    <button type="button" class="quiz-scope-btn" onclick="setQuizScope('old', this)">Old Classics</button>
+                    <button type="button" class="quiz-scope-btn" onclick="setQuizScope('Bollywood', this)">Bollywood</button>
+                    <button type="button" class="quiz-scope-btn" onclick="setQuizScope('Hollywood', this)">Hollywood</button>
+                    <button type="button" class="quiz-scope-btn" onclick="setQuizScope('South Indian', this)">South Indian</button>
+                  </div>
+                </div>
+
+                <div class="guess-feedback-banner" id="qFeedbackBanner"></div>
+
+                <div style="background:#FFFFFF; border:1px solid #DCE4F5; border-radius:14px; padding:0.95rem;">
+                  <div style="font-family:'JetBrains Mono', monospace; font-size:0.68rem; font-weight:800; color:#0D47FF; margin-bottom:0.35rem;">HOW SCORING WORKS</div>
+                  <p style="font-size:0.78rem; color:#475569; margin:0; line-height:1.5;">
+                    Guess right from the emoji storyboard &amp; plot hook for <strong>+300 pts</strong> (multiplied by your streak!). Need a nudge? Reveal the Lead Actor hint and answer for +200 pts.
+                  </p>
+                </div>
+
+                <button type="button" class="btn btn-primary" onclick="switchCineTab('mood')" style="width:100%; justify-content:center; font-size:0.84rem; padding:0.65rem 1rem;">
+                  Not Sure What to Watch? Try Mood Recommender &rarr;
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- SUB-VIEW 2: MOOD-BASED MOVIE RECOMMENDER -->
+          <div id="cineViewMood" class="cine-view">
+            <div style="display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:0.75rem; margin-bottom:1rem;">
+              <div>
+                <div class="clue-tray-title" style="margin-bottom:0.25rem;">STEP 1 &bull; PICK YOUR CURRENT MOOD OR GENRE VIBE</div>
+                <h2 style="font-size:1.35rem; font-weight:800; color:#0A0A0A; margin:0;">What Kind of Night Is It?</h2>
+              </div>
+              <div style="display:flex; gap:0.5rem; align-items:center; flex-wrap:wrap;">
+                <select id="moodIndustrySelect" class="discover-select" onchange="pickMoodRecommendation(currentMoodKey)">
+                  <option value="all">Any Film Industry</option>
+                  <option value="Bollywood">Bollywood</option>
+                  <option value="Hollywood">Hollywood</option>
+                  <option value="South Indian">South Indian</option>
+                  <option value="World Cinema">World Cinema</option>
+                </select>
+                <button type="button" class="btn btn-primary" onclick="spinMoodSurprise()" style="font-size:0.82rem; padding:0.52rem 1rem;">
+                  &#127922; Spin Surprise Match
+                </button>
+              </div>
+            </div>
+
+            <div class="mood-cards-grid" id="moodCardsGrid"></div>
+
+            <div class="mood-match-result-box" id="moodResultBox"></div>
+          </div>
+
+          <!-- SUB-VIEW 3: EXPLORE GENRES, FAVORITE ACTORS, INDUSTRIES & YEARS (2010, 2011, OLD) -->
+          <div id="cineViewExplore" class="cine-view">
+            <div class="discover-controls-shell">
+              <div class="discover-search-row">
+                <input type="text" id="movieSearchInput" class="discover-input" placeholder="Search by movie title, favorite actor (e.g. Robert Pattinson, SRK, Ranbir)..." oninput="renderMovieCatalog()">
+                <select id="industrySelect" class="discover-select" onchange="renderMovieCatalog()">
+                  <option value="all">All Industries</option>
+                  <option value="Hollywood">Hollywood</option>
+                  <option value="Bollywood">Bollywood</option>
+                  <option value="South Indian">South Indian</option>
+                  <option value="World Cinema">World Cinema</option>
+                </select>
+                <select id="genreSelect" class="discover-select" onchange="renderMovieCatalog()">
+                  <option value="all">All Genres</option>
+                  <option value="Thriller & Mystery">Thriller &amp; Mystery</option>
+                  <option value="Sci-Fi & Mind-Bender">Sci-Fi &amp; Mind-Bender</option>
+                  <option value="Romance & Drama">Romance &amp; Drama</option>
+                  <option value="Comedy & Feel-Good">Comedy &amp; Feel-Good</option>
+                  <option value="Action & Crime">Action &amp; Crime</option>
+                  <option value="Music & Coming-of-Age">Music &amp; Coming-of-Age</option>
+                </select>
+                <button type="button" class="ctrl-pill-btn" onclick="resetCatalogFilters()">Reset All</button>
+              </div>
+
+              <!-- Era / Year Filter Pills (Explicitly Featuring 2010, 2011 & Old Classics) -->
+              <div class="filter-label-row">
+                <span class="filter-row-tag">BY YEAR / ERA:</span>
+                <button type="button" class="chip-filter-btn active" onclick="setYearFilter('all', this)">All Years</button>
+                <button type="button" class="chip-filter-btn" onclick="setYearFilter('2010', this)">Year 2010</button>
+                <button type="button" class="chip-filter-btn" onclick="setYearFilter('2011', this)">Year 2011</button>
+                <button type="button" class="chip-filter-btn" onclick="setYearFilter('old', this)">Old Classics (Pre-2000)</button>
+                <button type="button" class="chip-filter-btn" onclick="setYearFilter('2000s', this)">2000&ndash;2009</button>
+                <button type="button" class="chip-filter-btn" onclick="setYearFilter('modern', this)">2012&ndash;Present</button>
+              </div>
+
+              <!-- Favorite Actor Quick Filter Pills -->
+              <div class="filter-label-row">
+                <span class="filter-row-tag">FAV ACTORS:</span>
+                <button type="button" class="chip-filter-btn active" onclick="setActorFilter('all', this)">All Actors</button>
+                <button type="button" class="chip-filter-btn" onclick="setActorFilter('Robert Pattinson', this)">Robert Pattinson</button>
+                <button type="button" class="chip-filter-btn" onclick="setActorFilter('Leonardo DiCaprio', this)">Leonardo DiCaprio</button>
+                <button type="button" class="chip-filter-btn" onclick="setActorFilter('Shah Rukh Khan', this)">Shah Rukh Khan</button>
+                <button type="button" class="chip-filter-btn" onclick="setActorFilter('Ranbir Kapoor', this)">Ranbir Kapoor</button>
+                <button type="button" class="chip-filter-btn" onclick="setActorFilter('Hrithik Roshan', this)">Hrithik Roshan</button>
+                <button type="button" class="chip-filter-btn" onclick="setActorFilter('Aamir Khan', this)">Aamir Khan</button>
+                <button type="button" class="chip-filter-btn" onclick="setActorFilter('Amitabh Bachchan', this)">Amitabh Bachchan</button>
+                <button type="button" class="chip-filter-btn" onclick="setActorFilter('Kamal Haasan', this)">Kamal Haasan</button>
+                <button type="button" class="chip-filter-btn" onclick="setActorFilter('Fahadh Faasil', this)">Fahadh Faasil</button>
+                <button type="button" class="chip-filter-btn" onclick="setActorFilter('Christian Bale', this)">Christian Bale</button>
+              </div>
+            </div>
+
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.85rem; flex-wrap:wrap; gap:0.5rem;">
+              <span style="font-family:'JetBrains Mono', monospace; font-size:0.74rem; font-weight:800; color:#0D47FF;" id="catalogCountLabel">Showing 28 curated movies</span>
+              <span style="font-size:0.78rem; color:#475569;">Click &#9829; Save to Watchlist or jump straight to Mood Match!</span>
+            </div>
+
+            <div class="movies-explorer-grid" id="moviesExplorerGrid"></div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- APP 2: BRAND DETECTIVE FIND THE OBJECT GAME                         -->
+      <!-- =================================================================== -->
+      <section id="panelObjectGame" class="app-mode-panel">
+        <div class="game-shell-card">
+          <div class="cine-subtabs">
+            <div class="level-tabs-group" role="tablist" aria-label="Object Game Levels">
+              <button type="button" class="level-tab-btn active" id="tabLvl0" onclick="selectLevel(0)">1. Nykaa Beauty Studio</button>
+              <button type="button" class="level-tab-btn" id="tabLvl1" onclick="selectLevel(1)">2. Shownex Creator Bay</button>
+              <button type="button" class="level-tab-btn" id="tabLvl2" onclick="selectLevel(2)">3. DIVA Italian Lounge</button>
+            </div>
+
+            <div class="game-stats-strip">
+              <span class="hud-pill dark">Found: <span id="hudFound">0 / 6</span></span>
+              <span class="hud-pill">Score: <span id="hudScore">0</span></span>
+              <span class="hud-pill streak" id="hudStreak">Streak &times;1</span>
+              <span class="hud-pill" id="hudTimer">Relaxed</span>
+              <span class="hud-pill">Best: <span id="hudBest">0</span></span>
+            </div>
+          </div>
+
+          <div class="game-controls-row">
+            <div class="game-btn-group">
+              <button type="button" class="ctrl-pill-btn radar-btn" id="btnHintRadar" onclick="triggerHintRadar()">
+                <span>&#128269; Hint Radar (<span id="hintLeftCount">3</span>)</span>
+              </button>
+              <button type="button" class="ctrl-pill-btn" id="btnZoomToggle" onclick="toggleSceneZoom()">
+                <span>&#128270; Inspect Zoom</span>
+              </button>
+              <button type="button" class="ctrl-pill-btn" id="btnModeToggle" onclick="toggleGameMode()">
+                <span>&#9201; Switch to 75s Sprint</span>
+              </button>
+              <button type="button" class="ctrl-pill-btn" id="btnSoundToggle" onclick="toggleSound()">
+                <span>&#128266; Sound: ON</span>
+              </button>
+              <button type="button" class="ctrl-pill-btn" onclick="restartCurrentLevel()">
+                <span>&#8635; Reset Room</span>
+              </button>
+            </div>
+            <div style="font-family:'JetBrains Mono', monospace; font-size:0.72rem; color:#475569;">
+              Spot all 6 hidden marketing objects per room
+            </div>
+          </div>
+
+          <div class="game-arena-grid">
+            <div class="scene-stage-box" id="sceneStageBox">
+              <svg id="gameSvgCanvas" viewBox="0 0 1000 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hidden Object Scene"></svg>
+            </div>
+
+            <aside class="clue-tray-panel" aria-label="Objects To Find">
+              <div class="clue-tray-header">
+                <span class="clue-tray-title" id="clueRoomLabel">ROOM 01 TARGETS</span>
+                <span style="font-family:'JetBrains Mono', monospace; font-size:0.7rem; color:#475569; font-weight:700;" id="clueAccuracy">Accuracy 100%</span>
+              </div>
+
+              <div id="clueListContainer" style="display:flex; flex-direction:column; gap:0.5rem;"></div>
+
+              <div style="margin-top:auto; padding-top:0.45rem;">
+                <div style="display:flex; justify-content:space-between; font-family:'JetBrains Mono', monospace; font-size:0.68rem; color:#475569; margin-bottom:0.3rem;">
+                  <span>Discovery Progress</span>
+                  <span id="progressPctLabel">0%</span>
+                </div>
+                <div class="level-progress-track">
+                  <div class="level-progress-fill" id="progressBarFill"></div>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- Story Strip -->
+      <div class="game-story-strip">
+        <div>
+          <span class="badge-pill" style="margin-bottom:0.35rem;">PRODUCT &amp; GAMIFICATION THINKING</span>
+          <h2 style="font-size:1.15rem; font-weight:800; color:#0A0A0A; margin:0 0 0.25rem 0;">Why Gamify Movie Discovery &amp; Visual Search?</h2>
+          <p style="font-size:0.86rem; color:#3F4756; margin:0; max-width:740px;">
+            Working with entertainment audiences taught me that people don&rsquo;t browse boring alphabetical catalogs&mdash;they choose by <strong>mood, favorite actors, nostalgic years (2010, 2011, golden classics), and playful curiosity loops</strong>.
+          </p>
+        </div>
+        <div style="display:flex; gap:0.65rem; flex-wrap:wrap;">
+          <a href="work-shownex.html" class="btn btn-primary" style="font-size:0.84rem; padding:0.55rem 1.2rem;">Shownex Case Study &rarr;</a>
+          <a href="index.html" class="btn btn-secondary" style="font-size:0.84rem; padding:0.55rem 1.15rem;">&larr; Home</a>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <span class="footer-title">Prachi Singh</span>
+        <p class="footer-desc">Product Marketing &amp; Brand Strategy &mdash; Retail Activations, Content Growth &amp; Creator Partnerships.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">1. About &amp; Tools</a>
+        <a href="strategy.html">2. Strategy</a>
+        <a href="work.html">3. Brand Work</a>
+        <a href="personal.html">4. Personal Work</a>
+        <a href="contact.html">5. Contact</a>
+        <a href="game.html">6. Games &amp; App</a>
+        <a href="cv.html">CV (PDF)</a>
+      </div>
+    </div>
+    <div class="container" style="margin-top:1.5rem; padding-top:1.5rem; border-top:1px solid rgba(223,190,151,0.22); font-size:0.75rem; color:#DCE5F7; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem;">
+      <span>&copy; 2026 Prachi Singh. Built in interactive HTML/SVG/JS.</span>
+      <span>Progress &amp; Watchlist saved locally in browser.</span>
+    </div>
+  </footer>
+
+  <!-- Object Game Victory Modal -->
+  <div class="game-modal-backdrop" id="gameVictoryModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="game-modal-card">
+      <span class="rank-badge" id="modalRankBadge">S-RANK BRAND DETECTIVE</span>
+      <h2 id="modalTitle" style="font-size:1.65rem; font-weight:800; color:#0A0A0A; margin:0 0 0.4rem 0;">Scene Cleared!</h2>
+      <p id="modalSubtitle" style="font-size:0.9rem; color:#475569; margin:0;">You spotted every hidden growth cue inside this scene.</p>
+      <div class="modal-score-grid">
+        <div class="modal-stat-box"><div class="modal-stat-val" id="modalFinalScore">0</div><div class="modal-stat-lbl">Score</div></div>
+        <div class="modal-stat-box"><div class="modal-stat-val" id="modalFinalAccuracy">100%</div><div class="modal-stat-lbl">Accuracy</div></div>
+        <div class="modal-stat-box"><div class="modal-stat-val" id="modalFinalTime">0s</div><div class="modal-stat-lbl">Time</div></div>
+      </div>
+      <div style="display:flex; justify-content:center; gap:0.65rem; flex-wrap:wrap;">
+        <button type="button" class="btn btn-primary" id="modalNextBtn" onclick="goToNextLevel()">Play Next Room &rarr;</button>
+        <button type="button" class="btn btn-secondary" onclick="closeModalAndReplay()">Replay Room</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+  (function () {
+    // =========================================================================
+    // CURATED MULTI-ERA, MULTI-INDUSTRY MOVIE DATABASE (WITH 2010, 2011 & OLD)
+    // =========================================================================
+    var MOVIES = [
+      { title: 'Inception', year: 2010, era: '2010', industry: 'Hollywood', genre: 'Sci-Fi & Mind-Bender', actors: ['Leonardo DiCaprio', 'Cillian Murphy'], mood: 'mindbend', emoji: '🌀 😴 🏙️ 🪙', hook: 'Thieves plant an idea deep inside layers of shared dreams using a spinning top.', matchNote: 'Instant brain-bending momentum if you want high-concept thrills.', color: 'linear-gradient(135deg,#0D47FF,#1E3A8A)' },
+      { title: 'Shutter Island', year: 2010, era: '2010', industry: 'Hollywood', genre: 'Thriller & Mystery', actors: ['Leonardo DiCaprio', 'Mark Ruffalo'], mood: 'mystery', emoji: '🏝️ ⛈️ 🕵️ 🧠', hook: 'A U.S. Marshal investigates a vanished patient inside an isolated cliffside asylum.', matchNote: 'Foggy psychological mystery with one of 2010’s sharpest twists.', color: 'linear-gradient(135deg,#0F172A,#334155)' },
+      { title: 'The Social Network', year: 2010, era: '2010', industry: 'Hollywood', genre: 'Romance & Drama', actors: ['Jesse Eisenberg', 'Andrew Garfield'], mood: 'inspire', emoji: '💻 ⚖️ 🎓 ⚡', hook: 'A dorm-room coding sprint builds the biggest social network—and breaks friendships.', matchNote: 'Razor-sharp dialogue about ambition, building products & founding teams.', color: 'linear-gradient(135deg,#1D4ED8,#0A0A0A)' },
+      { title: 'Remember Me', year: 2010, era: '2010', industry: 'Hollywood', genre: 'Romance & Drama', actors: ['Robert Pattinson', 'Emilie de Ravin'], mood: 'heartfelt', emoji: '🗽 📖 💔 🕰️', hook: 'Two grieving young strangers in New York find unexpected solace before fate intervenes.', matchNote: 'Emotional 2010 character drama highlighting Robert Pattinson’s dramatic range.', color: 'linear-gradient(135deg,#312E81,#1E1B4B)' },
+      { title: 'My Name Is Khan', year: 2010, era: '2010', industry: 'Bollywood', genre: 'Romance & Drama', actors: ['Shah Rukh Khan', 'Kajol'], mood: 'inspire', emoji: '🚂 ✉️ ❤️ 🇺🇸', hook: 'An earnest man travels across America with a simple, heartfelt message of humanity.', matchNote: 'Deeply moving storytelling blending empathy, resilience & iconic SRK performance.', color: 'linear-gradient(135deg,#0369A1,#0F172A)' },
+      { title: 'Band Baaja Baaraat', year: 2010, era: '2010', industry: 'Bollywood', genre: 'Comedy & Feel-Good', actors: ['Ranveer Singh', 'Anushka Sharma'], mood: 'feelgood', emoji: '🎊 💐 🍽️ ❤️', hook: 'Two Delhi hustlers turn campus dreams into a high-energy wedding planning empire.', matchNote: 'Upbeat 2010 energy, startup hustle & effortless feel-good romance.', color: 'linear-gradient(135deg,#DB2777,#9D174D)' },
+      { title: 'Enthiran (Robot)', year: 2010, era: '2010', industry: 'South Indian', genre: 'Sci-Fi & Mind-Bender', actors: ['Rajinikanth', 'Aishwarya Rai'], mood: 'adrenaline', emoji: '🤖 ⚡ 😎 🔥', hook: 'A brilliant scientist’s humanoid robot learns human emotion—until rogue programming takes over.', matchNote: 'Larger-than-life 2010 spectacle uniting sci-fi tech with superstar swagger.', color: 'linear-gradient(135deg,#2563EB,#0F172A)' },
+      { title: 'Zindagi Na Milegi Dobara', year: 2011, era: '2011', industry: 'Bollywood', genre: 'Comedy & Feel-Good', actors: ['Hrithik Roshan', 'Farhan Akhtar'], mood: 'feelgood', emoji: '🚗 🇪🇸 🍅 🤿', hook: 'Three childhood friends conquer deepest fears on an unforgettable bachelor road trip across Spain.', matchNote: 'The ultimate 2011 comfort rewatch for friendship, travel & perspective.', color: 'linear-gradient(135deg,#EA580C,#B45309)' },
+      { title: 'Rockstar', year: 2011, era: '2011', industry: 'Bollywood', genre: 'Music & Coming-of-Age', actors: ['Ranbir Kapoor', 'Nargis Fakhri'], mood: 'heartfelt', emoji: '🎸 🎤 💔 🔥', hook: 'A Delhi college boy chases heartbreak hoping pain will awaken true musical greatness.', matchNote: 'Raw 2011 passion powered by Rahman’s soul-stirring score & Ranbir’s intensity.', color: 'linear-gradient(135deg,#991B1B,#1E1B4B)' },
+      { title: 'Drive', year: 2011, era: '2011', industry: 'Hollywood', genre: 'Action & Crime', actors: ['Ryan Gosling', 'Carey Mulligan'], mood: 'mystery', emoji: '🦂 🚗 🧤 🌃', hook: 'A quiet Hollywood stunt driver’s midnight getaway gig spirals into neon noir danger.', matchNote: 'Stylish 2011 neon thriller with hypnotic synth pacing.', color: 'linear-gradient(135deg,#7C3AED,#0F172A)' },
+      { title: 'Water for Elephants', year: 2011, era: '2011', industry: 'Hollywood', genre: 'Romance & Drama', actors: ['Robert Pattinson', 'Reese Witherspoon'], mood: 'nostalgic', emoji: '🐘 🎪 🚂 🎟️', hook: 'A veterinary student hops a Depression-era traveling circus train and falls for the ring star.', matchNote: 'Sweeping 2011 vintage circus romance featuring Robert Pattinson.', color: 'linear-gradient(135deg,#B45309,#451A03)' },
+      { title: 'Delhi Belly', year: 2011, era: '2011', industry: 'Bollywood', genre: 'Comedy & Feel-Good', actors: ['Imran Khan', 'Vir Das'], mood: 'laugh', emoji: '🌶️ 💎 📦 😂', hook: 'Three broke roommates accidentally swap a stool sample with a gangster’s smuggled diamonds.', matchNote: '2011 chaotic dark comedy guaranteed to make you laugh out loud.', color: 'linear-gradient(135deg,#D97706,#7C2D12)' },
+      { title: 'Mankatha', year: 2011, era: '2011', industry: 'South Indian', genre: 'Action & Crime', actors: ['Ajith Kumar', 'Arjun Sarja'], mood: 'adrenaline', emoji: '💵 🃏 🏏 💥', hook: 'A suspended rogue cop joins a gang of cricket betting heist conspirators with his own endgame.', matchNote: 'Slick 2011 heist thriller full of double-crosses & pure adrenaline.', color: 'linear-gradient(135deg,#0A0A0A,#334155)' },
+      { title: 'Sholay', year: 1975, era: 'old', industry: 'Bollywood', genre: 'Action & Crime', actors: ['Amitabh Bachchan', 'Dharmendra'], mood: 'nostalgic', emoji: '🪙 🚂 🐎 🔥', hook: 'Two fearless outlaws are hired by a vengeful ex-cop to capture a notorious bandit.', matchNote: 'Timeless 1975 vintage Hindi cinema—every dialogue is iconic.', color: 'linear-gradient(135deg,#78350F,#0F172A)' },
+      { title: 'The Godfather', year: 1972, era: 'old', industry: 'Hollywood', genre: 'Action & Crime', actors: ['Al Pacino', 'Marlon Brando'], mood: 'mystery', emoji: '🌹 🎩 🍊 💼', hook: 'The reluctant youngest son steps up to protect an aging New York crime dynasty.', matchNote: '1972 golden-era masterpiece of power, loyalty & family tension.', color: 'linear-gradient(135deg,#1C1917,#0A0A0A)' },
+      { title: 'Nayakan', year: 1987, era: 'old', industry: 'South Indian', genre: 'Action & Crime', actors: ['Kamal Haasan'], mood: 'heartfelt', emoji: '⚓ 🌧️ ✊ 🕯️', hook: 'A young orphan rises from Bombay’s slums to become a feared yet beloved protector.', matchNote: '1987 Mani Ratnam & Kamal Haasan classic blending grit with quiet tragedy.', color: 'linear-gradient(135deg,#334155,#0F172A)' },
+      { title: 'Dilwale Dulhania Le Jayenge', year: 1995, era: 'old', industry: 'Bollywood', genre: 'Romance & Drama', actors: ['Shah Rukh Khan', 'Kajol'], mood: 'nostalgic', emoji: '🚂 🌻 ✈️ 💍', hook: 'A playful London boy travels to Punjab to win over the strict father of his Eurotrip love.', matchNote: 'The ultimate 1995 nostalgic romance classic.', color: 'linear-gradient(135deg,#059669,#064E3B)' },
+      { title: 'Andaz Apna Apna', year: 1994, era: 'old', industry: 'Bollywood', genre: 'Comedy & Feel-Good', actors: ['Aamir Khan', 'Salman Khan'], mood: 'laugh', emoji: '💎 🚌 🤡 🏆', hook: 'Two lovable daydreamers scheme to marry an heiress while bumbling villains lurk nearby.', matchNote: '1994 cult comedy classic packed with endless quotable gags.', color: 'linear-gradient(135deg,#2563EB,#7C3AED)' },
+      { title: 'Pulp Fiction', year: 1994, era: 'old', industry: 'Hollywood', genre: 'Action & Crime', actors: ['John Travolta', 'Samuel L. Jackson'], mood: 'mindbend', emoji: '💼 🍔 💃 🔫', hook: 'Interlocking out-of-order chapters follow philosophical hitmen, a boxer & a glowing briefcase.', matchNote: '1994 nonlinear storytelling classic that rewired modern cinema.', color: 'linear-gradient(135deg,#B91C1C,#0A0A0A)' },
+      { title: 'The Dark Knight', year: 2008, era: '2000s', industry: 'Hollywood', genre: 'Action & Crime', actors: ['Christian Bale', 'Heath Ledger'], mood: 'adrenaline', emoji: '🦇 🃏 🔥 ⚖️', hook: 'An anarchist clown pushes Gotham’s masked vigilante into an impossible moral test.', matchNote: 'High-stakes tension & unforgettable pacing from frame one.', color: 'linear-gradient(135deg,#0F172A,#1E3A8A)' },
+      { title: '3 Idiots', year: 2009, era: '2000s', industry: 'Bollywood', genre: 'Comedy & Feel-Good', actors: ['Aamir Khan', 'R. Madhavan'], mood: 'inspire', emoji: '🎓 🚀 💡 ❤️', hook: 'Two friends search for their lost college genius who taught them to chase excellence.', matchNote: 'Laugh, cry & leave energized to follow real curiosity.', color: 'linear-gradient(135deg,#0D47FF,#0284C7)' },
+      { title: 'Chak De! India', year: 2007, era: '2000s', industry: 'Bollywood', genre: 'Romance & Drama', actors: ['Shah Rukh Khan'], mood: 'inspire', emoji: '🏑 🏆 🇮🇳 ⏱️', hook: 'A disgraced former captain coaches a divided women’s hockey squad to world glory.', matchNote: 'Pure underdog adrenaline & leadership magic.', color: 'linear-gradient(135deg,#0369A1,#1E293B)' },
+      { title: 'The Batman', year: 2022, era: 'modern', industry: 'Hollywood', genre: 'Thriller & Mystery', actors: ['Robert Pattinson', 'Zoe Kravitz'], mood: 'mystery', emoji: '🦇 🔍 🌧️ ❓', hook: 'In his second year wearing the cowl, a reclusive detective hunts a riddle-leaving killer.', matchNote: 'Brooding noir mystery anchored by Robert Pattinson.', color: 'linear-gradient(135deg,#7F1D1D,#0A0A0A)' },
+      { title: 'Tenet', year: 2020, era: 'modern', industry: 'Hollywood', genre: 'Sci-Fi & Mind-Bender', actors: ['Robert Pattinson', 'John David Washington'], mood: 'mindbend', emoji: '⏪ ⏳ 🕶️ 💥', hook: 'Two secret agents manipulate inverted time bullets to prevent World War III.', matchNote: 'Mind-twisting temporal puzzle + charismatic Robert Pattinson turn.', color: 'linear-gradient(135deg,#1D4ED8,#0F172A)' },
+      { title: 'Interstellar', year: 2014, era: 'modern', industry: 'Hollywood', genre: 'Sci-Fi & Mind-Bender', actors: ['Matthew McConaughey', 'Anne Hathaway'], mood: 'mindbend', emoji: '🚀 🕳️ ⏳ 🌽', hook: 'An astronaut leaves his daughter behind to cross a wormhole in search of a new home.', matchNote: 'Grand cosmic wonder balanced with deeply emotional family stakes.', color: 'linear-gradient(135deg,#1E293B,#0A0A0A)' },
+      { title: 'Yeh Jawaani Hai Deewani', year: 2013, era: 'modern', industry: 'Bollywood', genre: 'Romance & Drama', actors: ['Ranbir Kapoor', 'Deepika Padukone'], mood: 'feelgood', emoji: '🏔️ 🎒 🎆 ❤️', hook: 'A quiet scholar & a restless traveler cross paths on a trek and years later at a wedding.', matchNote: 'Warm nostalgia about timing, dreams & finding who stays.', color: 'linear-gradient(135deg,#0284C7,#1E3A8A)' },
+      { title: 'Aavesham', year: 2024, era: 'modern', industry: 'South Indian', genre: 'Comedy & Feel-Good', actors: ['Fahadh Faasil'], mood: 'laugh', emoji: '🕶️ 🎉 🏠 😂', hook: 'Three bullied freshmen enlist an eccentric white-clad gangster for hilarious campus backup.', matchNote: 'Wild comedic energy & Fahadh Faasil at his most infectious.', color: 'linear-gradient(135deg,#EA580C,#0F172A)' },
+      { title: 'Parasite', year: 2019, era: 'modern', industry: 'World Cinema', genre: 'Thriller & Mystery', actors: ['Song Kang-ho'], mood: 'mindbend', emoji: '🍑 🏠 ⛈️ 🪜', hook: 'A clever working-class family infiltrates a wealthy household—until a secret basement emerges.', matchNote: 'Taut social thriller where every frame builds razor-sharp suspense.', color: 'linear-gradient(135deg,#065F46,#0A0A0A)' }
+    ];
+
+    var MOODS = [
+      { key: 'mindbend', emoji: '🧠', title: 'Mind-Bending Twist', sub: 'Inception, Tenet, Parasite, Interstellar' },
+      { key: 'feelgood', emoji: '✨', title: 'Feel-Good & Comfort', sub: 'ZNMD (2011), Band Baaja Baaraat (2010)' },
+      { key: 'mystery', emoji: '🕵️', title: 'Dark Mystery & Noir', sub: 'Shutter Island (2010), The Batman, Drive' },
+      { key: 'nostalgic', emoji: '🎞️', title: 'Old Classics & Nostalgia', sub: 'Sholay, DDLJ, Water for Elephants' },
+      { key: 'heartfelt', emoji: '❤️', title: 'Deep Heart & Music', sub: 'Rockstar (2011), Remember Me (2010), Nayakan' },
+      { key: 'laugh', emoji: '😂', title: 'Laugh Out Loud', sub: 'Delhi Belly (2011), Andaz Apna Apna, Aavesham' },
+      { key: 'inspire', emoji: '🚀', title: 'Inspiring Hustle', sub: '3 Idiots, Social Network, My Name Is Khan' },
+      { key: 'adrenaline', emoji: '⚡', title: 'Pure Action Rush', sub: 'Dark Knight, Mankatha (2011), Enthiran (2010)' }
+    ];
+
+    var mqState = {
+      score: 0,
+      streak: 1,
+      solved: 0,
+      scope: 'all',
+      currentQ: null,
+      revealedActor: false,
+      answered: false,
+      watchlist: []
+    };
+
+    try {
+      mqState.watchlist = JSON.parse(localStorage.getItem('prachi_movie_watchlist') || '[]') || [];
+    } catch (e) { mqState.watchlist = []; }
+
+    window.currentMoodKey = 'mindbend';
+    var activeYearFilter = 'all';
+    var activeActorFilter = 'all';
+
+    // Master Switcher (CineQuest vs Brand Detective)
+    window.switchMasterApp = function (mode) {
+      var isMovie = mode === 'movie';
+      document.getElementById('panelMovieApp').classList.toggle('active', isMovie);
+      document.getElementById('panelObjectGame').classList.toggle('active', !isMovie);
+      document.getElementById('masterBtnMovie').className = 'master-switch-btn' + (isMovie ? ' active-blue' : '');
+      document.getElementById('masterBtnObject').className = 'master-switch-btn' + (!isMovie ? ' active' : '');
+    };
+
+    window.switchCineTab = function (tab) {
+      ['guess', 'mood', 'explore'].forEach(function (k) {
+        var cap = k.charAt(0).toUpperCase() + k.slice(1);
+        document.getElementById('cineTab' + cap).classList.toggle('active', k === tab);
+        document.getElementById('cineView' + cap).classList.toggle('active', k === tab);
+      });
+    };
+
+    function updateMovieHud() {
+      document.getElementById('mqScore').textContent = mqState.score;
+      document.getElementById('mqStreak').innerHTML = 'Streak &times;' + mqState.streak;
+      document.getElementById('mqSolved').textContent = mqState.solved;
+      document.getElementById('mqWatchCount').textContent = mqState.watchlist.length;
+    }
+
+    function getQuizPool() {
+      return MOVIES.filter(function (m) {
+        if (mqState.scope === 'all') return true;
+        if (mqState.scope === '2010-2011') return m.year === 2010 || m.year === 2011;
+        if (mqState.scope === 'old') return m.era === 'old';
+        return m.industry === mqState.scope;
+      });
+    }
+
+    window.setQuizScope = function (scope, btn) {
+      mqState.scope = scope;
+      document.querySelectorAll('.quiz-scope-btn').forEach(function (b) { b.classList.remove('active'); });
+      if (btn) btn.classList.add('active');
+      nextMovieQuestion();
+    };
+
+    window.nextMovieQuestion = function () {
+      var pool = getQuizPool();
+      if (!pool.length) pool = MOVIES;
+      var pick = pool[Math.floor(Math.random() * pool.length)];
+      if (mqState.currentQ && pool.length > 1) {
+        while (pick.title === mqState.currentQ.title) {
+          pick = pool[Math.floor(Math.random() * pool.length)];
+        }
+      }
+
+      mqState.currentQ = pick;
+      mqState.revealedActor = false;
+      mqState.answered = false;
+
+      document.getElementById('qIndustryBadge').textContent = pick.industry.toUpperCase();
+      document.getElementById('qYearBadge').textContent = 'YEAR ' + pick.year;
+      document.getElementById('qGenreBadge').textContent = pick.genre.toUpperCase();
+      document.getElementById('qPointsBadge').textContent = 'WIN +' + (300 * mqState.streak) + ' PTS';
+      document.getElementById('qEmojiBoard').textContent = pick.emoji;
+      document.getElementById('qPlotHookText').textContent = pick.hook;
+      document.getElementById('qActorHintText').textContent = pick.actors.join(', ') + ' — Vibe: ' + pick.matchNote;
+      document.getElementById('qClue3Box').style.display = 'none';
+      document.getElementById('btnRevealActorHint').disabled = false;
+      var fb = document.getElementById('qFeedbackBanner');
+      fb.className = 'guess-feedback-banner';
+      fb.innerHTML = '';
+
+      // Pick 3 distractors cleanly
+      var others = MOVIES.filter(function (m) { return m.title !== pick.title; });
+      others.sort(function () { return 0.5 - Math.random(); });
+      var choices = [pick].concat(others.slice(0, 3));
+      choices.sort(function () { return 0.5 - Math.random(); });
+
+      var grid = document.getElementById('qOptionsGrid');
+      grid.innerHTML = '';
+      choices.forEach(function (ch) {
+        var btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'guess-option-btn';
+        btn.textContent = ch.title + ' (' + ch.year + ')';
+        btn.onclick = function () { answerMovieQuestion(ch.title, btn); };
+        grid.appendChild(btn);
+      });
+    };
+
+    window.revealActorClue = function () {
+      if (mqState.answered || mqState.revealedActor) return;
+      mqState.revealedActor = true;
+      document.getElementById('qClue3Box').style.display = 'block';
+      document.getElementById('btnRevealActorHint').disabled = true;
+      document.getElementById('qPointsBadge').textContent = 'WIN +' + (200 * mqState.streak) + ' PTS';
+    };
+
+    function answerMovieQuestion(chosenTitle, clickedBtn) {
+      if (mqState.answered) return;
+      mqState.answered = true;
+      var target = mqState.currentQ;
+      var isRight = chosenTitle === target.title;
+
+      var allBtns = document.querySelectorAll('#qOptionsGrid .guess-option-btn');
+      allBtns.forEach(function (b) {
+        b.disabled = true;
+        if (b.textContent.indexOf(target.title + ' (') === 0) {
+          b.classList.add('is-correct');
+        }
+      });
+
+      var fb = document.getElementById('qFeedbackBanner');
+      if (isRight) {
+        var base = mqState.revealedActor ? 200 : 300;
+        var earned = base * mqState.streak;
+        mqState.score += earned;
+        mqState.solved += 1;
+        mqState.streak = Math.min(4, mqState.streak + 1);
+        fb.className = 'guess-feedback-banner win';
+        fb.innerHTML = '<strong>Spot On! +' + earned + ' pts!</strong> <em>' + target.title + ' (' + target.year + ')</em> starring <strong>' + target.actors.join(' &amp; ') + '</strong>. <br><button type="button" onclick="nextMovieQuestion()" style="margin-top:0.5rem; background:#065F46; color:#FFF; border:none; border-radius:999px; padding:0.35rem 0.85rem; font-weight:700; cursor:pointer;">Next Movie Mystery &rarr;</button>';
+      } else {
+        clickedBtn.classList.add('is-wrong');
+        mqState.streak = 1;
+        fb.className = 'guess-feedback-banner lose';
+        fb.innerHTML = '<strong>Not quite!</strong> The answer was <strong>' + target.title + ' (' + target.year + ')</strong> starring ' + target.actors.join(' &amp; ') + '. <br><button type="button" onclick="nextMovieQuestion()" style="margin-top:0.5rem; background:#991B1B; color:#FFF; border:none; border-radius:999px; padding:0.35rem 0.85rem; font-weight:700; cursor:pointer;">Try Another One &rarr;</button>';
+      }
+      updateMovieHud();
+    }
+
+    // ================= 2. MOOD RECOMMENDER =================
+    function renderMoodGrid() {
+      var grid = document.getElementById('moodCardsGrid');
+      grid.innerHTML = '';
+      MOODS.forEach(function (m) {
+        var btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'mood-pick-card' + (window.currentMoodKey === m.key ? ' active' : '');
+        btn.onclick = function () { pickMoodRecommendation(m.key); };
+        btn.innerHTML =
+          '<span class="mood-emoji">' + m.emoji + '</span>' +
+          '<div class="mood-title">' + m.title + '</div>' +
+          '<div class="mood-sub">' + m.sub + '</div>';
+        grid.appendChild(btn);
+      });
+    }
+
+    window.pickMoodRecommendation = function (moodKey) {
+      window.currentMoodKey = moodKey;
+      renderMoodGrid();
+      var ind = document.getElementById('moodIndustrySelect').value;
+      var matches = MOVIES.filter(function (m) {
+        return m.mood === moodKey && (ind === 'all' || m.industry === ind);
+      });
+      if (!matches.length) {
+        matches = MOVIES.filter(function (m) { return m.mood === moodKey; });
+      }
+      var picked = matches[Math.floor(Math.random() * matches.length)] || MOVIES[0];
+      showMoodMatchCard(picked);
+    };
+
+    window.spinMoodSurprise = function () {
+      var randomMood = MOODS[Math.floor(Math.random() * MOODS.length)];
+      pickMoodRecommendation(randomMood.key);
+    };
+
+    function showMoodMatchCard(movie) {
+      var box = document.getElementById('moodResultBox');
+      var saved = mqState.watchlist.indexOf(movie.title) !== -1;
+      box.innerHTML =
+        '<div>' +
+          '<div style="display:flex; gap:0.45rem; flex-wrap:wrap; margin-bottom:0.6rem;">' +
+            '<span style="background:#0D47FF; color:#FFF; font-family:JetBrains Mono,monospace; font-size:0.68rem; font-weight:800; padding:0.25rem 0.65rem; border-radius:9999px;">98% MOOD MATCH</span>' +
+            '<span style="background:rgba(255,255,255,0.14); color:#DBEAFE; font-family:JetBrains Mono,monospace; font-size:0.68rem; font-weight:700; padding:0.25rem 0.65rem; border-radius:9999px;">' + movie.industry + ' &bull; ' + movie.year + '</span>' +
+          '</div>' +
+          '<h3 style="font-size:1.7rem; font-weight:800; color:#FFFFFF; margin:0 0 0.35rem 0;">' + movie.title + '</h3>' +
+          '<div style="font-size:0.84rem; color:#93C5FD; font-weight:600; margin-bottom:0.65rem;">Starring: ' + movie.actors.join(', ') + ' &bull; ' + movie.genre + '</div>' +
+          '<p style="font-size:0.9rem; color:#E2E8F0; line-height:1.58; margin:0 0 0.85rem 0;">' + movie.hook + ' <strong style="color:#FDE047;">' + movie.matchNote + '</strong></p>' +
+          '<div style="display:flex; gap:0.55rem; flex-wrap:wrap;">' +
+            '<button type="button" onclick="pickMoodRecommendation(window.currentMoodKey)" class="btn btn-primary" style="font-size:0.82rem; padding:0.5rem 1.05rem;">Another For This Mood &rarr;</button>' +
+            '<button type="button" onclick="toggleWatchlist(\'' + movie.title.replace(/'/g, "\\'") + '\'); showMoodMatchCardByTitle(\'' + movie.title.replace(/'/g, "\\'") + '\')" class="btn btn-secondary" style="font-size:0.82rem; padding:0.5rem 1rem;">' + (saved ? '&#9829; Saved in Watchlist' : '&#9825; Save to Watchlist') + '</button>' +
+          '</div>' +
+        '</div>' +
+        '<div style="background:' + movie.color + '; border-radius:18px; padding:1.65rem 1.25rem; text-align:center; border:1px solid rgba(255,255,255,0.22);">' +
+          '<div style="font-size:2.6rem; letter-spacing:0.25rem; margin-bottom:0.55rem;">' + movie.emoji + '</div>' +
+          '<div style="font-family:Bricolage Grotesque,sans-serif; font-size:1.15rem; font-weight:800; color:#FFF;">' + movie.title + '</div>' +
+          '<div style="font-family:JetBrains Mono,monospace; font-size:0.72rem; color:#DBEAFE; margin-top:0.25rem;">' + movie.year + ' &bull; ' + movie.genre + '</div>' +
+        '</div>';
+    }
+
+    window.showMoodMatchCardByTitle = function (title) {
+      var found = MOVIES.find(function (m) { return m.title === title; });
+      if (found) showMoodMatchCard(found);
+    };
+
+    // ================= 3. EXPLORER (GENRES, ACTORS, 2010, 2011, OLD) =================
+    window.setYearFilter = function (yr, btn) {
+      activeYearFilter = yr;
+      var btns = btn.parentElement.querySelectorAll('.chip-filter-btn');
+      btns.forEach(function (b) { b.classList.remove('active'); });
+      btn.classList.add('active');
+      renderMovieCatalog();
+    };
+
+    window.setActorFilter = function (actor, btn) {
+      activeActorFilter = actor;
+      var btns = btn.parentElement.querySelectorAll('.chip-filter-btn');
+      btns.forEach(function (b) { b.classList.remove('active'); });
+      btn.classList.add('active');
+      renderMovieCatalog();
+    };
+
+    window.resetCatalogFilters = function () {
+      document.getElementById('movieSearchInput').value = '';
+      document.getElementById('industrySelect').value = 'all';
+      document.getElementById('genreSelect').value = 'all';
+      activeYearFilter = 'all';
+      activeActorFilter = 'all';
+      document.querySelectorAll('#cineViewExplore .filter-label-row').forEach(function (row) {
+        var b = row.querySelectorAll('.chip-filter-btn');
+        b.forEach(function (item, i) { item.classList.toggle('active', i === 0); });
+      });
+      renderMovieCatalog();
+    };
+
+    window.toggleWatchlist = function (title) {
+      var idx = mqState.watchlist.indexOf(title);
+      if (idx === -1) {
+        mqState.watchlist.push(title);
+      } else {
+        mqState.watchlist.splice(idx, 1);
+      }
+      try { localStorage.setItem('prachi_movie_watchlist', JSON.stringify(mqState.watchlist)); } catch (e) {}
+      updateMovieHud();
+      renderMovieCatalog();
+    };
+
+    window.renderMovieCatalog = function () {
+      var query = (document.getElementById('movieSearchInput').value || '').toLowerCase().trim();
+      var ind = document.getElementById('industrySelect').value;
+      var gen = document.getElementById('genreSelect').value;
+
+      var list = MOVIES.filter(function (m) {
+        if (ind !== 'all' && m.industry !== ind) return false;
+        if (gen !== 'all' && m.genre !== gen) return false;
+        if (activeYearFilter === '2010' && m.year !== 2010) return false;
+        if (activeYearFilter === '2011' && m.year !== 2011) return false;
+        if (activeYearFilter === 'old' && m.year >= 2000) return false;
+        if (activeYearFilter === '2000s' && (m.year < 2000 || m.year > 2009)) return false;
+        if (activeYearFilter === 'modern' && m.year < 2012) return false;
+        if (activeActorFilter !== 'all' && m.actors.indexOf(activeActorFilter) === -1) return false;
+        if (query) {
+          var hay = (m.title + ' ' + m.actors.join(' ') + ' ' + m.genre + ' ' + m.industry + ' ' + m.year).toLowerCase();
+          if (hay.indexOf(query) === -1) return false;
+        }
+        return true;
+      });
+
+      document.getElementById('catalogCountLabel').textContent = 'Showing ' + list.length + ' of ' + MOVIES.length + ' curated movies';
+      var grid = document.getElementById('moviesExplorerGrid');
+      if (!list.length) {
+        grid.innerHTML = '<div style="grid-column:1/-1; text-align:center; padding:2.5rem; background:#F8FAFC; border:1px dashed #CBD5E1; border-radius:16px;"><strong>No exact matches for this filter combination.</strong><br><button type="button" onclick="resetCatalogFilters()" class="btn btn-primary" style="margin-top:0.75rem;">Show All Movies</button></div>';
+        return;
+      }
+
+      grid.innerHTML = '';
+      list.forEach(function (m) {
+        var isSaved = mqState.watchlist.indexOf(m.title) !== -1;
+        var card = document.createElement('div');
+        card.className = 'movie-card';
+        card.innerHTML =
+          '<div class="movie-poster-banner" style="background:' + m.color + ';">' +
+            '<div>' +
+              '<div style="font-size:1.35rem; margin-bottom:0.25rem;">' + m.emoji + '</div>' +
+              '<div style="font-family:Bricolage Grotesque,sans-serif; font-size:1.05rem; font-weight:800; line-height:1.18;">' + m.title + '</div>' +
+            '</div>' +
+            '<span class="movie-year-pill">' + m.year + '</span>' +
+          '</div>' +
+          '<div class="movie-card-body">' +
+            '<div class="movie-badges-inline">' +
+              '<span class="mini-tag">' + m.industry + '</span>' +
+              '<span class="mini-tag">' + m.genre + '</span>' +
+              '<span class="mini-tag mood">' + m.mood.toUpperCase() + '</span>' +
+            '</div>' +
+            '<div style="font-size:0.78rem; font-weight:700; color:#0A0A0A;">Cast: ' + m.actors.join(', ') + '</div>' +
+            '<p style="font-size:0.76rem; color:#475569; margin:0; line-height:1.45;">' + m.hook + '</p>' +
+            '<div class="movie-card-footer">' +
+              '<button type="button" onclick="toggleWatchlist(\'' + m.title.replace(/'/g, "\\'") + '\')" style="background:' + (isSaved ? '#EEF3FF' : '#F8FAFC') + '; color:' + (isSaved ? '#0D47FF' : '#3F4756') + '; border:1px solid ' + (isSaved ? '#0D47FF' : '#CBD5E1') + '; border-radius:9999px; font-size:0.72rem; font-weight:700; padding:0.28rem 0.72rem; cursor:pointer;">' + (isSaved ? '&#9829; Saved' : '&#9825; Save') + '</button>' +
+              '<span style="font-family:JetBrains Mono,monospace; font-size:0.65rem; color:#64748B;">' + (m.year < 2000 ? 'CLASSIC ERA' : String(m.year)) + '</span>' +
+            '</div>' +
+          '</div>';
+        grid.appendChild(card);
+      });
+    };
+
+    // Init CineQuest immediately
+    updateMovieHud();
+    nextMovieQuestion();
+    pickMoodRecommendation('mindbend');
+    renderMovieCatalog();
+
+    // =========================================================================
+    // APP 2: BRAND DETECTIVE (FIND THE OBJECT GAME)
+    // =========================================================================
+    var LEVELS = [
+      {
+        id: 0,
+        roomTag: 'ROOM 01 • NYKAA BEAUTY STUDIO',
+        title: 'Nykaa Flagship Counter',
+        backdropSvg: function () {
+          return '' +
+            '<defs>' +
+              '<linearGradient id="nyBg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FDF2F8"/><stop offset="65%" stop-color="#FCE7F3"/><stop offset="100%" stop-color="#F1F5F9"/></linearGradient>' +
+              '<linearGradient id="nyCounter" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1E293B"/><stop offset="100%" stop-color="#0F172A"/></linearGradient>' +
+              '<radialGradient id="mirrorGlow" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#DBEAFE"/></radialGradient>' +
+            '</defs>' +
+            '<rect width="1000" height="560" fill="url(#nyBg)"/>' +
+            '<rect x="0" y="420" width="1000" height="140" fill="#E2E8F0"/>' +
+            '<path d="M90 360 V130 A95 95 0 0 1 280 130 V360 Z" fill="#FFFFFF" stroke="#F472B6" stroke-width="3" opacity="0.88"/>' +
+            '<path d="M710 360 V130 A95 95 0 0 1 900 130 V360 Z" fill="#FFFFFF" stroke="#F472B6" stroke-width="3" opacity="0.88"/>' +
+            '<rect x="115" y="175" width="140" height="8" rx="4" fill="#FBCFE8"/><rect x="115" y="255" width="140" height="8" rx="4" fill="#FBCFE8"/><rect x="115" y="330" width="140" height="8" rx="4" fill="#FBCFE8"/>' +
+            '<rect x="130" y="138" width="22" height="37" rx="4" fill="#F43F5E"/><rect x="165" y="145" width="26" height="30" rx="5" fill="#EC4899"/><circle cx="215" cy="158" r="16" fill="#FB7185"/>' +
+            '<rect x="132" y="218" width="38" height="37" rx="5" fill="#1E293B"/><circle cx="220" cy="240" r="14" fill="#F472B6"/>' +
+            '<rect x="360" y="65" width="280" height="255" rx="26" fill="#0A0A0A"/><rect x="374" y="79" width="252" height="227" rx="18" fill="url(#mirrorGlow)"/>' +
+            '<circle cx="385" cy="95" r="7" fill="#FEF08A" stroke="#F59E0B" stroke-width="2"/><circle cx="385" cy="195" r="7" fill="#FEF08A" stroke="#F59E0B" stroke-width="2"/><circle cx="615" cy="95" r="7" fill="#FEF08A" stroke="#F59E0B" stroke-width="2"/><circle cx="615" cy="195" r="7" fill="#FEF08A" stroke="#F59E0B" stroke-width="2"/>' +
+            '<rect x="425" y="18" width="150" height="32" rx="16" fill="#0A0A0A"/><text x="500" y="39" text-anchor="middle" fill="#FFFFFF" font-size="13" font-family="Bricolage Grotesque,sans-serif" font-weight="800">PINK FRIDAY</text>' +
+            '<rect x="735" y="175" width="140" height="8" rx="4" fill="#FBCFE8"/><rect x="735" y="255" width="140" height="8" rx="4" fill="#FBCFE8"/>' +
+            '<rect x="748" y="134" width="38" height="41" rx="4" fill="#DB2777"/><rect x="798" y="142" width="54" height="33" rx="4" fill="#F472B6"/><rect x="795" y="210" width="48" height="45" rx="6" fill="#BE185D"/>' +
+            '<rect x="190" y="348" width="620" height="135" rx="18" fill="url(#nyCounter)"/><rect x="180" y="340" width="640" height="22" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>' +
+            '<rect x="752" y="390" width="76" height="92" rx="8" fill="#EC4899" stroke="#9D174D" stroke-width="2"/><ellipse cx="500" cy="342" rx="75" ry="12" fill="#FBCFE8" stroke="#DB2777" stroke-width="2"/>';
+        },
+        objects: [
+          { id: 'ny-serum', name: 'Golden Serum Dropper', clue: 'Tucked quietly next to the pink compacts on the left middle shelf.', insight: 'Skincare prep was Step 1 in our 3-item beauty bundles (+34% ABV).', icon: '💧', hx: 194, hy: 236, svg: '<g transform="translate(178,210)"><rect x="8" y="18" width="18" height="24" rx="5" fill="#F59E0B" stroke="#92400E" stroke-width="1.5"/><rect x="13" y="12" width="8" height="6" fill="#0F172A"/><rect x="15" y="2" width="4" height="10" rx="2" fill="#1E293B"/></g>' },
+          { id: 'ny-ticket', name: 'Makeover VIP Ticket', clue: 'Peeking out from beneath the pink velvet consultation tray center.', insight: 'Pre-booked 15-min makeover slots lifted walk-in conversion by 3.4x!', icon: '🎟️', hx: 432, hy: 350, svg: '<g transform="translate(405,336) rotate(-8)"><rect width="52" height="24" rx="4" fill="#FEF08A" stroke="#B45309" stroke-width="1.5"/><text x="26" y="15" text-anchor="middle" font-size="8" font-weight="800" fill="#92400E">15M VIP</text></g>' },
+          { id: 'ny-lipstick', name: 'Shade Bundle Trio', clue: 'Camouflaged beside the dark mirror frame bulbs on the right.', insight: 'Free shade trials eliminated buyer undertone hesitation at billing.', icon: '💄', hx: 602, hy: 278, svg: '<g transform="translate(588,255)"><rect x="2" y="16" width="10" height="22" rx="2" fill="#1E293B"/><polygon points="3,16 11,16 11,7 5,11" fill="#E11D48"/><rect x="15" y="19" width="10" height="19" rx="2" fill="#0F172A"/><polygon points="16,19 24,19 24,11 18,14" fill="#BE185D"/></g>' },
+          { id: 'ny-qr', name: 'Counter QR Standee', clue: 'Standing discreetly inside the right wall arch beside purple boxes.', insight: 'Clear tableside cues & SMS reminders saved 25+ staff hours/week.', icon: '📱', hx: 848, hy: 244, svg: '<g transform="translate(833,212)"><polygon points="4,0 26,0 30,40 0,40" fill="#FFFFFF" stroke="#0D47FF" stroke-width="1.5"/><rect x="8" y="10" width="14" height="14" fill="#0A0A0A"/></g>' },
+          { id: 'ny-timer', name: 'Consultation Stopwatch', clue: 'Hanging softly along the left mirror corner frame.', insight: 'Keeping sessions crisp at 15 minutes avoided Pink Friday queue drop-offs.', icon: '⏱️', hx: 372, hy: 120, svg: '<g transform="translate(356,102)"><rect x="12" y="0" width="8" height="5" rx="2" fill="#0D47FF"/><circle cx="16" cy="18" r="13" fill="#FFFFFF" stroke="#0D47FF" stroke-width="2.5"/><line x1="16" y1="18" x2="22" y2="12" stroke="#0A0A0A" stroke-width="2"/></g>' },
+          { id: 'ny-tag', name: '+34% Bundle Tag', clue: 'Nestled right at the lip of the bright pink floor shopping bag.', insight: 'Festive gifting tags anchored multi-product value for ₹88L+ store revenue.', icon: '🏷️', hx: 792, hy: 394, svg: '<g transform="translate(772,376) rotate(14)"><polygon points="0,8 10,0 38,0 38,20 10,20" fill="#FFFFFF" stroke="#0D47FF" stroke-width="1.8"/><text x="23" y="13" text-anchor="middle" font-size="8" font-weight="800" fill="#0D47FF">+34%</text></g>' }
+        ]
+      },
+      {
+        id: 1,
+        roomTag: 'ROOM 02 • SHOWNEX CREATOR STUDIO',
+        title: 'Shownex Edit & Reel Lab',
+        backdropSvg: function () {
+          return '' +
+            '<defs><linearGradient id="stBg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0F172A"/><stop offset="100%" stop-color="#0B1120"/></linearGradient></defs>' +
+            '<rect width="1000" height="560" fill="url(#stBg)"/>' +
+            '<rect x="690" y="110" width="230" height="10" rx="4" fill="#334155"/>' +
+            '<rect x="710" y="75" width="38" height="35" rx="5" fill="#F97316"/>' +
+            '<path d="M729 75 Q705 115 715 160 M729 75 Q745 120 738 175 M729 75 Q760 110 770 148" stroke="#22C55E" stroke-width="7" stroke-linecap="round" fill="none"/>' +
+            '<rect x="790" y="62" width="18" height="48" rx="2" fill="#3B82F6"/><rect x="812" y="68" width="18" height="42" rx="2" fill="#6366F1"/><rect x="834" y="58" width="18" height="52" rx="2" fill="#0D47FF"/>' +
+            '<rect x="435" y="42" width="130" height="36" rx="18" fill="#0A0A0A" stroke="#3B82F6" stroke-width="2.5"/><text x="500" y="65" text-anchor="middle" fill="#93C5FD" font-size="13" font-family="JetBrains Mono,monospace" font-weight="800">1.8s HOOK</text>' +
+            '<circle cx="670" cy="215" r="52" fill="none" stroke="#E0F2FE" stroke-width="11"/><line x1="670" y1="268" x2="670" y2="395" stroke="#475569" stroke-width="7"/>' +
+            '<rect x="290" y="160" width="215" height="145" rx="10" fill="#0A0A0A" stroke="#475569" stroke-width="3"/><rect x="300" y="170" width="195" height="122" rx="4" fill="#172554"/>' +
+            '<rect x="312" y="232" width="170" height="14" rx="3" fill="#2563EB"/><rect x="312" y="252" width="95" height="12" rx="3" fill="#10B981"/>' +
+            '<rect x="140" y="355" width="720" height="22" rx="8" fill="#1E293B" stroke="#475569" stroke-width="2"/><rect x="530" y="314" width="32" height="41" rx="6" fill="#F8FAFC"/>' +
+            '<path d="M190 355 L170 265 L235 230" stroke="#94A3B8" stroke-width="6" fill="none" stroke-linecap="round"/>';
+        },
+        objects: [
+          { id: 'sh-clap', name: 'Hook Clapperboard', clue: 'Resting diagonally along the bottom shelf of the blue binders.', insight: 'Every top Shownex reel started with a visual pattern interrupt in <1.8s.', icon: '🎬', hx: 898, hy: 96, svg: '<g transform="translate(882,74) rotate(12)"><rect y="8" width="36" height="26" rx="3" fill="#0A0A0A" stroke="#94A3B8" stroke-width="1.5"/><rect width="36" height="9" rx="2" fill="#F8FAFC"/></g>' },
+          { id: 'sh-mic', name: 'Wireless Lav Mic', clue: 'Clipped cleanly onto the silver studio desk lamp arm.', insight: 'Crisp spoken audio keeps viewers watching past the critical 7-second mark.', icon: '🎙️', hx: 185, hy: 272, svg: '<g transform="translate(170,252) rotate(-25)"><rect x="6" y="10" width="16" height="22" rx="4" fill="#0F172A" stroke="#3B82F6" stroke-width="1.5"/><circle cx="14" cy="17" r="4" fill="#60A5FA"/></g>' },
+          { id: 'sh-play', name: '1.1L+ Views Trophy', clue: 'Tucked partially behind the hanging green fern leaves on the right.', insight: 'Scaled Shownex organic reach into 1.1L+ & 80K+ view tiers with zero paid boost.', icon: '▶️', hx: 750, hy: 146, svg: '<g transform="translate(734,130)"><rect width="34" height="24" rx="6" fill="#F59E0B" stroke="#FEF3C7" stroke-width="1.5"/><polygon points="13,6 24,12 13,18" fill="#FFFFFF"/></g>' },
+          { id: 'sh-razor', name: 'Premiere Razor Blade', clue: 'Perched quietly on the dark desk bar below the editing keyboard.', insight: 'Tight J-cuts and trimming dead air turned 16 hrs editing into 4-hr batch sprints.', icon: '✂️', hx: 280, hy: 344, svg: '<g transform="translate(262,330)"><rect x="2" y="4" width="32" height="16" rx="3" fill="#60A5FA" stroke="#FFFFFF" stroke-width="1.5"/></g>' },
+          { id: 'sh-note', name: 'Retention Hook Note', clue: 'Stuck right onto the left edge of the editing monitor bezel.', insight: 'Scripted curiosity questions held retention across mobile-first viewing flows.', icon: '🗒️', hx: 292, hy: 204, svg: '<g transform="translate(274,186) rotate(-7)"><rect width="32" height="32" rx="3" fill="#FDE047" stroke="#CA8A04" stroke-width="1.2"/></g>' },
+          { id: 'sh-pencil', name: 'Storyboard Pencil', clue: 'Resting diagonally inside the white ceramic mug on the desk.', insight: 'Planned weekly content calendars beat ad-hoc posting randomness every time.', icon: '✏️', hx: 552, hy: 304, svg: '<g transform="translate(544,280) rotate(22)"><rect x="4" y="4" width="7" height="32" rx="1" fill="#F97316"/></g>' }
+        ]
+      },
+      {
+        id: 2,
+        roomTag: 'ROOM 03 • DIVA ITALIAN DINING',
+        title: 'DIVA Evening Lounge',
+        backdropSvg: function () {
+          return '' +
+            '<defs><linearGradient id="dvBg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1C1917"/><stop offset="100%" stop-color="#44403C"/></linearGradient></defs>' +
+            '<rect width="1000" height="560" fill="url(#dvBg)"/>' +
+            '<path d="M365 335 V155 A135 135 0 0 1 635 155 V335 Z" fill="#0EA5E9" stroke="#D6D3D1" stroke-width="6"/><path d="M365 255 Q460 220 535 250 T635 245 V335 H365 Z" fill="#0369A1"/>' +
+            '<rect x="70" y="95" width="185" height="275" rx="8" fill="#451A03" stroke="#78350F" stroke-width="3"/><circle cx="105" cy="135" r="14" fill="#14532D"/><circle cx="145" cy="135" r="14" fill="#7F1D1D"/>' +
+            '<rect x="745" y="130" width="180" height="8" rx="4" fill="#D6D3D1"/><rect x="738" y="246" width="194" height="16" rx="5" fill="#F5F5F4"/>' +
+            '<rect x="275" y="358" width="450" height="175" rx="18" fill="#F5F5F4"/><ellipse cx="500" cy="360" rx="235" ry="28" fill="#FFFFFF" stroke="#D6D3D1" stroke-width="2"/>' +
+            '<ellipse cx="500" cy="290" rx="24" ry="12" fill="#F59E0B"/><ellipse cx="415" cy="351" rx="28" ry="8" fill="#FDE047"/>';
+        },
+        objects: [
+          { id: 'dv-menu', name: '4-Course Menu Folio', clue: 'Resting neatly on the lower shelf of the dark wine cabinet on the left.', insight: 'Presenting courses as “A Menu, A Journey” frames fine dining value immediately.', icon: '📖', hx: 195, hy: 276, svg: '<g transform="translate(174,254)"><rect width="42" height="40" rx="3" fill="#FEF3C7" stroke="#9A3412" stroke-width="1.5"/><text x="21" y="18" text-anchor="middle" font-size="9" font-weight="800" fill="#9A3412">DIVA</text></g>' },
+          { id: 'dv-tent', name: 'Amalfi QR Table Tent', clue: 'Positioned beside the warm brass table lamp on the marble tabletop.', insight: 'Linen & arch frames make tableside QR discovery feel like VIP hospitality.', icon: '🪧', hx: 545, hy: 342, svg: '<g transform="translate(530,315)"><polygon points="4,0 28,0 32,42 0,42" fill="#FEF3C7" stroke="#9A3412" stroke-width="1.4"/><rect x="11" y="22" width="10" height="10" fill="#1C1917"/></g>' },
+          { id: 'dv-cork', name: 'Sommelier Corkscrew', clue: 'Camouflaged upright between wine bottles on the upper rack.', insight: 'Wine rituals elevate atmosphere beyond food pricing alone.', icon: '🍾', hx: 222, hy: 135, svg: '<g transform="translate(212,114)"><rect x="4" y="6" width="18" height="6" rx="3" fill="#CBD5E1"/><line x1="13" y1="12" x2="13" y2="30" stroke="#E2E8F0" stroke-width="3"/></g>' },
+          { id: 'dv-basil', name: 'Fresh Basil Sprig', clue: 'Garnished delicately over the truffle pasta bowl center.', insight: 'Fresh herb & heirloom produce cues prove ingredient authenticity visually.', icon: '🌿', hx: 418, hy: 338, svg: '<g transform="translate(404,326)"><path d="M14 22 Q2 10 10 2 Q18 10 14 22 Z" fill="#16A34A"/><path d="M14 22 Q28 12 22 4 Q12 10 14 22 Z" fill="#22C55E"/></g>' },
+          { id: 'dv-pot', name: 'Chef Copper Pan', clue: 'Displayed on the upper white shelf on the far right.', insight: 'Tactile kitchenware props honor “From our kitchen to your special moments.”', icon: '🍳', hx: 812, hy: 112, svg: '<g transform="translate(790,96)"><rect x="8" y="8" width="34" height="22" rx="4" fill="#EA580C" stroke="#FED7AA" stroke-width="1.5"/></g>' },
+          { id: 'dv-tomato', name: 'Heirloom Tomatoes Bowl', clue: 'Sitting quietly atop the marble-topped credenza at the far right.', insight: 'Mirrored & heirloom plating showcases spark high-intent social shares.', icon: '🍅', hx: 842, hy: 234, svg: '<g transform="translate(820,214)"><path d="M4 18 H42 L34 32 H12 Z" fill="#FFFFFF" stroke="#9A3412" stroke-width="1.5"/><circle cx="18" cy="14" r="6" fill="#EF4444"/><circle cx="29" cy="13" r="6" fill="#DC2626"/></g>' }
+        ]
+      }
+    ];
+
+    var state = {
+      levelIdx: 0, foundIds: {}, completedLevels: {}, score: 0, streak: 1,
+      totalClicks: 0, hits: 0, hintsLeft: 3, timedMode: false, secondsLeft: 75,
+      secondsElapsed: 0, timerHandle: null, soundOn: true, zoomed: false,
+      bestScore: parseInt(localStorage.getItem('prachi_find_obj_best') || '0', 10) || 0
+    };
+
+    var svgEl = document.getElementById('gameSvgCanvas');
+    var stageBox = document.getElementById('sceneStageBox');
+
+    function playTone(type) {
+      if (!state.soundOn) return;
+      try {
+        var AudioCtx = window.AudioContext || window.webkitAudioContext;
+        if (!AudioCtx) return;
+        var ctx = new AudioCtx();
+        var osc = ctx.createOscillator();
+        var gain = ctx.createGain();
+        osc.connect(gain); gain.connect(ctx.destination);
+        osc.frequency.setValueAtTime(type === 'hit' ? 660 : (type === 'win' ? 784 : 190), ctx.currentTime);
+        gain.gain.setValueAtTime(0.08, ctx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.22);
+        osc.start(); osc.stop(ctx.currentTime + 0.22);
+      } catch (e) {}
+    }
+
+    function stopTimer() { if (state.timerHandle) { clearInterval(state.timerHandle); state.timerHandle = null; } }
+    function startTimer() {
+      stopTimer();
+      state.timerHandle = setInterval(function () {
+        state.secondsElapsed += 1;
+        if (state.timedMode) {
+          state.secondsLeft = Math.max(0, state.secondsLeft - 1);
+          updateHud();
+          if (state.secondsLeft <= 0) { stopTimer(); showModal(false); }
+        }
+      }, 1000);
+    }
+
+    function updateHud() {
+      var lvl = LEVELS[state.levelIdx];
+      var foundCount = Object.keys(state.foundIds).length;
+      var total = lvl.objects.length;
+      document.getElementById('hudFound').textContent = foundCount + ' / ' + total;
+      document.getElementById('hudScore').textContent = state.score;
+      document.getElementById('hudStreak').innerHTML = 'Streak &times;' + state.streak;
+      document.getElementById('hudBest').textContent = state.bestScore;
+      document.getElementById('hintLeftCount').textContent = state.hintsLeft;
+      document.getElementById('btnHintRadar').disabled = (state.hintsLeft <= 0 || foundCount >= total);
+      var timerEl = document.getElementById('hudTimer');
+      timerEl.textContent = state.timedMode ? (state.secondsLeft + 's') : 'Relaxed';
+      timerEl.classList.toggle('timer-urgent', state.timedMode && state.secondsLeft <= 15);
+      var acc = state.totalClicks === 0 ? 100 : Math.round((state.hits / state.totalClicks) * 100);
+      document.getElementById('clueAccuracy').textContent = 'Accuracy ' + acc + '%';
+      var pct = Math.round((foundCount / total) * 100);
+      document.getElementById('progressPctLabel').textContent = pct + '%';
+      document.getElementById('progressBarFill').style.width = pct + '%';
+    }
+
+    function clearRadarOverlays() { stageBox.querySelectorAll('.radar-pulse-overlay').forEach(function (el) { el.remove(); }); }
+    function spawnFloatFeedback(clientX, clientY, text, isHit) {
+      var rect = stageBox.getBoundingClientRect();
+      var badge = document.createElement('div');
+      badge.className = 'float-feedback ' + (isHit ? 'hit' : 'miss');
+      badge.textContent = text;
+      badge.style.left = (clientX - rect.left + stageBox.scrollLeft) + 'px';
+      badge.style.top = (clientY - rect.top + stageBox.scrollTop) + 'px';
+      stageBox.appendChild(badge);
+      setTimeout(function () { if (badge.parentNode) badge.remove(); }, 950);
+    }
+
+    function renderClues() {
+      var lvl = LEVELS[state.levelIdx];
+      document.getElementById('clueRoomLabel').textContent = lvl.roomTag;
+      var box = document.getElementById('clueListContainer');
+      box.innerHTML = '';
+      lvl.objects.forEach(function (obj) {
+        var found = !!state.foundIds[obj.id];
+        var card = document.createElement('div');
+        card.className = 'clue-card' + (found ? ' found' : '');
+        card.innerHTML = '<div class="clue-icon-box">' + (found ? '&#10003;' : obj.icon) + '</div><div><div class="clue-name">' + obj.name + '</div><div class="clue-hint-text">' + (found ? obj.insight : obj.clue) + '</div></div>';
+        box.appendChild(card);
+      });
+    }
+
+    function renderScene() {
+      var lvl = LEVELS[state.levelIdx];
+      clearRadarOverlays();
+      var markup = lvl.backdropSvg();
+      lvl.objects.forEach(function (obj) {
+        var isFound = !!state.foundIds[obj.id];
+        markup += '<g class="hidden-obj-group' + (isFound ? ' is-found' : '') + '" data-obj-id="' + obj.id + '"><circle cx="' + obj.hx + '" cy="' + obj.hy + '" r="28" fill="transparent" /><g class="obj-art">' + obj.svg + '</g></g>';
+      });
+      svgEl.innerHTML = markup;
+      svgEl.querySelectorAll('.hidden-obj-group').forEach(function (g) {
+        g.addEventListener('click', function (e) {
+          e.stopPropagation();
+          var id = g.getAttribute('data-obj-id');
+          if (!id || state.foundIds[id]) return;
+          clearRadarOverlays();
+          state.foundIds[id] = true; state.totalClicks += 1; state.hits += 1;
+          var pts = 100 * state.streak; state.score += pts; state.streak = Math.min(4, state.streak + 1);
+          if (state.score > state.bestScore) { state.bestScore = state.score; try { localStorage.setItem('prachi_find_obj_best', String(state.bestScore)); } catch (err) {} }
+          g.classList.add('is-found'); playTone('hit'); spawnFloatFeedback(e.clientX, e.clientY, '+' + pts + ' pts!', true);
+          renderClues(); updateHud();
+          if (Object.keys(state.foundIds).length === lvl.objects.length) {
+            state.completedLevels[state.levelIdx] = true; document.getElementById('tabLvl' + state.levelIdx).classList.add('completed');
+            stopTimer(); setTimeout(function () { playTone('win'); showModal(true); }, 350);
+          }
+        });
+      });
+    }
+
+    stageBox.addEventListener('click', function (e) {
+      if (e.target.closest('.hidden-obj-group')) return;
+      state.totalClicks += 1; state.streak = 1;
+      if (state.timedMode) { state.secondsLeft = Math.max(0, state.secondsLeft - 3); spawnFloatFeedback(e.clientX, e.clientY, 'Keep looking (-3s)', false); }
+      else { spawnFloatFeedback(e.clientX, e.clientY, 'Keep looking closely!', false); }
+      playTone('miss'); updateHud();
+    });
+
+    function showModal(won) {
+      var modal = document.getElementById('gameVictoryModal');
+      var acc = state.totalClicks === 0 ? 100 : Math.round((state.hits / state.totalClicks) * 100);
+      document.getElementById('modalRankBadge').textContent = !won ? 'TIME UP' : (acc >= 85 ? 'S-RANK EAGLE EYE' : 'A-RANK DETECTIVE');
+      document.getElementById('modalTitle').textContent = won ? (LEVELS[state.levelIdx].title + ' Cleared!') : 'Time Expired!';
+      document.getElementById('modalFinalScore').textContent = state.score;
+      document.getElementById('modalFinalAccuracy').textContent = acc + '%';
+      document.getElementById('modalFinalTime').textContent = state.secondsElapsed + 's';
+      document.getElementById('modalNextBtn').style.display = (state.levelIdx < LEVELS.length - 1) ? 'inline-flex' : 'none';
+      modal.classList.add('open');
+    }
+
+    window.selectLevel = function (idx) {
+      state.levelIdx = idx; state.foundIds = {}; state.streak = 1; state.totalClicks = 0; state.hits = 0; state.hintsLeft = 3; state.secondsLeft = 75; state.secondsElapsed = 0;
+      for (var i = 0; i < LEVELS.length; i++) document.getElementById('tabLvl' + i).classList.toggle('active', i === idx);
+      document.getElementById('gameVictoryModal').classList.remove('open');
+      renderScene(); renderClues(); updateHud(); startTimer();
+    };
+    window.restartCurrentLevel = function () { state.score = 0; window.selectLevel(state.levelIdx); };
+    window.goToNextLevel = function () { window.selectLevel((state.levelIdx + 1) % LEVELS.length); };
+    window.closeModalAndReplay = function () { document.getElementById('gameVictoryModal').classList.remove('open'); window.selectLevel(state.levelIdx); };
+    window.triggerHintRadar = function () {
+      var lvl = LEVELS[state.levelIdx]; if (state.hintsLeft <= 0) return;
+      var target = lvl.objects.find(function (o) { return !state.foundIds[o.id]; }); if (!target) return;
+      state.hintsLeft -= 1; clearRadarOverlays();
+      var ring = document.createElement('div'); ring.className = 'radar-pulse-overlay';
+      ring.style.left = (target.hx / 1000 * 100) + '%'; ring.style.top = (target.hy / 560 * 100) + '%';
+      stageBox.appendChild(ring); playTone('hit'); updateHud();
+    };
+    window.toggleSceneZoom = function () {
+      state.zoomed = !state.zoomed; stageBox.classList.toggle('is-zoomed', state.zoomed);
+      var btn = document.getElementById('btnZoomToggle'); btn.classList.toggle('mode-active', state.zoomed);
+      btn.innerHTML = state.zoomed ? '<span>&#128270; Reset Zoom</span>' : '<span>&#128270; Inspect Zoom</span>';
+    };
+    window.toggleGameMode = function () {
+      state.timedMode = !state.timedMode;
+      var btn = document.getElementById('btnModeToggle'); btn.classList.toggle('mode-active', state.timedMode);
+      btn.innerHTML = state.timedMode ? '<span>&#9201; Switch to Relaxed</span>' : '<span>&#9201; Switch to 75s Sprint</span>';
+      window.selectLevel(state.levelIdx);
+    };
+    window.toggleSound = function () {
+      state.soundOn = !state.soundOn;
+      document.getElementById('btnSoundToggle').innerHTML = state.soundOn ? '<span>&#128266; Sound: ON</span>' : '<span>&#128263; Sound: OFF</span>';
+    };
+
+    window.selectLevel(0);
+  })();
+  </script>
+</body>
+</html>
